@@ -3,1095 +3,570 @@
   "categoryName": "Session 1",
   "questions": [
     {
-      "id": "mi43-001",
-      "stem": "A microbiologist samples decaying leaf litter from a forest floor and isolates a filamentous fungus that grows readily on the dead plant material. Most fungi obtain their energy in which of the following ways?",
+      "id": "mi84-001",
+      "stem": "A fungus isolated from a patient's sputum grows as a fluffy, velvety colony of hyphae and conidia when incubated at 25°C, but as single-celled budding cells when incubated at 37°C. Which property does this organism display?",
       "choices": [
         {
           "label": "A",
-          "text": "Absorption of nutrients from decomposing organic matter"
+          "text": "Asexual conidiation"
         },
         {
           "label": "B",
-          "text": "Fixation of atmospheric nitrogen into ammonia for biosynthesis"
-        },
-        {
-          "label": "C",
-          "text": "Obligate intracellular replication within living host cells"
-        },
-        {
-          "label": "D",
-          "text": "Oxidation of inorganic sulfur compounds present in the soil"
-        },
-        {
-          "label": "E",
-          "text": "Photosynthesis using chlorophyll contained within the hyphae"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "summary": "Most fungi are saprophytes that feed on decomposing dead organic material.",
-        "whyCorrect": "Fungi are eukaryotic organisms that obtain energy from other animals and plants. The majority are saprophytes, meaning they feed on decomposing, dead organic material, which is why they are essential in ecosystems for turning over organic matter. Like bacteria, most fungi are harmless or even helpful to humans.",
-        "whyWrongByChoice": {
-          "B": "Nitrogen fixation is a bacterial capability and is not how fungi meet their energy needs.",
-          "C": "Fungi are not obligate intracellular organisms; most live freely in soil and decaying matter.",
-          "D": "Oxidizing inorganic sulfur is a bacterial lifestyle; fungi digest organic material instead.",
-          "E": "Fungi contain no chlorophyll and do not photosynthesize; they take their energy from other organisms."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "fungal biology",
-        "saprophytes",
-        "eukaryotes"
-      ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core"
-    },
-    {
-      "id": "mi43-002",
-      "stem": "A student examining stained fungal hyphae under the microscope sees regularly spaced cross-walls that divide each filament into segments. Which of the following best describes these structures?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Attachment organelles that anchor the mycelium to the substrate surface"
-        },
-        {
-          "label": "B",
-          "text": "Breaks in the hyphae that let macromolecules and organelles pass between segments"
-        },
-        {
-          "label": "C",
-          "text": "Membrane pores through which ergosterol is exported to the cell wall"
-        },
-        {
-          "label": "D",
-          "text": "Rigid plugs that permanently isolate each hyphal segment from its neighbors"
-        },
-        {
-          "label": "E",
-          "text": "Specialized sites where conidia are assembled before release into the air"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "Septa are breaks within hyphae that allow macromolecules and even organelles to flow between hyphal segments.",
-        "whyCorrect": "Hyphae may contain septa, which are breaks throughout the hyphae that allow macromolecules and even organelles to flow between hyphal segments. Some fungi do not have septa at all, so the presence or absence of septa is one useful way to tell fungi apart in the laboratory.",
-        "whyWrongByChoice": {
-          "A": "Septa have no anchoring role; hyphae themselves extend into the substrate for nutrients.",
-          "C": "Septa are structural breaks in the hyphae, not transport pores for sterols.",
-          "D": "Septa do not seal segments off; material moves across them between hyphal compartments.",
-          "E": "Conidia are produced by spore-producing structures, not by the septa within a hypha."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "fungal structure",
-        "hyphae",
-        "septa"
-      ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core"
-    },
-    {
-      "id": "mi43-003",
-      "stem": "A fungal colony is spreading outward across an agar plate through branching filamentous structures. These structures serve which of the following primary functions for the colony?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Converting host cholesterol into ergosterol for membrane synthesis"
-        },
-        {
-          "label": "B",
-          "text": "Fixing carbon dioxide into sugars distributed through the mycelium"
-        },
-        {
-          "label": "C",
-          "text": "Producing antibodies that neutralize competing bacterial species"
-        },
-        {
-          "label": "D",
-          "text": "Reaching into the environment and secreting enzymes that digest nutrients"
-        },
-        {
-          "label": "E",
-          "text": "Storing dormant conidia until ambient temperature reaches 37°C"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Hyphae extend into the environment to find nutrients, then secrete enzymes that break those nutrients down for absorption.",
-        "whyCorrect": "Fungi live in colonies called mycelia that are connected by vegetative hyphae, which are branching filamentous structures. Hyphae reach out into the environment for nutrients to absorb and secrete enzymes that break those nutrients down for easier digestion. Hyphae also participate in fungal sexual reproduction by fusing with one another.",
-        "whyWrongByChoice": {
-          "A": "Fungi synthesize their own ergosterol and do not depend on converting host cholesterol.",
-          "B": "Carbon fixation is a plant and cyanobacterial process; fungi absorb preformed organic nutrients.",
-          "C": "Fungi do not make antibodies; antibody production is a function of the host adaptive immune system.",
-          "E": "Conidia break off and disperse rather than being warehoused in hyphae until a temperature threshold."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "fungal structure",
-        "hyphae",
-        "mycelium"
-      ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core"
-    },
-    {
-      "id": "mi43-004",
-      "stem": "A 58-year-old man with poorly controlled diabetes mellitus undergoes debridement of a necrotic sinus lesion. Histologic sections of the tissue show broad, branching hyphae that contain no cross-walls. Which of the following organisms is most consistent with these findings?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Aspergillus spp."
-        },
-        {
-          "label": "B",
-          "text": "Blastomyces dermatitidis"
-        },
-        {
-          "label": "C",
-          "text": "Candida albicans"
-        },
-        {
-          "label": "D",
-          "text": "Histoplasma capsulatum"
-        },
-        {
-          "label": "E",
-          "text": "Mucor spp."
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Mucor spp. are opportunistic fungi whose hyphae are aseptate.",
-        "whyCorrect": "Both Mucor spp. and Aspergillus spp. are opportunist fungi that cause severe disease in immunocompromised hosts, and they are distinguished on histology by their hyphae. Mucor spp. have aseptate hyphae, meaning the filaments lack the cross-walls seen in other molds. Finding branching hyphae without septa therefore points to Mucor.",
-        "whyWrongByChoice": {
-          "A": "Aspergillus spp. have septate hyphae, so visible cross-walls would be expected in the tissue.",
-          "B": "Blastomyces dermatitidis appears in tissue as a thick-walled budding yeast rather than as hyphae.",
-          "C": "Candida albicans is a dimorphic organism that is a component of normal flora, not an aseptate mold in tissue.",
-          "D": "Histoplasma capsulatum appears in tissue as a budding yeast, not as broad aseptate hyphae."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Mucor",
-        "aseptate hyphae",
-        "opportunistic fungi"
-      ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi43-005",
-      "stem": "A 44-year-old woman receiving induction chemotherapy for leukemia develops fever and a cavitary lung lesion. Lung biopsy shows branching filamentous hyphae that are divided at regular intervals by cross-walls. Which of the following organisms is most consistent with these findings?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Aspergillus spp."
-        },
-        {
-          "label": "B",
-          "text": "Blastomyces dermatitidis"
-        },
-        {
-          "label": "C",
-          "text": "Cryptococcus spp."
-        },
-        {
-          "label": "D",
-          "text": "Histoplasma capsulatum"
-        },
-        {
-          "label": "E",
-          "text": "Mucor spp."
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "summary": "Aspergillus spp. are opportunistic fungi with septate hyphae.",
-        "whyCorrect": "Aspergillus spp. are opportunistic fungi that cause severe disease in the immunocompromised, and their hyphae are septate. The cross-walls seen in this biopsy are the septa that distinguish Aspergillus from the aseptate molds. Presence or absence of septa is a key morphologic discriminator between these look-alike opportunists.",
-        "whyWrongByChoice": {
-          "B": "Blastomyces dermatitidis appears in tissue as a broad-based budding yeast, not as hyphae.",
-          "C": "Cryptococcus spp. are exogenous yeasts rather than septate molds in tissue.",
-          "D": "Histoplasma capsulatum is seen in tissue as a small budding yeast, not as septate hyphae.",
-          "E": "Mucor spp. have aseptate hyphae, so the regular cross-walls described here argue against it."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Aspergillus",
-        "septate hyphae",
-        "opportunistic fungi"
-      ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi43-006",
-      "stem": "Which of the following best describes the role that conidia play in fungal biology?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "They anchor the mycelium to decomposing organic substrate"
-        },
-        {
-          "label": "B",
-          "text": "They form the rigid outer layer of the fungal cell wall"
-        },
-        {
-          "label": "C",
-          "text": "They fuse with a second hypha to create a binucleated cell"
-        },
-        {
-          "label": "D",
-          "text": "They secrete keratinase to digest the stratum corneum"
-        },
-        {
-          "label": "E",
-          "text": "They travel through air and water to establish new colonies"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Conidia are fungal spores that break off the mycelium and disperse through air and water to found new colonies.",
-        "whyCorrect": "Conidia can break off from the mycelium and use air and water to travel to new locations and start a new fungal colony, which is a critical way fungi spread. In human infection, we either inhale these conidia or have them land on our skin. Because bacteria also form spores, fungal spores are given the separate name conidia to minimize confusion.",
-        "whyWrongByChoice": {
-          "A": "Anchoring and nutrient absorption in the substrate are functions of the vegetative hyphae.",
-          "B": "The rigid outer layer of the fungal cell is the cell wall built of β-glucans and chitin, not conidia.",
-          "C": "Fusion of two hyphae to form a binucleated cell is plasmogamy, a function of hyphae rather than conidia.",
-          "D": "Keratinase production is a property of dermatophytes invading skin, not a general role of conidia."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "conidia",
-        "fungal reproduction",
-        "transmission"
-      ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi43-007",
-      "stem": "A mycology laboratory is characterizing the spores released from a mold colony. Fungal conidia are best described as which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Binucleated cells produced immediately after cytoplasmic fusion occurs"
-        },
-        {
-          "label": "B",
-          "text": "Diploid cells that are metabolically active and require enriched media"
-        },
-        {
-          "label": "C",
-          "text": "Dormant bacterial endospores acquired from contaminating normal flora"
-        },
-        {
-          "label": "D",
-          "text": "Haploid cells with few metabolic demands that withstand tough environments"
-        },
-        {
-          "label": "E",
-          "text": "Multinucleate hyphal fragments that have shed their surrounding cell wall"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Conidia are specialized haploid cells optimized for transport: mobile, metabolically undemanding, and hardy.",
-        "whyCorrect": "Fungal spores are specialized haploid cells optimized for transportation. They are mobile, have few metabolic demands, and are able to withstand tough environments, which is what makes them effective vehicles for spreading a fungus to new locations. These fungal spores are termed conidia.",
-        "whyWrongByChoice": {
-          "A": "A binucleated cell arises from plasmogamy between hyphae, which is a separate step from conidium formation.",
-          "B": "Conidia are haploid and metabolically undemanding rather than diploid and nutritionally fastidious.",
-          "C": "Conidia are fungal, not bacterial; the separate name exists precisely to avoid confusion with bacterial spores.",
-          "E": "Conidia are discrete walled cells, not wall-less fragments broken off from a hypha."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "conidia",
-        "haploid",
-        "fungal reproduction"
-      ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core"
-    },
-    {
-      "id": "mi43-008",
-      "stem": "A soil isolate is grown at 25°C and stained with lactophenol blue. Microscopy of the mold shows both small conidia and distinctly large conidia that have a sun-like appearance. Which of the following organisms is most consistent with this finding?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Aspergillus spp."
-        },
-        {
-          "label": "B",
-          "text": "Blastomyces dermatitidis"
-        },
-        {
-          "label": "C",
-          "text": "Candida albicans"
-        },
-        {
-          "label": "D",
-          "text": "Histoplasma capsulatum"
-        },
-        {
-          "label": "E",
-          "text": "Mucor spp."
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Histoplasma capsulatum makes both microconidia and macroconidia, and its macroconidia have a distinctive large, sun-like appearance.",
-        "whyCorrect": "Conidia can be small (microconidia) or large (macroconidia), and a given fungus may produce one type or both. Histoplasma capsulatum possesses both microconidia and macroconidia, and its macroconidia are distinct, with a large, sun-like appearance. The type and appearance of conidia is one of the features used to distinguish fungi in the laboratory.",
-        "whyWrongByChoice": {
-          "A": "Aspergillus spp. are recognized by septate hyphae rather than by large sun-like macroconidia.",
-          "B": "Blastomyces dermatitidis possesses only microconidia, so large sun-like macroconidia would not be seen.",
-          "C": "Candida albicans grows as a budding yeast whose form depends on nutrients and pH, not as a conidia-bearing mold.",
-          "E": "Mucor spp. are identified by their aseptate hyphae, not by a pair of distinctive conidial sizes."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Histoplasma",
-        "macroconidia",
-        "lab identification"
-      ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core"
-    },
-    {
-      "id": "mi43-009",
-      "stem": "A thermally dimorphic fungus isolated from a patient's respiratory specimen is grown at room temperature. Microscopy of the mold phase shows only small conidia; no large conidia are present. Which of the following organisms best fits this finding?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Blastomyces dermatitidis"
-        },
-        {
-          "label": "B",
-          "text": "Candida albicans"
-        },
-        {
-          "label": "C",
-          "text": "Cryptococcus spp."
-        },
-        {
-          "label": "D",
-          "text": "Histoplasma capsulatum"
-        },
-        {
-          "label": "E",
-          "text": "Mucor spp."
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "summary": "Blastomyces dermatitidis possesses only microconidia, which separates it from Histoplasma capsulatum.",
-        "whyCorrect": "Blastomyces dermatitidis and Histoplasma capsulatum are both thermally dimorphic and can be told apart by their conidia. Blastomyces dermatitidis possesses only microconidia, whereas Histoplasma capsulatum possesses both microconidia and macroconidia. Finding small conidia alone in the mold phase therefore favors Blastomyces.",
-        "whyWrongByChoice": {
-          "B": "Candida albicans is dimorphic on the basis of nutrients and pH, not temperature, and is not a conidia-forming mold.",
-          "C": "Cryptococcus spp. are exogenous yeasts and are not among the thermally dimorphic conidia-formers described here.",
-          "D": "Histoplasma capsulatum would also show its distinctive large, sun-like macroconidia alongside the microconidia.",
-          "E": "Mucor spp. are not thermally dimorphic and are identified by their aseptate hyphae."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Blastomyces",
-        "microconidia",
-        "lab identification"
-      ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core"
-    },
-    {
-      "id": "mi43-010",
-      "stem": "During sexual reproduction in fungi, cells from two genetically independent hyphae fuse so that the resulting single cell contains one nucleus from each parent hypha. This step is called which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Budding"
-        },
-        {
-          "label": "B",
-          "text": "Germination"
-        },
-        {
-          "label": "C",
-          "text": "Karyogamy"
-        },
-        {
-          "label": "D",
-          "text": "Meiosis"
-        },
-        {
-          "label": "E",
           "text": "Plasmogamy"
+        },
+        {
+          "label": "C",
+          "text": "Septation of hyphae"
+        },
+        {
+          "label": "D",
+          "text": "Symmetric fission"
+        },
+        {
+          "label": "E",
+          "text": "Thermal dimorphism"
         }
       ],
       "correctAnswer": "E",
       "explanation": {
-        "summary": "Plasmogamy is the fusion of cytoplasm from two hyphae, creating a binucleated (dikaryotic) cell.",
-        "whyCorrect": "In fungal sexual reproduction, cells from two different hyphae fuse to form a binucleated cell in a step called plasmogamy, with one nucleus contributed by each genetically independent hypha. The cell at this point is dikaryotic (n + n) because the two nuclei have not yet merged.",
+        "summary": "Thermally dimorphic fungi: mold at 25°C, yeast at 37°C ('mold in the cold, yeast in the heat').",
+        "whyCorrect": "Thermally dimorphic fungi are molds at room/ambient temperature (25°C) and single-celled budding yeasts at body temperature (37°C): 'mold in the cold, yeast in the heat.' H. capsulatum and B. dermatitidis are examples, and they are grown at both temperatures for diagnosis.",
         "whyWrongByChoice": {
-          "A": "Budding is a mode of asexual division in yeasts and involves only one parent cell.",
-          "B": "Germination is the later process in which dispersed conidia form new mycelia.",
-          "C": "Karyogamy is fusion of the two nuclei into a diploid zygote, which follows plasmogamy.",
-          "D": "Meiosis occurs after nuclear fusion and generates the conidia that are subsequently dispersed."
+          "A": "Conidia are asexual spores; their formation does not describe a switch between forms with incubation conditions.",
+          "B": "Plasmogamy is the fusion of cells from two hyphae during sexual reproduction.",
+          "C": "Septa are features of some hyphae (e.g., Aspergillus) and do not describe a mold-to-yeast switch.",
+          "D": "Fission is one way yeasts divide; it does not explain the change between mold and yeast forms."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "dimorphism",
+        "morphology"
+      ],
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi84-002",
+      "stem": "A 35-year-old man from Kentucky who takes corticosteroids for inflammatory bowel disease and explores caves as a hobby has 3 weeks of fever and productive cough unresponsive to empiric antibiotics. Chest x-ray shows bilateral patchy infiltrates. Sputum shows small yeasts with narrow-based budding. Which organism is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aspergillus species"
+        },
+        {
+          "label": "B",
+          "text": "Blastomyces dermatitidis"
+        },
+        {
+          "label": "C",
+          "text": "Candida albicans"
+        },
+        {
+          "label": "D",
+          "text": "Histoplasma capsulatum"
+        },
+        {
+          "label": "E",
+          "text": "Mucor species"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Cave/bat exposure plus narrow-based budding yeast = Histoplasma capsulatum.",
+        "whyCorrect": "Histoplasma is found in the central and eastern U.S., especially the Ohio and Mississippi river valleys, and is acquired by inhaling conidia from soil contaminated with bird or bat droppings (caves). Its yeast shows narrow-based budding, and immunocompromised patients can develop pneumonia with possible dissemination.",
+        "whyWrongByChoice": {
+          "A": "Aspergillus is an opportunistic mold with septate hyphae, not a narrow-budding yeast.",
+          "B": "Blastomyces yeast shows broad-based budding with a thick cell membrane.",
+          "C": "Candida is endogenous flora causing thrush, esophagitis, and sepsis; it is not linked to cave exposure.",
+          "E": "Mucor is an opportunistic mold with aseptate hyphae."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "fungal reproduction",
-        "plasmogamy",
-        "life cycle"
+        "histoplasma",
+        "exposure"
       ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core"
-    },
-    {
-      "id": "mi43-011",
-      "stem": "Two fungal hyphae have fused, and the resulting cell is now dikaryotic (n + n). Which of the following events occurs next, and what is its immediate product?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Budding, producing a haploid (n) daughter yeast"
-        },
-        {
-          "label": "B",
-          "text": "Germination, producing a binucleated (n + n) conidium"
-        },
-        {
-          "label": "C",
-          "text": "Karyogamy, producing a diploid (2n) zygote"
-        },
-        {
-          "label": "D",
-          "text": "Meiosis, producing a dikaryotic (n + n) hypha"
-        },
-        {
-          "label": "E",
-          "text": "Plasmogamy, producing a diploid (2n) zygote"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "After plasmogamy creates a dikaryotic cell, karyogamy fuses the two nuclei into a diploid zygote.",
-        "whyCorrect": "Plasmogamy produces a binucleated, dikaryotic (n + n) cell, and the two nuclei then fuse to form a diploid zygote in the step called karyogamy. Meiosis follows to form conidia, which disperse and germinate so that new mycelia form. This exchange of genetic information lets two fungi produce offspring distinct from either parent.",
-        "whyWrongByChoice": {
-          "A": "Budding is an asexual mode of yeast division and is not part of this sexual sequence.",
-          "B": "Germination is the final step in which dispersed conidia form new mycelia, not the step after plasmogamy.",
-          "D": "Meiosis comes after karyogamy and yields haploid conidia rather than a dikaryotic hypha.",
-          "E": "Plasmogamy is the step that already occurred, and it produces a dikaryotic cell rather than a zygote."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "fungal reproduction",
-        "karyogamy",
-        "life cycle"
-      ],
-      "topicId": "mycology-an-introduction",
-      "topicName": "Mycology: An Introduction",
-      "tier": "core"
-    },
-    {
-      "id": "mi43-012",
-      "stem": "A thermally dimorphic fungus takes which of the following forms at 25°C and at 37°C, respectively?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Conidium at 25°C and hyphal cyst at 37°C"
-        },
-        {
-          "label": "B",
-          "text": "Mold at 25°C and mold at 37°C"
-        },
-        {
-          "label": "C",
-          "text": "Mold at 25°C and yeast at 37°C"
-        },
-        {
-          "label": "D",
-          "text": "Yeast at 25°C and mold at 37°C"
-        },
-        {
-          "label": "E",
-          "text": "Yeast at 25°C and yeast at 37°C"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Thermally dimorphic fungi are molds at room temperature and budding yeasts at body temperature.",
-        "whyCorrect": "Thermally dimorphic fungi are molds at room or ambient temperatures (25°C) and single-celled budding yeasts at human body temperature (37°C). The mnemonic used to remember this is \"mold in the cold, yeast in the heat.\" Histoplasma capsulatum and Blastomyces dermatitidis both display this thermal dimorphism.",
-        "whyWrongByChoice": {
-          "A": "Dimorphism refers to the mold and yeast forms, not to conidia converting into a cyst stage.",
-          "B": "A single mold form at both temperatures would mean the organism is not dimorphic at all.",
-          "D": "This reverses the relationship; the yeast form appears at body temperature, not at room temperature.",
-          "E": "A single yeast form at both temperatures would likewise mean the organism is not thermally dimorphic."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "thermal dimorphism",
-        "morphology",
-        "mnemonic"
-      ],
-      "topicId": "mycology-an-introduction",
+      "topicId": "mycology-an-introduction-2026",
       "topicName": "Mycology: An Introduction",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi44-001",
-      "stem": "A 72-year-old man completes a 10-day course of a broad-spectrum antibiotic for pneumonia. He now reports a sore mouth and a change in taste. Examination shows curd-like white patches on the buccal mucosa and tongue that are easily removed with moderate scraping, leaving an erythematous base. Which of the following is the most likely causal organism?",
+      "id": "mi84-003",
+      "stem": "Biopsy of a lung lesion stained with Grocott-Gomori methenamine-silver shows thick-walled yeast cells, each attached to its daughter cell by a wide base. When cultured at 25°C, the isolate produces only small conidia. Which organism is most likely?",
       "choices": [
         {
           "label": "A",
-          "text": "Aspergillus fumigatus"
+          "text": "Aspergillus"
         },
         {
           "label": "B",
-          "text": "Candida albicans"
+          "text": "Blastomyces"
         },
         {
           "label": "C",
-          "text": "Epstein-Barr virus"
+          "text": "Candida"
         },
         {
           "label": "D",
-          "text": "Staphylococcus aureus"
+          "text": "Histoplasma"
         },
         {
           "label": "E",
-          "text": "Streptococcus pyogenes"
+          "text": "Mucor"
         }
       ],
       "correctAnswer": "B",
       "explanation": {
-        "summary": "Thrush is an overgrowth of Candida spp. in the mouth, most often after antibiotic use or during immunosuppression.",
-        "whyCorrect": "Candida spp. are normal flora of the mouth and throat, and disruption of the normal flora by a broad-spectrum antibiotic allows them to overgrow. Thrush presents as curd-like white patches that are easily removed with moderate scraping. C. albicans is the species responsible for most cases of candidiasis.",
+        "summary": "Broad-based budding yeast with only microconidia in the mold form = Blastomyces dermatitidis.",
+        "whyCorrect": "Blastomyces dermatitidis yeast buds with a thick base (broad-based budding), and its cell membrane appears thicker than Histoplasma's. Its mold form possesses only microconidia.",
         "whyWrongByChoice": {
-          "A": "Aspergillus spp. exist only as molds and cause lung and sinus disease; they do not produce removable oral plaques.",
-          "C": "Epstein-Barr virus causes hairy cell leukoplakia, whose white patches do not come off with scraping.",
-          "D": "S. aureus can coinfect angular cheilitis at the corners of the mouth, but it does not cause curd-like removable plaques.",
-          "E": "S. pyogenes is listed as a cause of cheilitis and diaper rash, not of scrapable white plaques on the tongue."
+          "A": "Aspergillus appears as septate hyphae, not budding yeast.",
+          "C": "Candida is not described with broad-based budding; its dimorphism is not purely thermal.",
+          "D": "Histoplasma yeast buds with a narrow base, and its mold has both microconidia and sun-like macroconidia.",
+          "E": "Mucor forms aseptate hyphae."
         }
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "Candida",
-        "thrush",
-        "normal flora"
+        "blastomyces",
+        "morphology"
       ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi44-002",
-      "stem": "A student is reviewing the organisms that make up the normal human flora. In healthy people, Candida spp. pose little threat and are recovered as commensals from several body sites. Candida spp. primarily colonize which of the following?",
+      "id": "mi84-004",
+      "stem": "A 58-year-old man receiving chemotherapy for leukemia develops a severe invasive fungal infection. Tissue biopsy shows broad hyphae with no cross-walls dividing them into segments. Which opportunistic fungus is most likely?",
       "choices": [
         {
           "label": "A",
-          "text": "Bladder, ureters, and kidneys"
+          "text": "Aspergillus species"
         },
         {
           "label": "B",
-          "text": "Bloodstream, liver, and spleen"
+          "text": "Blastomyces dermatitidis"
         },
         {
           "label": "C",
-          "text": "Mouth, throat, gut, and vagina"
-        },
-        {
-          "label": "D",
-          "text": "Sinuses, middle ear, and lower airways"
-        },
-        {
-          "label": "E",
-          "text": "Soil, decaying plants, and air"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Candida spp. are human normal flora of the mouth, throat, gastrointestinal tract, and vagina.",
-        "whyCorrect": "Candida spp. live in harmony with most people as normal flora at these mucosal sites. Disease follows immunosuppression or disruption of the normal flora, often from antibiotic use, which allows overgrowth.",
-        "whyWrongByChoice": {
-          "A": "The urinary tract is not a normal Candida reservoir; Candida cystitis is a hospital-acquired infection.",
-          "B": "Blood, liver, and spleen are sterile; Candida spp. reaching the bloodstream represents invasive disease, not colonization.",
-          "D": "The sinuses and lower airways are sites Aspergillus spp. can colonize; Candida spp. are not normal flora there.",
-          "E": "Soil, decaying vegetation, and air are the environmental reservoirs of Aspergillus spp., not of Candida spp."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "Candida",
-        "normal flora",
-        "colonization"
-      ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
-      "tier": "core"
-    },
-    {
-      "id": "mi44-003",
-      "stem": "A hospital laboratory tabulates every Candida isolate recovered from clinical specimens over one year. A single species accounts for roughly 57 percent of the isolates and is responsible for most cases of candidiasis. Which of the following species is it?",
-      "choices": [
-        {
-          "label": "A",
           "text": "Candida albicans"
         },
         {
-          "label": "B",
-          "text": "Candida glabrata"
-        },
-        {
-          "label": "C",
-          "text": "Candida krusei"
-        },
-        {
           "label": "D",
-          "text": "Candida parapsilosis"
+          "text": "Histoplasma capsulatum"
         },
         {
           "label": "E",
-          "text": "Candida tropicalis"
+          "text": "Mucor species"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Aseptate hyphae = Mucor; septate hyphae = Aspergillus.",
+        "whyCorrect": "Both Mucor and Aspergillus are opportunistic fungi that cause severe disease in the immunocompromised. Aspergillus has septate hyphae, whereas Mucor has aseptate hyphae, so the presence or absence of septa helps tell them apart.",
+        "whyWrongByChoice": {
+          "A": "Aspergillus is also opportunistic but has septate hyphae.",
+          "B": "Blastomyces appears in tissue as broad-based budding yeast.",
+          "C": "Candida is not the example of aseptate hyphae given; it is the endogenous yeast of thrush.",
+          "D": "Histoplasma appears in tissue as narrow-based budding yeast."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "mucor",
+        "hyphae"
+      ],
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi84-005",
+      "stem": "A patient with a serious fungal infection is started on micafungin. Which component is this drug designed to deplete?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cell wall β-glucans"
+        },
+        {
+          "label": "B",
+          "text": "Chitin of the cell wall"
+        },
+        {
+          "label": "C",
+          "text": "Ergosterol in the membrane"
+        },
+        {
+          "label": "D",
+          "text": "Mannoproteins on the surface"
+        },
+        {
+          "label": "E",
+          "text": "Peptidoglycan of the wall"
         }
       ],
       "correctAnswer": "A",
       "explanation": {
-        "summary": "C. albicans is the single most commonly isolated Candida species and causes the most cases of candidiasis.",
-        "whyCorrect": "Among Candida species isolated in the clinic, C. albicans accounts for about 57 percent, far more than any other species. The remaining isolates are divided among glabrata, parapsilosis, krusei, and tropicalis.",
+        "summary": "Echinocandins inhibit β-1-3-glucan synthase, blocking β-glucan production in the fungal wall.",
+        "whyCorrect": "Echinocandins (-fungin: caspofungin, micafungin, anidulafungin) competitively inhibit β-1-3-glucan synthase, blocking production of β-glucans, the major structural components of the fungal cell wall.",
         "whyWrongByChoice": {
-          "B": "C. glabrata is second at roughly 17 percent of clinical isolates.",
-          "C": "C. krusei accounts for roughly 5 percent of clinical isolates.",
-          "D": "C. parapsilosis accounts for roughly 8 percent of clinical isolates.",
-          "E": "C. tropicalis accounts for roughly 5 percent of clinical isolates."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Candida",
-        "epidemiology",
-        "species"
-      ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
-      "tier": "core"
-    },
-    {
-      "id": "mi44-004",
-      "stem": "The same laboratory reports that, after the single most common species, one other species accounts for about 17 percent of clinical Candida isolates, roughly twice the share of the next species on the list. Which species accounts for that 17 percent?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Candida auris"
-        },
-        {
-          "label": "B",
-          "text": "Candida glabrata"
-        },
-        {
-          "label": "C",
-          "text": "Candida krusei"
-        },
-        {
-          "label": "D",
-          "text": "Candida parapsilosis"
-        },
-        {
-          "label": "E",
-          "text": "Candida tropicalis"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "C. glabrata is the second most frequently isolated Candida species in the clinic at about 17 percent.",
-        "whyCorrect": "The relative frequency list runs C. albicans 57 percent, C. glabrata 17 percent, C. parapsilosis 8 percent, then C. krusei and C. tropicalis at 5 percent each. C. glabrata's 17 percent is about twice the 8 percent of C. parapsilosis.",
-        "whyWrongByChoice": {
-          "A": "C. auris is rarely seen in the United States and does not appear among the common clinical isolates.",
-          "C": "C. krusei accounts for roughly 5 percent, not 17 percent.",
-          "D": "C. parapsilosis accounts for roughly 8 percent, the species just below the correct answer.",
-          "E": "C. tropicalis accounts for roughly 5 percent, tied with C. krusei."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Candida",
-        "epidemiology",
-        "species"
-      ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
-      "tier": "core"
-    },
-    {
-      "id": "mi44-005",
-      "stem": "A hospital epidemiologist reviews susceptibility data on Candida auris isolates recovered from intensive care unit patients. Most of the isolates are resistant to fluconazole. Approximately what proportion of C. auris isolates is also resistant to amphotericin B?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Fewer than 1 percent"
-        },
-        {
-          "label": "B",
-          "text": "About 3 to 5 percent"
-        },
-        {
-          "label": "C",
-          "text": "About 13 to 35 percent"
-        },
-        {
-          "label": "D",
-          "text": "About 50 to 60 percent"
-        },
-        {
-          "label": "E",
-          "text": "More than 90 percent"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "C. auris is commonly multidrug resistant: most isolates resist fluconazole and 13 to 35 percent resist amphotericin B.",
-        "whyCorrect": "Between 13 and 35 percent of C. auris isolates are resistant to amphotericin B. Most isolates remain susceptible to the echinocandins, although the minimal inhibitory concentration needed is higher than for C. albicans. Combined with the poor health of the patients it infects, this resistance drives a 30 to 72 percent mortality for hospital-acquired C. auris infection.",
-        "whyWrongByChoice": {
-          "A": "This understates the resistance; amphotericin B resistance in C. auris is common, not exceptional.",
-          "B": "This is far below the reported range for amphotericin B resistance in this species.",
-          "D": "Resistance is substantial but does not reach a majority of isolates.",
-          "E": "Near-universal resistance describes fluconazole in this species, not amphotericin B."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "Candida auris",
-        "antifungal resistance",
-        "numbers"
-      ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
-      "tier": "core"
-    },
-    {
-      "id": "mi44-006",
-      "stem": "An immunocompromised man has white patches on the lateral tongue and buccal mucosa. His physician wants to distinguish oropharyngeal candidiasis from hairy cell leukoplakia at the bedside. Which of the following findings would best support a diagnosis of thrush?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "The patches are confined to the lateral border of the tongue"
-        },
-        {
-          "label": "B",
-          "text": "The patches are easily removed with gentle scraping"
-        },
-        {
-          "label": "C",
-          "text": "The patches have been present for many months"
-        },
-        {
-          "label": "D",
-          "text": "The patient also has painful vesicles on the lower lip"
-        },
-        {
-          "label": "E",
-          "text": "The patient reports no recent exposure to antibiotics"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "Thrush wipes off with gentle scraping; hairy cell leukoplakia does not.",
-        "whyCorrect": "Both thrush and hairy cell leukoplakia present as white oral patches in immunocompromised patients, so they look alike. The quick bedside discriminator is scraping: the curd-like plaques of thrush come off, while the lesions of hairy cell leukoplakia, which is caused by Epstein-Barr virus, remain adherent.",
-        "whyWrongByChoice": {
-          "A": "Location does not separate the two, and both may involve the tongue and adjacent mucosa.",
-          "C": "Duration does not discriminate; both occur in immunocompromised patients and may persist.",
-          "D": "Lip vesicles are a separate finding and do not distinguish these two white-patch diseases.",
-          "E": "Antibiotic exposure raises suspicion for thrush, but its absence does not exclude it, since immunosuppression and oral trauma also cause it."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "thrush",
-        "hairy cell leukoplakia",
-        "differential"
-      ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi44-007",
-      "stem": "An 81-year-old nursing home resident with no recent antibiotic use and no known immunodeficiency develops white plaques on the gums and palate. Her dentures were fitted many years ago and now slip and rub against her gums when she chews. Which of the following best explains why she developed this infection?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Inhaled spores colonized a pre-existing mucosal cavity"
-        },
-        {
-          "label": "B",
-          "text": "Loss of normal flora from a broad-spectrum antibiotic course"
-        },
-        {
-          "label": "C",
-          "text": "Repeated trauma from the ill-fitting dentures damaged her gums"
-        },
-        {
-          "label": "D",
-          "text": "Rising estrogen levels changed her mucosal environment"
-        },
-        {
-          "label": "E",
-          "text": "The infection spread from another resident who shares her denture cup"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Oral trauma, classically from poorly fitting dentures, is a third route to thrush besides antibiotics and immunosuppression.",
-        "whyCorrect": "Thrush most commonly follows antibiotic use or immunosuppression, but oral trauma can also cause it. Poorly fitting dentures rub against and damage the gums, which can lead to infection by Candida spp. or by the other bacteria in the mouth.",
-        "whyWrongByChoice": {
-          "A": "Colonization of a pre-existing cavity by inhaled spores describes aspergilloma in the lung, not thrush.",
-          "B": "The stem specifies that she has had no recent antibiotic exposure, so loss of flora from antibiotics cannot explain it.",
-          "D": "Increased estrogen is a risk factor for vulvovaginal candidiasis, not for oral thrush.",
-          "E": "Candida spp. cause disease by overgrowth of the patient's own normal flora, not by person-to-person spread."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "thrush",
-        "oral trauma",
-        "risk factors"
-      ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
-      "tier": "core"
-    },
-    {
-      "id": "mi44-008",
-      "stem": "A man with severe immunosuppression is being treated for thrush. He now reports retrosternal chest discomfort and pain with swallowing, and his oral infection is presumed to have extended beyond the mouth. Which of the following complications has most likely developed?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Balanitis"
-        },
-        {
-          "label": "B",
-          "text": "Endocarditis"
-        },
-        {
-          "label": "C",
-          "text": "Esophagitis"
-        },
-        {
-          "label": "D",
-          "text": "Meningitis"
-        },
-        {
-          "label": "E",
-          "text": "Pyelonephritis"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "In severe immunosuppression, thrush can spread beyond the mouth to the pharynx and esophagus, producing Candida esophagitis.",
-        "whyCorrect": "Esophagitis is one of the five superficial Candida infections and is the direct downstream extension of thrush. Patients with severe immunosuppression are the ones in whom the infection spreads past the oropharynx.",
-        "whyWrongByChoice": {
-          "A": "Balanitis is a superficial infection of the penis and is unrelated to extension of oral disease.",
-          "B": "Candida endocarditis follows hematogenous dissemination, not contiguous spread from the mouth.",
-          "D": "Candida meningitis is a manifestation of disseminated invasive disease in severely ill patients.",
-          "E": "Pyelonephritis arises from an ascending urinary tract infection, not from oral thrush."
+          "B": "Chitin adds rigidity to the wall but is not the echinocandin target.",
+          "C": "Ergosterol is bound by polyenes such as amphotericin B and nystatin.",
+          "D": "Mannoproteins aid cell integrity and immune recognition but are not the echinocandin target.",
+          "E": "Peptidoglycan is the main component of bacterial, not fungal, cell walls."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "thrush",
-        "esophagitis",
-        "immunosuppression"
+        "echinocandins",
+        "mechanism"
       ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
-      "tier": "core"
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi44-009",
-      "stem": "A 26-year-old woman presents with vulvar itching and a thick, white, curd-like vaginal discharge. She has taken no antibiotics recently, has no history of diabetes, and is not immunosuppressed. Which element of her history is the most likely predisposing factor?",
+      "id": "mi84-006",
+      "stem": "A patient with a systemic mycosis is treated with amphotericin B. How does this drug kill the fungus?",
       "choices": [
         {
           "label": "A",
-          "text": "She eats a diet that is high in refined sugars"
+          "text": "Binds a membrane sterol, forming pores"
         },
         {
           "label": "B",
-          "text": "She exercises at a gym three times every week"
+          "text": "Blocks β-glucan synthesis in the wall"
         },
         {
           "label": "C",
-          "text": "She recently began combined oral contraceptives"
+          "text": "Inhibits NFκB in the fungal nucleus"
         },
         {
           "label": "D",
-          "text": "She recently traveled to a hot and humid climate"
+          "text": "Lyses cells by blocking chitin linkage"
         },
         {
           "label": "E",
-          "text": "She uses only unscented laundry soap at home"
+          "text": "Prevents fusion of fungal hyphae"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": {
-        "summary": "Increased estrogen levels, including from birth control, raise the risk of vulvovaginal candidiasis.",
-        "whyCorrect": "Risk factors for yeast infections are antibiotic use, increased estrogen levels from pregnancy, birth control, or hormone therapy, diabetes, immunosuppression, and anything that alters vaginal pH. The stem excludes antibiotics, diabetes, and immunosuppression, leaving the estrogen exposure from her oral contraceptive.",
+        "summary": "Polyenes (amphotericin B, nystatin) bind ergosterol and form membrane pores that leak ions.",
+        "whyCorrect": "Polyenes such as amphotericin B and nystatin bind ergosterol in the fungal membrane, creating holes that let ions leak out, leading to fungal death.",
         "whyWrongByChoice": {
-          "A": "Dietary sugar is not among the listed risk factors for vulvovaginal candidiasis.",
-          "B": "Routine exercise is not one of the identified predisposing factors for this infection.",
-          "D": "Heat and humidity predispose to Candida intertrigo in skin folds, not to vulvovaginal candidiasis.",
-          "E": "Using unscented soap does not alter vaginal pH and is not a risk factor."
+          "B": "This is the mechanism of echinocandins.",
+          "C": "NFκB inhibition is how corticosteroids cause local immunosuppression, not a polyene action.",
+          "D": "Amphotericin acts on the membrane, not on chitin.",
+          "E": "Hyphal fusion (plasmogamy) is part of sexual reproduction and is not a polyene target."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "vulvovaginal candidiasis",
-        "risk factors",
-        "estrogen"
+        "polyenes",
+        "mechanism"
       ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
-      "tier": "core"
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi44-010",
-      "stem": "A 58-year-old uncircumcised man with poorly controlled type 2 diabetes reports several days of burning, tenderness, and itching of the glans and foreskin. Examination shows inflammation with a curd-like exudate beneath the foreskin. Which of the following most likely contributed to his infection?",
+      "id": "mi84-007",
+      "stem": "A 46-year-old woman receiving IV amphotericin B for disseminated fungal infection develops muscle weakness and palpitations on day 6. Which laboratory abnormality is most likely, and what is its mechanism?",
       "choices": [
         {
           "label": "A",
-          "text": "A recent course of corticosteroids for an asthma flare"
+          "text": "High glucose from insulin resistance"
         },
         {
           "label": "B",
-          "text": "A recent surgical procedure on the genitourinary tract"
+          "text": "High potassium from fungal cell lysis"
         },
         {
           "label": "C",
-          "text": "Failure to retract and clean the prepuce regularly"
+          "text": "Low hemoglobin from hemolysis"
         },
         {
           "label": "D",
-          "text": "Prior instrumentation of the urethra with a catheter"
+          "text": "Low potassium from renal tubular leak"
         },
         {
           "label": "E",
-          "text": "Recent sexual contact with a partner who has urethritis"
+          "text": "Low sodium from free water retention"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": {
-        "summary": "Candida balanitis is favored by diabetes, obesity, immunosuppression, and being uncircumcised with inadequate hygiene under the foreskin.",
-        "whyCorrect": "Failure to clean properly underneath the foreskin leads to overgrowth of normal flora and potentially to infection. Candida balanitis presents with pain, tenderness, burning, and pruritus of the foreskin or penis developing over several days, often with a curd-like or purulent exudate. Having a partner with a vulvovaginal yeast infection also increases risk.",
+        "summary": "Amphotericin B causes hypokalemia by perforating renal collecting duct cells; monitor electrolytes.",
+        "whyCorrect": "Amphotericin's similarity-based binding to sterols in human membranes perforates the renal tubular collecting duct, letting potassium leak into the urine. Serum potassium can drop precipitously, so electrolytes must be monitored.",
         "whyWrongByChoice": {
-          "A": "Corticosteroids are a listed risk for invasive Aspergillus disease, not a described cause of balanitis here.",
-          "B": "Recent surgery is a risk factor for invasive candidiasis, not for this superficial infection.",
-          "D": "Urethral catheters predispose to urinary tract infection, not to inflammation of the glans and foreskin.",
-          "E": "A partner with vulvovaginal candidiasis raises risk, but urethritis in a partner is not a listed risk factor for Candida balanitis."
+          "A": "Hyperglycemia is not the amphotericin adverse effect emphasized.",
+          "B": "Amphotericin causes potassium loss into the urine, producing hypokalemia.",
+          "C": "Hemolytic anemia is not the key amphotericin effect; hypokalemia is.",
+          "E": "Hyponatremia is not the emphasized amphotericin effect."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "amphotericin b",
+        "adverse effects"
+      ],
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi84-008",
+      "stem": "A 22-year-old woman with asthma who uses a high-dose inhaled corticosteroid develops white plaques on her tongue and buccal mucosa. Which mechanism best explains why this infection developed?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Acquisition of conidia from bat guano"
+        },
+        {
+          "label": "B",
+          "text": "Dermatophyte keratinase digesting mucosa"
+        },
+        {
+          "label": "C",
+          "text": "Direct ergosterol damage to oral cells"
+        },
+        {
+          "label": "D",
+          "text": "Inhaled mold spores germinating in tissue"
+        },
+        {
+          "label": "E",
+          "text": "Local immunosuppression via NFκB block"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Inhaled corticosteroids inhibit NFκB, causing local immunosuppression that lets resident Candida overgrow (thrush).",
+        "whyCorrect": "Inhaled corticosteroids inhibit the transcription factor NFκB, causing local immunosuppression. Candida, normally present in the mouth, can then overgrow, producing thrush (an endogenous infection).",
+        "whyWrongByChoice": {
+          "A": "Inhaled conidia from bird or bat droppings cause histoplasmosis, an exogenous infection.",
+          "B": "Dermatophytes infect keratinized skin, hair, and nails, not the oral mucosa.",
+          "C": "Ergosterol is a fungal sterol; corticosteroids do not act through it.",
+          "D": "Thrush arises from overgrowth of resident Candida, not new inhaled spores."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "balanitis",
-        "Candida",
-        "risk factors"
+        "candida",
+        "thrush"
       ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
-      "tier": "core"
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi44-011",
-      "stem": "An obese 45-year-old woman has a rash beneath both breasts. The involved skin is red, moist, and shiny, described as beefy in appearance, and several small pustules sit just beyond the border of the main rash. Which combination of local factors best explains this presentation?",
+      "id": "mi84-009",
+      "stem": "A 63-year-old man with neutropenia after induction chemotherapy develops fever and hypotension; blood cultures grow a fungus that is part of normal human flora and that later seeds his liver, spleen, and eyes. Which genus is most likely, being the most common fungal cause of sepsis?",
       "choices": [
         {
           "label": "A",
-          "text": "Cold air, wind exposure, and chronic scratching"
+          "text": "Blastomyces"
         },
         {
           "label": "B",
-          "text": "Contact with detergents, dyes, and added fragrances"
+          "text": "Candida"
         },
         {
           "label": "C",
-          "text": "Friction, moisture, and heat within the skin folds"
+          "text": "Histoplasma"
         },
         {
           "label": "D",
-          "text": "Sun exposure, dryness, and repeated shaving of the area"
+          "text": "Mucor"
         },
         {
           "label": "E",
-          "text": "Venous stasis, dependent edema, and poor arterial flow"
+          "text": "Trichophyton"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Candida, an endogenous fungus, is the most common fungal cause of sepsis in the immunocompromised.",
+        "whyCorrect": "In severely immunocompromised patients, Candida spp. can cause severe disseminated disease. Among fungi, Candida spp. are the most common cause of sepsis, and virtually any organ can be infected once dissemination occurs. Candida is endogenous flora.",
+        "whyWrongByChoice": {
+          "A": "Blastomyces is an exogenous, thermally dimorphic soil fungus, not normal flora.",
+          "C": "Histoplasma is exogenous, acquired from soil with bird or bat droppings.",
+          "D": "Mucor is an opportunistic mold, not a member of normal flora or the leading fungal cause of sepsis.",
+          "E": "Dermatophytes are exogenous and cause superficial infections of skin, hair, and nails."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "candida",
+        "sepsis"
+      ],
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi84-010",
+      "stem": "Which statement best describes fungal conidia?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Asexual spores that spread by air or water"
+        },
+        {
+          "label": "B",
+          "text": "Branching filaments that absorb nutrients"
+        },
+        {
+          "label": "C",
+          "text": "Cross-walls dividing hyphae into segments"
+        },
+        {
+          "label": "D",
+          "text": "Diploid zygotes from fused hyphal nuclei"
+        },
+        {
+          "label": "E",
+          "text": "Single free-living cells that divide by budding"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Conidia are haploid asexual spores that disperse by air and water to form new colonies.",
+        "whyCorrect": "Conidia (fungal spores) are produced by asexual reproduction; they are haploid, mobile, have few metabolic demands, withstand harsh environments, and travel by air or water to start new colonies. They can be inhaled or land on skin.",
+        "whyWrongByChoice": {
+          "B": "Hyphae scour the environment and absorb nutrients.",
+          "C": "These are septa.",
+          "D": "The diploid zygote forms after nuclear fusion during sexual reproduction.",
+          "E": "These are yeasts."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "conidia",
+        "reproduction"
+      ],
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
+      "tier": "core"
+    },
+    {
+      "id": "mi84-011",
+      "stem": "A patient with suspected invasive fungal infection needs both identification of the fungus to the species level and antifungal susceptibility testing. Which diagnostic approach is the gold standard for this, despite its main drawback?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Antigen detection, though it needs a biopsy"
+        },
+        {
+          "label": "B",
+          "text": "Culture, though results take days to weeks"
+        },
+        {
+          "label": "C",
+          "text": "Direct microscopy, though it misses yeasts"
+        },
+        {
+          "label": "D",
+          "text": "Histopathology, though it requires culture"
+        },
+        {
+          "label": "E",
+          "text": "Serology, though IgM appears only late"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Culture is the gold standard (species ID and susceptibility testing) but takes days to weeks.",
+        "whyCorrect": "Culture is generally the gold standard because it provides species-level identification and enables antifungal susceptibility testing, but it often requires days to weeks and may have limited sensitivity for certain infections.",
+        "whyWrongByChoice": {
+          "A": "Antigen detection uses antibodies against fungal polysaccharides or proteins; it is not the gold standard for susceptibility testing.",
+          "C": "Direct microscopy shows size and shape but does not give susceptibility data.",
+          "D": "Histopathology quickly highlights a fungus but does not give species identification and susceptibilities.",
+          "E": "Serology detects host IgM or IgG; it cannot provide susceptibility testing."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "diagnosis",
+        "culture"
+      ],
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
+      "tier": "core"
+    },
+    {
+      "id": "mi84-012",
+      "stem": "Fungal infections are classified as endogenous or exogenous. Which infection is endogenous?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Blastomycosis from soil"
+        },
+        {
+          "label": "B",
+          "text": "Histoplasmosis from guano"
+        },
+        {
+          "label": "C",
+          "text": "Oral thrush from Candida"
+        },
+        {
+          "label": "D",
+          "text": "Pneumonia from Cryptococcus"
+        },
+        {
+          "label": "E",
+          "text": "Tinea corporis (ringworm)"
         }
       ],
       "correctAnswer": "C",
       "explanation": {
-        "summary": "Candida intertrigo is inflammation of the skin folds driven by friction, moisture, and heat, with beefy red skin and satellite pustules.",
-        "whyCorrect": "Superficial Candida skin infections are often classified as intertrigo, inflammation of the skin folds, and are associated with friction, moisture, and heat. The presentation is described as beefy because the skin is red, moist, and shiny like raw beef, and satellite pustules may be present.",
+        "summary": "Endogenous mycoses (e.g., Candida thrush) come from normal flora; Histoplasma, Blastomyces, Coccidioides, Cryptococcus, and dermatophytes are exogenous.",
+        "whyCorrect": "Endogenous infections arise from proliferation of fungi in our normal flora, such as Candida overgrowth causing thrush. Exogenous fungi are not normal flora; examples include Histoplasma, Blastomyces, Coccidioides, Cryptococcus, and dermatophytes.",
         "whyWrongByChoice": {
-          "A": "Cold and wind do not create the warm, damp fold environment in which Candida spp. overgrow.",
-          "B": "Detergents and fragrances produce contact dermatitis, which is not the Candida skin infection described.",
-          "D": "Sun exposure and dryness are the opposite of the moist, occluded environment that favors intertrigo.",
-          "E": "Venous stasis and arterial insufficiency cause lower leg skin changes, not fold infection with satellite pustules."
+          "A": "Blastomyces is an exogenous soil fungus.",
+          "B": "Histoplasma is an exogenous fungus acquired from soil with bird or bat droppings.",
+          "D": "Cryptococcus is listed as an exogenous fungus.",
+          "E": "Dermatophytes cause exogenous infections."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "intertrigo",
-        "Candida",
-        "skin infection"
+        "endogenous",
+        "exogenous"
       ],
-      "topicId": "candida-and-aspergillus-spp",
-      "topicName": "Candida and Aspergillus spp.",
-      "tier": "core"
+      "topicId": "mycology-an-introduction-2026",
+      "topicName": "Mycology: An Introduction",
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi44-012",
-      "stem": "A 9-month-old infant who is finishing a course of amoxicillin for otitis media and recovering from several days of diarrhea develops a rash in the diaper area. The rash consists of beefy red plaques, papules, and pustules that scale when they rupture, and the skin folds are the worst affected. Which of the following is the most likely cause?",
+      "id": "mi85-001",
+      "stem": "A 34-year-old man with advanced HIV infection has white patches on his tongue and buccal mucosa. A tongue depressor easily scrapes the patches away, leaving mildly erythematous mucosa. Which of the following is the most likely cause?",
       "choices": [
         {
           "label": "A",
@@ -1099,46 +574,562 @@
         },
         {
           "label": "B",
-          "text": "Candida albicans"
+          "text": "Aspergillus niger"
         },
         {
           "label": "C",
-          "text": "Epstein-Barr virus"
+          "text": "Candida albicans"
         },
         {
           "label": "D",
-          "text": "Staphylococcus saprophyticus"
+          "text": "Epstein-Barr virus"
         },
         {
           "label": "E",
-          "text": "Streptococcus pyogenes"
+          "text": "Staphylococcus aureus"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": {
-        "summary": "Diaper rash is often caused by Candida spp., especially after diarrhea, infrequent diaper changes, or recent antibiotics.",
-        "whyCorrect": "Candida diaper rash presents as beefy red plaques, papules, and pustules that scale when ruptured, with the skin folds most severely involved. A recent history of diarrhea, infrequent diaper changes, or recent antibiotic use are the commonly associated exposures, and this infant has two of the three.",
+        "summary": "Thrush is scrapable white plaques from Candida overgrowth; oral hairy leukoplakia (EBV) does not scrape off.",
+        "whyCorrect": "Curd-like white oral patches that come off with moderate scraping in an immunosuppressed patient are thrush, oropharyngeal overgrowth of Candida spp., most often C. albicans. The lecture's quick discriminator is scraping: thrush comes off, oral hairy leukoplakia caused by EBV does not.",
         "whyWrongByChoice": {
-          "A": "Aspergillus spp. are environmental molds causing lung and sinus disease, not diaper dermatitis.",
-          "C": "Epstein-Barr virus causes hairy cell leukoplakia in the mouth, not a diaper-area rash.",
-          "D": "S. saprophyticus is a cause of urinary tract infection, not of diaper dermatitis.",
-          "E": "S. pyogenes can cause diaper rash and cheilitis, but the beefy fold-predominant rash following antibiotics and diarrhea points to Candida."
+          "A": "Aspergillus is an environmental mold that causes pulmonary disease; it does not cause curd-like oral plaques.",
+          "B": "A. niger is an environmental mold identified by black colonies; it does not cause scrapable oral plaques.",
+          "D": "EBV causes oral hairy leukoplakia, which also gives white patches in immunocompromised patients but does not come off with scraping.",
+          "E": "S. aureus can cause or coinfect angular cheilitis, but it does not produce removable white plaques on the tongue."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "diaper rash",
-        "Candida",
-        "pediatrics"
+        "thrush",
+        "oral lesions"
       ],
-      "topicId": "candida-and-aspergillus-spp",
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi85-002",
+      "stem": "A 27-year-old woman at 30 weeks' gestation reports vulvar itching and a thick, white, curd-like vaginal discharge. Which feature of her history most directly raises her risk for this infection?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Decreased vaginal glycogen"
+        },
+        {
+          "label": "B",
+          "text": "Increased estrogen levels"
+        },
+        {
+          "label": "C",
+          "text": "Increased progesterone-driven immunity"
+        },
+        {
+          "label": "D",
+          "text": "Recent dermatophyte exposure"
+        },
+        {
+          "label": "E",
+          "text": "Reduced vaginal colonization by yeast"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Pregnancy raises estrogen, a listed risk factor for vulvovaginal candidiasis.",
+        "whyCorrect": "Vulvovaginal candidiasis presents with itching and thick, white, curd-like discharge. The lecture's risk factors are antibiotic use, increased estrogen (pregnancy, birth control, hormone therapy), diabetes, immunosuppression, and altered vaginal pH; pregnancy acts through increased estrogen.",
+        "whyWrongByChoice": {
+          "A": "The lecture lists increased estrogen, antibiotics, diabetes, immunosuppression and altered vaginal pH as risk factors; decreased glycogen is not among them.",
+          "C": "Not a lecture risk factor; the lecture attributes pregnancy risk to raised estrogen.",
+          "D": "Dermatophytes cause tinea of skin, hair and nails, not curd-like vaginal discharge.",
+          "E": "Candida spp. are normal vaginal flora; disease follows overgrowth, not reduced colonization."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "vulvovaginal",
+        "risk factors"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
       "topicName": "Candida and Aspergillus spp.",
       "tier": "core"
+    },
+    {
+      "id": "mi85-003",
+      "stem": "A yeast is isolated from the blood of an ICU patient. The laboratory suspends the isolate in serum and incubates it at 37 C for 3 hours; wet mount then shows short hyphal outgrowths arising directly from the yeast cells. Which genus does this result identify?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aspergillus"
+        },
+        {
+          "label": "B",
+          "text": "Blastomyces"
+        },
+        {
+          "label": "C",
+          "text": "Candida"
+        },
+        {
+          "label": "D",
+          "text": "Histoplasma"
+        },
+        {
+          "label": "E",
+          "text": "Trichophyton"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Germ tubes formed in serum at 37 C for 2-4 hours are a dead giveaway for Candida spp.",
+        "whyCorrect": "Germ tubes are early hyphal growth emerging from yeast cells. Growing Candida yeast in human or animal serum at 37 C for 2-4 hours stimulates germ tube formation, which the lecture calls a dead giveaway for Candida spp.",
+        "whyWrongByChoice": {
+          "A": "Aspergillus exists only as a mold and has no yeast form to put into serum.",
+          "B": "Blastomyces is a thermally dimorphic fungus recognized by broad-based budding yeast, not serum-induced outgrowths.",
+          "D": "Histoplasma is a thermally dimorphic fungus; serum-induced germ tube formation is not its identifying test.",
+          "E": "Trichophyton is a dermatophyte of skin, hair and nails, not a bloodstream yeast."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "lab id",
+        "germ tube"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi85-004",
+      "stem": "A 61-year-old man is in the ICU for 12 days after emergency bowel surgery. He has a central venous catheter and has received broad-spectrum antibiotics for a week. He develops new fever and hypotension. Which organism's bloodstream infection is most specifically favored by this combination of exposures?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aspergillus spp."
+        },
+        {
+          "label": "B",
+          "text": "Candida spp."
+        },
+        {
+          "label": "C",
+          "text": "Dermatophyte spp."
+        },
+        {
+          "label": "D",
+          "text": "Epstein-Barr virus"
+        },
+        {
+          "label": "E",
+          "text": "Staphylococcus saprophyticus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Critical illness, central lines, broad-spectrum antibiotics and recent surgery are the risk factors for invasive candidiasis.",
+        "whyCorrect": "The lecture's at-risk groups for invasive candidiasis are immunosuppressed and critically ill patients, those with a central venous catheter, those receiving broad-spectrum antibiotics, and recent surgical patients. Candidemia is the most common invasive Candida disease, and antibiotics favor fungi by suppressing competing bacteria.",
+        "whyWrongByChoice": {
+          "A": "Aspergillus is acquired by inhaling environmental conidia and threatens patients with neutropenia or lung disease; catheters and antibiotics are not its classic setup.",
+          "C": "Dermatophytes cause superficial skin, hair and nail infections, not bloodstream infection.",
+          "D": "EBV causes oral hairy leukoplakia in immunocompromised patients, not catheter-related fungemia.",
+          "E": "S. saprophyticus is a cause of community UTIs in the lecture, not a fungus favored by antibiotic pressure."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "invasive",
+        "risk factors"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi85-005",
+      "stem": "A hospitalized patient develops a bloodstream yeast infection. The isolate is identified as a multidrug-resistant species that is rarely seen in the U.S., is usually resistant to fluconazole, and is sometimes resistant to amphotericin B. Which antifungal class is this species most often susceptible to, though at a higher MIC than C. albicans?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Allylamines"
+        },
+        {
+          "label": "B",
+          "text": "Azoles"
+        },
+        {
+          "label": "C",
+          "text": "Echinocandins"
+        },
+        {
+          "label": "D",
+          "text": "Griseofulvin-type agents"
+        },
+        {
+          "label": "E",
+          "text": "Polyenes"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "C. auris: mostly fluconazole resistant, 13-35% amphotericin B resistant, usually echinocandin susceptible at higher MICs.",
+        "whyCorrect": "The lecture describes C. auris as commonly multidrug resistant: most isolates resist fluconazole and 13-35% resist amphotericin B, but most remain susceptible to all the echinocandins, although the MIC needed is higher than for C. albicans. Hospital-acquired infections carry 30-72% mortality even with treatment.",
+        "whyWrongByChoice": {
+          "A": "Not named in the lecture for C. auris; the lecture states most isolates are susceptible to all echinocandins.",
+          "B": "Most C. auris isolates are resistant to fluconazole, so azoles are the least reliable class.",
+          "D": "Not part of the lecture's C. auris susceptibility profile.",
+          "E": "Between 13% and 35% of C. auris isolates are resistant to amphotericin B, a polyene, so this class is not the one most reliably active."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "candida auris",
+        "resistance"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi85-006",
+      "stem": "A 70-year-old man treated for pulmonary tuberculosis years ago has months of worsening cough, weight loss and blood-streaked sputum. CT shows a mobile rounded mass sitting inside an old upper-lobe cavity. Sputum shows septate hyphae with acute-angle branching. Which management is most appropriate for this lesion?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Antifungal therapy alone for six weeks"
+        },
+        {
+          "label": "B",
+          "text": "Corticosteroids to blunt the allergic response"
+        },
+        {
+          "label": "C",
+          "text": "Observation with repeat imaging only"
+        },
+        {
+          "label": "D",
+          "text": "Restarting the antituberculous drug regimen"
+        },
+        {
+          "label": "E",
+          "text": "Surgical removal plus antifungal therapy"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Aspergilloma = Aspergillus growing as a mass in a pre-existing cavity; treat with surgery plus antifungals.",
+        "whyCorrect": "Aspergillus can invade a pre-existing lung cavity (from TB, sarcoidosis, cancer or trauma) and grow into a fungal ball, causing progressive cough, weight loss and hemoptysis over weeks to months. Because of the mass, the lecture states a combination of surgery to remove the fungal ball and antifungals is required.",
+        "whyWrongByChoice": {
+          "A": "Because the fungal ball is a mass, the lecture says a combination of surgery and antifungals is required, not drugs alone.",
+          "B": "Steroids address allergic disease such as ABPA and are themselves an Aspergillus risk factor; they do not remove a fungal ball.",
+          "C": "The patient has progressive symptoms and hemoptysis; the lecture's treatment is surgery plus antifungals.",
+          "D": "The cavity is a residue of old TB; the new mass with septate acute-angle hyphae is a fungal ball, not TB relapse."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "aspergilloma",
+        "treatment"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi85-007",
+      "stem": "A 19-year-old woman with cystic fibrosis has episodes of wheezing that resemble her usual disease flares, along with fever, malaise and coughing up brownish mucus plugs. Which process best explains her illness?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Airway colonization by a mold that keeps releasing spores"
+        },
+        {
+          "label": "B",
+          "text": "Fungal ball growing inside an old lung cavity"
+        },
+        {
+          "label": "C",
+          "text": "Hyphae invading pulmonary blood vessels during neutropenia"
+        },
+        {
+          "label": "D",
+          "text": "Inhaled spores in a farmer causing immune-complex injury"
+        },
+        {
+          "label": "E",
+          "text": "Yeast spreading from the gut through a central catheter"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "ABPA = Aspergillus colonizing the lungs of asthma or CF patients and sporulating, causing allergic inflammation.",
+        "whyCorrect": "ABPA differs from hypersensitivity pneumonitis because Aspergillus actually colonizes the lungs, usually in asthma or cystic fibrosis, then sporulates and floods the lungs with conidia. This drives inflammation and allergic reactions that mimic asthma exacerbations, with bronchial obstruction, fever, malaise, brownish mucus plugs and sometimes hemoptysis.",
+        "whyWrongByChoice": {
+          "B": "That is aspergilloma, which requires a pre-existing cavity and does not produce an asthma-like allergic picture.",
+          "C": "That describes invasive pulmonary aspergillosis in severe immunosuppression, not an allergic process in CF.",
+          "D": "That is hypersensitivity pneumonitis from inhaling spores, which does not require colonization of the lungs.",
+          "E": "That is the route for candidemia, not an allergic airway disease."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "abpa",
+        "asthma"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi85-008",
+      "stem": "Lung tissue from a neutropenic patient with a fatal pneumonia is stained with GMS. Only filamentous forms are seen: narrow hyphae with regular cross-walls that branch at angles under 45 degrees, and no yeast cells. Which organism is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aspergillus spp."
+        },
+        {
+          "label": "B",
+          "text": "Blastomyces spp."
+        },
+        {
+          "label": "C",
+          "text": "Candida spp."
+        },
+        {
+          "label": "D",
+          "text": "Histoplasma spp."
+        },
+        {
+          "label": "E",
+          "text": "Trichophyton spp."
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Aspergillus: mold-only, septate hyphae with acute-angle (<45 degree) branching.",
+        "whyCorrect": "Aspergillus spp. exist only as molds with no yeast form, so patient samples show only hyphae. The hyphae are septate and branch at acute angles, usually below 45 degrees, which distinguishes Aspergillus from Candida, whose samples contain both yeast and hyphae.",
+        "whyWrongByChoice": {
+          "B": "Blastomyces appears as yeast with broad-based budding in tissue.",
+          "C": "Candida samples typically show a mix of yeast and hyphae, often with germ tubes, rather than hyphae only.",
+          "D": "Histoplasma appears as small yeast in tissue, not branching hyphae.",
+          "E": "Trichophyton is a dermatophyte infecting keratinized tissue, not the lungs of neutropenic patients."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "lab id",
+        "morphology"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi85-009",
+      "stem": "A 45-year-old woman with prolonged neutropenia after chemotherapy for leukemia has fever, pleuritic chest pain and cough. CT shows nodules with surrounding ground-glass opacities; one nodule later cavitates with a crescent of air around a central mass. Which diagnosis is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Allergic bronchopulmonary aspergillosis"
+        },
+        {
+          "label": "B",
+          "text": "Hypersensitivity pneumonitis"
+        },
+        {
+          "label": "C",
+          "text": "Invasive pulmonary aspergillosis"
+        },
+        {
+          "label": "D",
+          "text": "Oropharyngeal candidiasis"
+        },
+        {
+          "label": "E",
+          "text": "Vulvovaginal candidiasis"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "IPA in severe immunosuppression: nodules with ground-glass halo, later cavitation with an air-crescent sign.",
+        "whyCorrect": "IPA occurs in severe immunosuppression such as prolonged neutropenia. Imaging usually shows nodules with surrounding ground-glass opacities, and cavitation with an air-crescent sign may follow. The lecture stresses that these findings are not specific, so diagnosis combines history, exclusion, radiology and laboratory identification.",
+        "whyWrongByChoice": {
+          "A": "ABPA occurs in asthma or CF and causes allergic airway disease, not angio-invasive nodules in a neutropenic host.",
+          "B": "Hypersensitivity pneumonitis is an immune-complex reaction to inhaled spores in exposed workers, not nodular disease during neutropenia.",
+          "D": "Thrush is a superficial oral infection, not a pulmonary nodular process.",
+          "E": "A genital yeast infection is unrelated to pulmonary nodules."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "ipa",
+        "imaging"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi85-010",
+      "stem": "A bone marrow transplant recipient has new pulmonary nodules. Physicians send blood and bronchoalveolar lavage fluid for an antigen test that detects a cell wall component of the suspected mold. Which component is being detected?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Capsular polysaccharide"
+        },
+        {
+          "label": "B",
+          "text": "Chitin synthase"
+        },
+        {
+          "label": "C",
+          "text": "Ergosterol"
+        },
+        {
+          "label": "D",
+          "text": "Galactomannan"
+        },
+        {
+          "label": "E",
+          "text": "Peptidoglycan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "The galactomannan antigen test detects an Aspergillus cell wall component in blood or respiratory fluid.",
+        "whyCorrect": "Galactomannan is a component of the Aspergillus cell wall, and antigen kits detect it in blood or respiratory fluids. Because the lecture describes the kits as having poor sensitivity, results are paired with other diagnostic methods such as culture, staining and serum Aspergillus IgG.",
+        "whyWrongByChoice": {
+          "A": "A capsule is not part of the lecture's Aspergillus testing; the antigen test targets galactomannan in the cell wall.",
+          "B": "This is an enzyme, not the cell wall antigen the lecture's kit detects.",
+          "C": "Ergosterol is a fungal membrane sterol, not the antigen measured in this test.",
+          "E": "Peptidoglycan is a bacterial cell wall polymer and does not identify a mold."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "lab id",
+        "antigen"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi85-011",
+      "stem": "A patient with suspected disseminated fungal infection has a positive serum assay for a polysaccharide found in the cell walls of fungi. What is the main limitation of this result?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It can only be performed on skin and nail scrapings"
+        },
+        {
+          "label": "B",
+          "text": "It cannot identify which fungus is the cause"
+        },
+        {
+          "label": "C",
+          "text": "It detects only Candida auris isolates"
+        },
+        {
+          "label": "D",
+          "text": "It reports DNA by magnetic resonance"
+        },
+        {
+          "label": "E",
+          "text": "It requires 2-4 weeks of culture first"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Beta-D-glucan is in fungal cell walls generally, so a positive assay must be paired with other methods to name the fungus.",
+        "whyCorrect": "The beta-D-glucan assay detects a polysaccharide present in fungal cell walls. Because many fungi have it, the test cannot say which fungus is causing the infection, so it is paired with other identification methods to confirm a diagnosis.",
+        "whyWrongByChoice": {
+          "A": "The assay is run on patient samples such as blood; skin samples are handled by KOH prep and staining.",
+          "C": "Beta-D-glucan is a general fungal cell wall component, so the test is not specific to any species.",
+          "D": "That describes T2Candida, not the beta-D-glucan assay.",
+          "E": "It is a non-culture technique used precisely because cultures are slow and often negative."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "beta-d-glucan",
+        "diagnosis"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi85-012",
+      "stem": "A 66-year-old man with COPD has had slowly worsening cough, fatigue, night sweats, anorexia and weight loss for over a year. Serial CT scans show expanding nodules with new cavities. He is not neutropenic. How does this form of mold lung disease differ from invasive pulmonary aspergillosis?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is caused by inhaled spores without colonization"
+        },
+        {
+          "label": "B",
+          "text": "It never progresses to more aggressive disease"
+        },
+        {
+          "label": "C",
+          "text": "It occurs only in people with no lung disease"
+        },
+        {
+          "label": "D",
+          "text": "It progresses over months to years rather than weeks to months"
+        },
+        {
+          "label": "E",
+          "text": "It shows yeast with germ tubes rather than septate hyphae in tissue"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "CPA progresses over months to years (IPA over weeks to months) and may worsen if immunosuppression continues.",
+        "whyCorrect": "The lecture contrasts the two: IPA evolves over weeks to months, while CPA progresses over months to years as hyphae expand, causing nodules and cavitation. CPA symptoms (cough, hemoptysis, dyspnea, chest pain, sweats, anorexia, weight loss, fatigue) can mimic the underlying lung disease.",
+        "whyWrongByChoice": {
+          "A": "That describes hypersensitivity pneumonitis, not CPA, in which hyphae expand within the lung.",
+          "B": "If immunosuppression continues, CPA may progress to more aggressive forms and hematogenous spread.",
+          "C": "The lecture stresses that pre-existing lung disease or immunosuppression is the setting for chronic aspergillosis.",
+          "E": "Both forms are Aspergillus, which exists only as septate hyphae; germ tubes are a Candida feature."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "cpa",
+        "time course"
+      ],
+      "topicId": "candida-and-aspergillus-spp-2026",
+      "topicName": "Candida and Aspergillus spp.",
+      "tier": "core",
+      "hy": true
     },
     {
       "id": "mipic-067",
-      "topicId": "candida-and-aspergillus-spp",
+      "topicId": "candida-and-aspergillus-spp-2026",
       "topicName": "Candida and Aspergillus spp.",
       "stem": "A stained preparation of a sample from a hospitalized patient with a central venous catheter is shown. Which organism is this?",
       "choices": [
@@ -1885,433 +1876,55 @@
       "source": "micro-picqbank"
     },
     {
-      "id": "mi46-001",
-      "stem": "A pharmacology instructor asks why antifungal drugs can be given to patients at all, given that fungi and humans are both eukaryotes that require an aerobic environment. Which of the following components of the fungal cell provides the clearest opportunity for selective toxicity?",
+      "id": "mi87-001",
+      "stem": "A 52-year-old man with disseminated fungal infection is started on intravenous amphotericin B. The drug binds a sterol unique to the fungal membrane and creates channels through which intracellular ions leak out. Which membrane component does it bind?",
       "choices": [
         {
           "label": "A",
-          "text": "Cholesterol within the plasma membrane"
+          "text": "Beta-glucan"
         },
         {
           "label": "B",
-          "text": "Ergosterol within the plasma membrane"
+          "text": "Chitin"
         },
         {
           "label": "C",
-          "text": "Lipopolysaccharide within the outer leaflet"
+          "text": "Cholesterol"
         },
         {
           "label": "D",
-          "text": "Peptidoglycan within the cell envelope"
+          "text": "Ergosterol"
         },
         {
           "label": "E",
-          "text": "Phosphatidylcholine within the lipid bilayer"
+          "text": "Lanosterol"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "D",
       "explanation": {
-        "summary": "Ergosterol is the sterol unique to fungal cell membranes and is a principal antifungal target.",
-        "whyCorrect": "Fungi are eukaryotic and share most cellular machinery with human cells, which is exactly why antifungal therapy risks host toxicity. Their membranes are unique in containing ergosterol rather than cholesterol. Polyenes bind ergosterol directly, and azoles and terbinafine block its synthesis, so ergosterol is the basis for selective toxicity.",
+        "summary": "Amphotericin B binds membrane ergosterol and forms pores, killing the fungal cell.",
+        "whyCorrect": "Amphotericin B is a polyene that binds ergosterol in the fungal cell membrane and forms pores that allow intracellular ions to escape, leading to fungal cell death. Ergosterol is found only in fungal membranes, which is the basis of selective toxicity.",
         "whyWrongByChoice": {
-          "A": "Cholesterol is the sterol of human membranes; it is the reason polyenes still cause host toxicity, not a selective target.",
-          "C": "Lipopolysaccharide is found in the outer membrane of gram-negative bacteria and is absent from fungi.",
-          "D": "Peptidoglycan is a bacterial cell wall polymer; the fungal wall is built of chitin and beta-glucans instead.",
-          "E": "Phosphatidylcholine is a standard phospholipid of human membranes as well, so targeting it would injure host cells."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "fungal biology",
-        "ergosterol",
-        "selective toxicity"
-      ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi46-002",
-      "stem": "A 57-year-old man with disseminated fungal infection is started on intravenous amphotericin B. Laboratory study of the drug shows that treated fungal cells leak intracellular potassium and small molecules before dying. Which of the following best describes the mechanism of this drug?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Binds ergosterol and forms pores that allow cell contents to leak"
-        },
-        {
-          "label": "B",
-          "text": "Disrupts microtubule function and arrests fungal cell division"
-        },
-        {
-          "label": "C",
-          "text": "Inhibits 14-alpha-sterol demethylase and blocks ergosterol formation"
-        },
-        {
-          "label": "D",
-          "text": "Inhibits beta-glucan synthesis and weakens the fungal cell wall"
-        },
-        {
-          "label": "E",
-          "text": "Is converted to fluorouracil and blocks fungal nucleic acid synthesis"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "summary": "Polyenes such as amphotericin B bind ergosterol and punch pores in the fungal membrane, acting as fungicidal agents.",
-        "whyCorrect": "Amphotericin B is a polyene that binds directly to ergosterol in the fungal cell membrane. The resulting pores alter membrane permeability so that cell contents leak out, and the fungal cell dies. Because the organism is killed rather than merely inhibited, polyenes are fungicidal.",
-        "whyWrongByChoice": {
-          "B": "Interference with microtubule function in keratin-rich tissue describes griseofulvin.",
-          "C": "Blockade of 14-alpha-sterol demethylase is the azole mechanism; azoles prevent ergosterol formation instead of binding it.",
-          "D": "Inhibition of beta-glucan synthesis is the mechanism of the echinocandins, which act on the cell wall rather than the membrane.",
-          "E": "Conversion to fluorouracil with interference in DNA and RNA synthesis describes flucytosine."
+          "A": "Beta-glucan is a cell wall polysaccharide; echinocandins block its synthase.",
+          "B": "Chitin is a cell wall component and is not the binding target of polyenes.",
+          "C": "Cholesterol is the human membrane sterol; selectivity comes from the fungal sterol instead.",
+          "E": "Lanosterol is a precursor converted by 14-alpha-sterol demethylase, the azole target."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
         "polyenes",
-        "amphotericin B",
-        "mechanism of action"
+        "mechanism"
       ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi46-003",
-      "stem": "A Candida isolate recovered from a patient whose infection is progressing despite amphotericin B therapy is studied in the laboratory. Binding assays show that the drug now has markedly reduced affinity for the organism's membrane. Which of the following is the most likely basis for this resistance?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Decreased membrane ergosterol with an altered sterol target"
-        },
-        {
-          "label": "B",
-          "text": "Enzymatic cleavage of the drug by a secreted fungal esterase"
-        },
-        {
-          "label": "C",
-          "text": "Increased efflux of the drug by a membrane transport pump"
-        },
-        {
-          "label": "D",
-          "text": "Loss of cytosine deaminase activity within the fungal cell"
-        },
-        {
-          "label": "E",
-          "text": "Mutation of beta-glucan synthase that lowers drug binding"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "summary": "Polyene resistance arises from less ergosterol in the membrane or an altered sterol that the drug binds poorly.",
-        "whyCorrect": "Because amphotericin B works by binding ergosterol, resistance follows from changes to that target. Fungi can lower the concentration of ergosterol in the membrane or modify the sterol itself, and either change reduces the affinity of the drug for the membrane. Without adequate binding, pores do not form and the organism survives.",
-        "whyWrongByChoice": {
-          "B": "Enzymatic destruction of the drug is not among the polyene resistance mechanisms described for this class.",
-          "C": "An efflux pump is not the resistance mechanism described for polyenes, whose target lies in the membrane itself.",
-          "D": "Loss of the enzyme that converts flucytosine to fluorouracil would cause flucytosine resistance, not polyene resistance.",
-          "E": "Beta-glucan synthase is the echinocandin target in the cell wall and has nothing to do with polyene binding."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "polyenes",
-        "resistance",
-        "ergosterol"
-      ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi46-004",
-      "stem": "A 52-year-old man has received intravenous amphotericin B for 2 weeks. Serum studies show potassium 2.8 mEq/L, magnesium 1.2 mg/dL, bicarbonate 16 mEq/L, and a normal anion gap; the urine pH is inappropriately alkaline. Which of the following best explains these findings?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Immune complex glomerulonephritis provoked by the drug"
-        },
-        {
-          "label": "B",
-          "text": "Interstitial nephritis from a hypersensitivity reaction"
-        },
-        {
-          "label": "C",
-          "text": "Obstructive uropathy from drug crystal deposition"
-        },
-        {
-          "label": "D",
-          "text": "Prerenal azotemia from drug-related volume depletion"
-        },
-        {
-          "label": "E",
-          "text": "Renal tubular injury producing renal tubular acidosis"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Amphotericin B injures the renal tubule, producing renal tubular acidosis with potassium and magnesium wasting.",
-        "whyCorrect": "Amphotericin B is nephrotoxic, and renal impairment occurs very frequently during therapy. Prolonged use causes renal tubular injury and subsequent tubular dysfunction. The classic consequences are renal tubular acidosis, which gives a normal anion gap acidosis with alkaline urine, and severe wasting of potassium and magnesium.",
-        "whyWrongByChoice": {
-          "A": "Glomerulonephritis would be expected to produce hematuria, proteinuria, and casts rather than isolated tubular electrolyte wasting.",
-          "B": "Hypersensitivity interstitial nephritis typically presents with rash, fever, and eosinophilia rather than this tubular acidosis picture.",
-          "C": "Crystal-induced obstruction is not an described toxicity of amphotericin B and would not create this electrolyte pattern.",
-          "D": "Prerenal azotemia raises the BUN-to-creatinine ratio and causes avid sodium and water retention, not potassium and magnesium loss with acidosis."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "amphotericin B",
-        "nephrotoxicity",
-        "adverse effects"
-      ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi46-005",
-      "stem": "A 44-year-old woman receiving amphotericin B for an invasive mold infection develops urine output of 5 L/day. Serum osmolality is elevated, urine osmolality is low, and the urine remains dilute after administration of desmopressin. Which of the following is the most likely cause?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Central diabetes insipidus from drug entry into the pituitary"
-        },
-        {
-          "label": "B",
-          "text": "Nephrogenic diabetes insipidus from renal tubular toxicity"
-        },
-        {
-          "label": "C",
-          "text": "Osmotic diuresis caused by drug-induced hyperglycemia"
-        },
-        {
-          "label": "D",
-          "text": "Primary polydipsia related to drug-induced xerostomia"
-        },
-        {
-          "label": "E",
-          "text": "Syndrome of inappropriate antidiuretic hormone secretion"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "Amphotericin B damages the renal tubule and can cause nephrogenic diabetes insipidus.",
-        "whyCorrect": "Among its renal toxicities, amphotericin B can produce nephrogenic diabetes insipidus. The injured tubule cannot respond to antidiuretic hormone, so large volumes of dilute urine are lost and the serum becomes concentrated. Failure of the urine to concentrate after desmopressin confirms that the defect is renal rather than central.",
-        "whyWrongByChoice": {
-          "A": "In central diabetes insipidus the kidney still responds to hormone, so desmopressin would concentrate the urine.",
-          "C": "An osmotic diuresis from glucose would raise, not lower, the urine osmolality, and hyperglycemia is not a described effect of this drug.",
-          "D": "Primary polydipsia produces a low rather than an elevated serum osmolality because the water load comes from excess intake.",
-          "E": "Inappropriate antidiuretic hormone secretion causes concentrated urine with hyponatremia, the opposite of this picture."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "amphotericin B",
-        "nephrotoxicity",
-        "diabetes insipidus"
-      ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi46-006",
-      "stem": "A 60-year-old woman has received amphotericin B for 6 weeks. Her hemoglobin has fallen from 12.6 to 8.9 g/dL. The anemia is normocytic with a low reticulocyte count, and iron, vitamin B12, and folate levels are normal. Which of the following best explains the anemia?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Antibody-mediated destruction of marrow erythroid precursors"
-        },
-        {
-          "label": "B",
-          "text": "Direct hemolysis from drug binding to red blood cell membranes"
-        },
-        {
-          "label": "C",
-          "text": "Iron sequestration within macrophages during chronic illness"
-        },
-        {
-          "label": "D",
-          "text": "Marrow suppression from drug toxicity to dividing precursors"
-        },
-        {
-          "label": "E",
-          "text": "Reduced erythropoietin production by the drug-damaged kidney"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Amphotericin B causes anemia indirectly, by injuring the kidney that makes erythropoietin.",
-        "whyCorrect": "Erythropoietin is produced in the kidney and drives red blood cell production. Amphotericin B is markedly nephrotoxic, so as the kidney is damaged less erythropoietin is available and fewer red blood cells are made. The result is a hypoproliferative anemia with a low reticulocyte count.",
-        "whyWrongByChoice": {
-          "A": "Immune destruction of erythroid precursors is not a described adverse reaction of amphotericin B.",
-          "B": "Hemolysis would raise the reticulocyte count and the indirect bilirubin rather than leave production suppressed.",
-          "C": "Anemia of chronic disease is not the mechanism attributed to this drug, and it does not explain the tight link to renal injury.",
-          "D": "Dose-dependent marrow suppression from nucleic acid damage is the mechanism of flucytosine, not amphotericin B."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "amphotericin B",
-        "anemia",
-        "erythropoietin"
-      ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi46-007",
-      "stem": "A 66-year-old man with baseline chronic kidney disease requires amphotericin B for an invasive fungal infection. The pharmacy recommends a liposomal preparation rather than the conventional colloidal suspension. Which of the following is the principal advantage of the lipid-based product?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Complete renal clearance of the unchanged drug"
-        },
-        {
-          "label": "B",
-          "text": "Conversion of the agent from fungicidal to fungistatic"
-        },
-        {
-          "label": "C",
-          "text": "Greater penetration of the drug into the CNS"
-        },
-        {
-          "label": "D",
-          "text": "Lower incidence of drug-induced renal impairment"
-        },
-        {
-          "label": "E",
-          "text": "Reliable absorption after oral administration"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Adding lipid to amphotericin B formulations decreases its nephrotoxicity.",
-        "whyCorrect": "Amphotericin B is given intravenously as a nonlipid colloidal suspension, a lipid complex, or a liposomal formulation. The addition of lipid decreases the drug's nephrotoxicity, which matters most in a patient whose kidneys are already impaired. The antifungal mechanism itself is unchanged.",
-        "whyWrongByChoice": {
-          "A": "Amphotericin B is eliminated mainly by slow hepatic metabolism, with only a small fraction excreted in the urine.",
-          "B": "Amphotericin B remains fungicidal because it still forms pores in the membrane after binding ergosterol.",
-          "C": "The drug is distributed to all tissues except the central nervous system, and lipid formulation does not overcome that.",
-          "E": "Amphotericin B is poorly absorbed from the gastrointestinal tract regardless of formulation, which is why it is given intravenously."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "amphotericin B",
-        "pharmacokinetics",
-        "formulations"
-      ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi46-008",
-      "stem": "A 49-year-old man with fungal meningitis is failing intravenous therapy because amphotericin B penetrates the central nervous system poorly. The team considers administering the drug by the intrathecal route. Which of the following adverse effects is most characteristic of this route of administration?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Acute renal tubular injury with potassium wasting"
-        },
-        {
-          "label": "B",
-          "text": "Dose-dependent suppression of the bone marrow"
-        },
-        {
-          "label": "C",
-          "text": "Photosensitivity with cutaneous malignancy"
-        },
-        {
-          "label": "D",
-          "text": "Prolongation of the QTc interval on the ECG"
-        },
-        {
-          "label": "E",
-          "text": "Seizure activity with neurologic damage"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Intrathecal amphotericin B can cause seizures and neurologic damage.",
-        "whyCorrect": "Amphotericin B distributes to all tissues except the central nervous system, so intrathecal administration is sometimes used to reach the meninges. Delivering the drug directly into the cerebrospinal fluid exposes neural tissue to a compound that damages membranes. The described consequences are seizures and neurologic injury.",
-        "whyWrongByChoice": {
-          "A": "Tubular injury with potassium wasting follows systemic exposure to the drug and is not specific to intrathecal dosing.",
-          "B": "Dose-dependent myelosuppression is the hallmark toxicity of flucytosine rather than of amphotericin B.",
-          "C": "Photosensitivity and concern for cutaneous malignancy are linked to voriconazole among the antifungals.",
-          "D": "QTc prolongation is a class effect of the azoles, not of the polyenes."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "amphotericin B",
-        "intrathecal",
-        "adverse effects"
-      ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi46-009",
-      "stem": "A 35-year-old man with fungal meningitis is to receive combination antifungal therapy. The team reviews how amphotericin B and flucytosine each reach the central nervous system. Which of the following statements most accurately contrasts the two drugs?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Amphotericin B enters the central nervous system but flucytosine does not"
-        },
-        {
-          "label": "B",
-          "text": "Both drugs achieve high concentrations in the central nervous system"
-        },
-        {
-          "label": "C",
-          "text": "Both drugs are kept out of the central nervous system by hepatic clearance"
-        },
-        {
-          "label": "D",
-          "text": "Flucytosine enters the central nervous system but amphotericin B does not"
-        },
-        {
-          "label": "E",
-          "text": "Neither drug reaches useful concentrations in the central nervous system"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Flucytosine distributes widely including the CNS, whereas amphotericin B reaches all tissues except the CNS.",
-        "whyCorrect": "Amphotericin B is distributed to all tissues except the central nervous system, which is why intrathecal dosing is ever considered. Flucytosine is effective orally and is distributed to most body tissues, explicitly including the central nervous system. This difference is one reason the two are paired in central nervous system fungal disease.",
-        "whyWrongByChoice": {
-          "A": "This reverses the two drugs; it is flucytosine, not amphotericin B, that enters the central nervous system.",
-          "B": "Amphotericin B does not achieve useful central nervous system concentrations after intravenous administration.",
-          "C": "Flucytosine is eliminated intact in the urine rather than cleared hepatically, and hepatic clearance is not what excludes a drug from the brain.",
-          "E": "Flucytosine does penetrate the central nervous system, so this understates its distribution."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "amphotericin B",
-        "flucytosine",
-        "CNS distribution"
-      ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi46-010",
-      "stem": "A 63-year-old woman with candidemia is started on fluconazole. The drug acts on an enzyme that converts lanosterol to ergosterol. Inhibition of which of the following enzymes accounts for this effect?",
+      "id": "mi87-002",
+      "stem": "Fluconazole inhibits a fungal CYP450 protein, so the organism can no longer build the lipid its membrane requires and growth stalls. Which target is blocked?",
       "choices": [
         {
           "label": "A",
@@ -2319,15 +1932,156 @@
         },
         {
           "label": "B",
-          "text": "Beta-glucan synthase"
+          "text": "Beta-(1,3)-D-glucan synthase"
         },
         {
           "label": "C",
-          "text": "Chitin synthase of the cell wall"
+          "text": "Cytosine deaminase"
         },
         {
           "label": "D",
-          "text": "Cytosine deaminase"
+          "text": "Squalene epoxidase"
+        },
+        {
+          "label": "E",
+          "text": "Thymidylate synthase"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Azoles inhibit 14-alpha-sterol demethylase, a fungal CYP450, blocking ergosterol synthesis; they are fungistatic.",
+        "whyCorrect": "Azoles inhibit the formation of ergosterol by inhibiting 14-alpha-sterol demethylase, a CYP450 enzyme that converts lanosterol to ergosterol. They have greater affinity for fungal than human CYP enzymes and act as fungistatic agents.",
+        "whyWrongByChoice": {
+          "B": "This cell wall enzyme is the echinocandin target.",
+          "C": "Fungal cytosine deaminase activates flucytosine; it is not inhibited by azoles.",
+          "D": "Squalene epoxidase is inhibited by terbinafine, earlier in the same pathway.",
+          "E": "Thymidylate synthase is inhibited by flucytosine metabolites, impairing DNA synthesis."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "azoles",
+        "mechanism"
+      ],
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi87-003",
+      "stem": "A 64-year-old adult in the ICU has blood cultures growing yeast. Which class is preferred as initial therapy for most adults with this bloodstream infection?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Allylamines"
+        },
+        {
+          "label": "B",
+          "text": "Echinocandins"
+        },
+        {
+          "label": "C",
+          "text": "Griseofulvin-class agents"
+        },
+        {
+          "label": "D",
+          "text": "Nystatin preparations"
+        },
+        {
+          "label": "E",
+          "text": "Pyrimidine analogues"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Echinocandins (caspofungin, micafungin, anidulafungin) are IV and are preferred initial therapy for most adults with candidemia.",
+        "whyCorrect": "Echinocandins inhibit beta-(1,3)-D-glucan synthase, weakening the fungal cell wall. They are given intravenously and the lecture names them as preferred initial therapy for most adults with candidemia.",
+        "whyWrongByChoice": {
+          "A": "Terbinafine is used for dermatophyte skin, scalp and nail infections.",
+          "C": "Griseofulvin is an oral agent that accumulates in keratin for dermatophyte infections.",
+          "D": "Nystatin acts locally in the mouth or on skin and is not given systemically.",
+          "E": "Flucytosine is used in combination, notably for cryptococcal meningitis, not as initial monotherapy for candidemia."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "echinocandins",
+        "candidemia"
+      ],
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi87-004",
+      "stem": "A patient receiving intravenous amphotericin B deoxycholate develops a rising creatinine, a non-anion-gap metabolic acidosis, and low serum potassium and magnesium despite supplementation. Which mechanism explains these findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bone marrow suppression from antimetabolite toxicity"
+        },
+        {
+          "label": "B",
+          "text": "Histamine release causing flushing and pruritus"
+        },
+        {
+          "label": "C",
+          "text": "Inhibition of hepatic CYP3A4 by the drug"
+        },
+        {
+          "label": "D",
+          "text": "Microtubule disruption in rapidly dividing cells"
+        },
+        {
+          "label": "E",
+          "text": "Renal vasoconstriction with tubular injury"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Amphotericin B causes renal vasoconstriction and tubular injury: AKI, renal tubular acidosis, and potassium and magnesium wasting.",
+        "whyCorrect": "Amphotericin B causes renal vasoconstriction and tubular injury, producing acute kidney injury, renal tubular acidosis, and urinary potassium and magnesium wasting. It can also cause nephrogenic diabetes insipidus, and anemia because erythropoietin is made in the kidney.",
+        "whyWrongByChoice": {
+          "A": "That is flucytosine, which causes dose-dependent myelosuppression.",
+          "B": "Histamine-mediated symptoms are described with echinocandins.",
+          "C": "CYP inhibition is an azole property and does not cause electrolyte wasting.",
+          "D": "Microtubule disruption is the mechanism of griseofulvin against fungal mitosis."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "polyenes",
+        "adverse effects"
+      ],
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi87-005",
+      "stem": "A 70-year-old woman on chronic warfarin is treated for a systemic yeast infection with an orally well-absorbed, renally cleared azole. One week later her INR is markedly elevated. Inhibition of which enzyme best explains this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "CYP2C9"
+        },
+        {
+          "label": "B",
+          "text": "CYP2D6"
+        },
+        {
+          "label": "C",
+          "text": "CYP2E1"
+        },
+        {
+          "label": "D",
+          "text": "Cytosine permease"
         },
         {
           "label": "E",
@@ -2336,119 +2090,350 @@
       ],
       "correctAnswer": "A",
       "explanation": {
-        "summary": "Azoles inhibit 14-alpha-sterol demethylase, the fungal CYP450 enzyme that converts lanosterol to ergosterol.",
-        "whyCorrect": "Azoles block the formation of ergosterol by inhibiting 14-alpha-sterol demethylase, a cytochrome P450 enzyme that converts lanosterol to ergosterol. They have greater affinity for fungal than for human CYP enzymes, which provides their selectivity. Because growth is inhibited rather than the cell killed, azoles are fungistatic.",
+        "summary": "Fluconazole inhibits CYP2C9, raising the INR in patients taking warfarin.",
+        "whyCorrect": "Several azoles inhibit CYP450 enzymes. Fluconazole is a potent inhibitor of CYP2C9 and CYP2C19 and can raise the INR in a patient taking warfarin. Fluconazole is also among the azoles most reliably absorbed orally and is renally eliminated.",
         "whyWrongByChoice": {
-          "B": "Beta-glucan synthase builds a cell wall polysaccharide and is the target of the echinocandins.",
-          "C": "Chitin synthase contributes to cell wall construction and is not the enzyme inhibited by azoles.",
-          "D": "Cytosine deaminase converts flucytosine to fluorouracil inside the fungal cell and is not inhibited by azoles.",
-          "E": "Squalene epoxidase is the step blocked by terbinafine, which acts earlier in the same pathway."
+          "B": "The lecture does not list azoles as strong inhibitors of CYP2D6.",
+          "C": "Azoles are not strong inhibitors of CYP2E1.",
+          "D": "Cytosine permease transports flucytosine into fungal cells and has no role in human drug metabolism.",
+          "E": "Squalene epoxidase is a fungal enzyme inhibited by terbinafine."
         }
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "imageRef": null,
       "tags": [
         "azoles",
-        "mechanism of action",
-        "ergosterol synthesis"
+        "interactions"
       ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi46-011",
-      "stem": "A neutropenic 58-year-old man with candidemia is discussed on rounds, and the team compares giving fluconazole with giving amphotericin B. Which of the following correctly contrasts these two drug classes?",
+      "id": "mi87-006",
+      "stem": "An antifungal enters fungal cells through a permease, is deaminated inside the cell to 5-fluorouracil, and its metabolites then disrupt RNA synthesis and block thymidylate synthase. Which drug is this?",
       "choices": [
         {
           "label": "A",
-          "text": "Azoles are fungicidal whereas polyenes are fungistatic"
+          "text": "Amphotericin B"
         },
         {
           "label": "B",
-          "text": "Azoles are fungistatic whereas polyenes are fungicidal"
+          "text": "Caspofungin"
         },
         {
           "label": "C",
-          "text": "Azoles form membrane pores and polyenes block sterol synthesis"
+          "text": "Flucytosine"
         },
         {
           "label": "D",
-          "text": "Both classes act on polysaccharides of the fungal cell wall"
+          "text": "Griseofulvin"
         },
         {
           "label": "E",
-          "text": "Both classes inhibit fungal DNA and RNA biosynthesis directly"
+          "text": "Terbinafine"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Flucytosine is taken up by cytosine permease, converted by cytosine deaminase to 5-FU, and impairs RNA and DNA synthesis.",
+        "whyCorrect": "Flucytosine enters fungal cells through cytosine permease, and fungal cytosine deaminase converts it to 5-fluorouracil. Its metabolites disrupt RNA synthesis and inhibit thymidylate synthase, impairing DNA synthesis. Resistance emerges rapidly during monotherapy.",
+        "whyWrongByChoice": {
+          "A": "Amphotericin B binds membrane ergosterol and forms pores.",
+          "B": "Caspofungin inhibits beta-(1,3)-D-glucan synthase in the cell wall.",
+          "D": "Griseofulvin disrupts microtubules and inhibits mitosis.",
+          "E": "Terbinafine inhibits squalene epoxidase, blocking ergosterol synthesis."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "flucytosine",
+        "mechanism"
+      ],
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi87-007",
+      "stem": "A man with AIDS has meningitis caused by an encapsulated yeast. His induction regimen pairs an intravenous drug that penetrates cerebrospinal fluid poorly with an oral drug that penetrates it well. Which oral agent completes this regimen?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Clotrimazole"
+        },
+        {
+          "label": "B",
+          "text": "Flucytosine"
+        },
+        {
+          "label": "C",
+          "text": "Griseofulvin"
+        },
+        {
+          "label": "D",
+          "text": "Nystatin"
+        },
+        {
+          "label": "E",
+          "text": "Terbinafine"
         }
       ],
       "correctAnswer": "B",
       "explanation": {
-        "summary": "Azoles inhibit fungal growth and are fungistatic; polyenes kill the organism and are fungicidal.",
-        "whyCorrect": "Azoles prevent new ergosterol from being made, which inhibits the growth of the fungal species and therefore makes them fungistatic. Polyenes bind the ergosterol already present and open pores, so cell contents leak and the organism dies, making them fungicidal. The distinction matters most in a profoundly neutropenic host who cannot help clear the organism.",
+        "summary": "Cryptococcal meningitis induction: IV liposomal amphotericin B (poor CSF levels) plus oral flucytosine (good CSF penetration).",
+        "whyCorrect": "Amphotericin B achieves low concentrations in CSF, whereas flucytosine is effective orally and distributes to most tissues including the CNS. IV liposomal amphotericin B plus oral flucytosine is a preferred induction regimen for HIV-associated cryptococcal meningitis.",
         "whyWrongByChoice": {
-          "A": "This reverses the two classes; polyenes kill the organism while azoles only inhibit its growth.",
-          "C": "This swaps the mechanisms; polyenes form pores and azoles block ergosterol synthesis.",
-          "D": "Neither class targets cell wall polysaccharides; that is the mechanism of the echinocandins.",
-          "E": "Interference with DNA and RNA synthesis describes flucytosine, not azoles or polyenes."
+          "A": "Clotrimazole is used topically for cutaneous and mucosal candidiasis.",
+          "C": "Griseofulvin accumulates in keratin and treats dermatophyte infections.",
+          "D": "Nystatin acts locally because gastrointestinal absorption is negligible.",
+          "E": "Terbinafine treats dermatophyte skin, scalp and nail infections."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "azoles",
-        "polyenes",
-        "fungistatic vs fungicidal"
+        "cryptococcus",
+        "combination therapy"
       ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
-      "tier": "core"
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi46-012",
-      "stem": "A 34-year-old man treated with high-dose ketoconazole for several months develops bilateral gynecomastia and decreased libido. His female partner, treated with the same drug, reports menstrual irregularities. Which of the following best explains these findings?",
+      "id": "mi87-008",
+      "stem": "An 8-year-old with a scaly patch of scalp hair loss and black dots is prescribed a daily oral drug for about 6 weeks that accumulates in newly forming keratin. Her 19-year-old sister, who has the same condition, takes a combined hormonal contraceptive. What should the sister be warned about?",
       "choices": [
         {
           "label": "A",
-          "text": "Direct antagonism of androgen receptors in breast tissue"
+          "text": "Her contraceptive will raise the antifungal level"
         },
         {
           "label": "B",
-          "text": "Increased peripheral conversion of testosterone to estradiol"
+          "text": "She must avoid all dairy products while treated"
         },
         {
           "label": "C",
-          "text": "Induction of hepatic enzymes that clear androgens more rapidly"
+          "text": "The antifungal will cause her hair to fall out"
         },
         {
           "label": "D",
-          "text": "Inhibition of mammalian CYP450 enzymes of steroid synthesis"
+          "text": "The antifungal will prolong her QT interval"
         },
         {
           "label": "E",
-          "text": "Stimulation of prolactin release from the anterior pituitary"
+          "text": "The drug may make her birth control fail"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Griseofulvin is a CYP inducer and speeds metabolism of estrogen and progestin, risking contraceptive failure.",
+        "whyCorrect": "Griseofulvin disrupts fungal microtubules, inhibits mitosis, and accumulates in newly forming keratin, so it is taken orally for weeks for scalp dermatophyte infection. It is a CYP inducer and can increase the metabolism of hormonal contraceptives, leading to contraceptive failure.",
+        "whyWrongByChoice": {
+          "A": "The described interaction runs the other way: the antifungal induces metabolism of the contraceptive.",
+          "B": "No such dietary restriction is described.",
+          "C": "Hair loss here is from the dermatophyte infection, not the drug.",
+          "D": "QT prolongation is listed as a class effect of azoles."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "griseofulvin",
+        "interactions"
+      ],
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi87-009",
+      "stem": "A patient with onychomycosis is given oral terbinafine. Accumulation of which substrate occurs because of the enzyme this drug inhibits?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "5-fluorouracil"
+        },
+        {
+          "label": "B",
+          "text": "Beta-glucan"
+        },
+        {
+          "label": "C",
+          "text": "Chitin"
+        },
+        {
+          "label": "D",
+          "text": "Lanosterol"
+        },
+        {
+          "label": "E",
+          "text": "Squalene"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Terbinafine inhibits squalene epoxidase, so squalene accumulates and ergosterol synthesis falls.",
+        "whyCorrect": "Terbinafine inhibits squalene epoxidase, blocking conversion of squalene to squalene epoxide. Squalene accumulates and ergosterol synthesis decreases. Topical terbinafine treats localized dermatophyte skin infections, while oral terbinafine treats scalp and nail infections.",
+        "whyWrongByChoice": {
+          "A": "5-fluorouracil is formed inside fungal cells from flucytosine.",
+          "B": "Beta-glucan accumulation is not the consequence of blocking an ergosterol pathway enzyme.",
+          "C": "Chitin is a wall polymer unrelated to this enzyme.",
+          "D": "Lanosterol builds up when azoles block 14-alpha-sterol demethylase downstream."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "terbinafine",
+        "mechanism"
+      ],
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi87-010",
+      "stem": "A yeast isolate that was previously susceptible is now resistant to a polyene pore-forming drug. Which change in the organism best explains this resistance?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A mutation in beta-(1,3)-D-glucan synthase of the fungal cell wall"
+        },
+        {
+          "label": "B",
+          "text": "Loss of cytosine permease transport activity across the cell membrane"
+        },
+        {
+          "label": "C",
+          "text": "Overexpression of fungal microtubule proteins"
+        },
+        {
+          "label": "D",
+          "text": "Reduced membrane ergosterol content or an altered sterol target"
+        },
+        {
+          "label": "E",
+          "text": "Upregulation of squalene epoxidase expression"
         }
       ],
       "correctAnswer": "D",
       "explanation": {
-        "summary": "Ketoconazole inhibits mammalian CYP450 enzymes and thereby disrupts gonadal and adrenal steroid synthesis.",
-        "whyCorrect": "Azoles work by inhibiting a fungal CYP450 enzyme, and ketoconazole is unusually poor at sparing the human enzymes. It inhibits mammalian CYP450 enzymes, which disrupts gonadal and adrenal steroid synthesis. The clinical result is gynecomastia and decreased libido in men and menstrual irregularities in women.",
+        "summary": "Polyene resistance arises from decreased membrane ergosterol or modification of the sterol target, lowering drug affinity.",
+        "whyCorrect": "Amphotericin B must bind ergosterol to form pores. Resistance can occur by decreasing the membrane concentration of ergosterol or by modifying the sterol target, which reduces affinity for the drug.",
         "whyWrongByChoice": {
-          "A": "Receptor blockade is not the described mechanism; the defect is in hormone synthesis rather than hormone action.",
-          "B": "Increased aromatization is not attributed to ketoconazole in this context.",
-          "C": "Ketoconazole inhibits rather than induces CYP450 enzymes; griseofulvin is the antifungal that acts as an inducer.",
-          "E": "Prolactin release is not a described effect of azole antifungals."
+          "A": "This change would affect echinocandin activity on the cell wall.",
+          "B": "Loss of permease uptake confers resistance to flucytosine, not to a pore former.",
+          "C": "Microtubules are the griseofulvin target.",
+          "E": "Squalene epoxidase relates to terbinafine activity."
         }
       },
-      "difficulty": "medium",
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "polyenes",
+        "resistance"
+      ],
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
+      "tier": "core"
+    },
+    {
+      "id": "mi87-011",
+      "stem": "Why is flucytosine not used by itself to treat an invasive fungal infection?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It cannot be given by mouth"
+        },
+        {
+          "label": "B",
+          "text": "It does not reach the central nervous system"
+        },
+        {
+          "label": "C",
+          "text": "It has no activity against yeasts"
+        },
+        {
+          "label": "D",
+          "text": "It is inactivated by gastric acid"
+        },
+        {
+          "label": "E",
+          "text": "Resistance emerges rapidly during monotherapy"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Flucytosine resistance develops rapidly when it is used alone, so it is given in combination.",
+        "whyCorrect": "Flucytosine is activated inside fungal cells and impairs RNA and DNA synthesis, but resistance emerges rapidly during monotherapy, which is why it is paired with amphotericin B in regimens such as cryptococcal meningitis induction.",
+        "whyWrongByChoice": {
+          "A": "Flucytosine is effective orally.",
+          "B": "It distributes to most tissues including the CNS.",
+          "C": "It is used with amphotericin B for cryptococcal meningitis.",
+          "D": "Variable acid-dependent absorption is described for azoles, not for flucytosine."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "flucytosine",
+        "resistance"
+      ],
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
+      "tier": "core"
+    },
+    {
+      "id": "mi87-012",
+      "stem": "A patient on simvastatin is started on an azole that is eliminated hepatically and reaches very low levels in the CNS. Two weeks later he has severe muscle pain and a high creatine kinase. Which azole was most likely prescribed?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Clotrimazole"
+        },
+        {
+          "label": "B",
+          "text": "Fluconazole"
+        },
+        {
+          "label": "C",
+          "text": "Itraconazole"
+        },
+        {
+          "label": "D",
+          "text": "Nystatin"
+        },
+        {
+          "label": "E",
+          "text": "Terbinafine"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Itraconazole strongly inhibits CYP3A4, raising exposure to substrates such as simvastatin; its CNS levels are very low.",
+        "whyCorrect": "Azoles are distributed to most body tissues except itraconazole, for which CNS drug levels are very low, and all azoles except fluconazole are eliminated hepatically. Itraconazole strongly inhibits CYP3A4 and can increase exposure to CYP3A4 substrates such as simvastatin.",
+        "whyWrongByChoice": {
+          "A": "Clotrimazole is used topically, so systemic interactions of this kind are not expected.",
+          "B": "Fluconazole is renally eliminated and distributes well, including to the CNS.",
+          "D": "Nystatin is a polyene, not an azole, and acts locally.",
+          "E": "Terbinafine is an allylamine whose listed adverse effects are GI upset, rash, headache, taste disturbance and hepatotoxicity."
+        }
+      },
+      "difficulty": "hard",
       "imageRef": null,
       "tags": [
         "azoles",
-        "ketoconazole",
-        "endocrine adverse effects"
+        "interactions"
       ],
-      "topicId": "antifungals-drugs-to-treat-fungal-infections",
-      "topicName": "Antifungals—Drugs to Treat Fungal Infections",
+      "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
+      "topicName": "Antifungals-Drugs to Treat Fungal Infections",
       "tier": "core",
       "hy": true
     }

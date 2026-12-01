@@ -561,578 +561,571 @@
       "tier": "core"
     },
     {
-      "id": "mi32-001",
-      "stem": "A 4-year-old boy is brought to the clinic with 3 days of fever, irritability, and refusal to eat. Examination shows swollen, erythematous gums and multiple painful vesicles and shallow ulcers on the lips, tongue, and buccal mucosa. After this illness resolves, the responsible virus will persist for life at which of the following sites?",
+      "id": "mi74-001",
+      "stem": "A 4-year-old boy has 3 days of fever, irritability, and refusal to eat. Examination shows painful vesicles and shallow ulcers on the gums, lips, and tongue, with swollen erythematous gingiva and tender cervical nodes. Where does the responsible agent remain dormant between episodes?",
       "choices": [
         {
           "label": "A",
-          "text": "B lymphocytes and some epithelial cells"
+          "text": "B lymphocytes"
         },
         {
           "label": "B",
-          "text": "CD4 T lymphocytes of the peripheral blood"
+          "text": "CD4 T lymphocytes"
         },
         {
           "label": "C",
-          "text": "Monocytes, macrophages, and marrow progenitors"
+          "text": "Monocytes and bone marrow progenitors"
         },
         {
           "label": "D",
-          "text": "Neurons of the sacral dorsal root ganglia"
+          "text": "Sacral ganglia"
         },
         {
           "label": "E",
-          "text": "Neurons of the trigeminal sensory ganglia"
+          "text": "Trigeminal ganglia"
         }
       ],
       "correctAnswer": "E",
       "explanation": {
-        "summary": "Herpetic gingivostomatitis is a primary HSV-1 infection, and HSV-1 becomes latent in sensory ganglia, most commonly the trigeminal ganglia.",
-        "whyCorrect": "Painful swollen gums with vesicular and ulcerative lesions in and around the mouth of a child is the classic picture of herpetic gingivostomatitis, which the brick attributes to initial infection with HSV-1. HSV-1 travels from the mucocutaneous site of inoculation up peripheral sensory nerves and establishes latency in sensory ganglia, most commonly the trigeminal ganglia. The illness itself resolves in 2-3 weeks, but the latent virus remains and can reactivate as herpes labialis.",
+        "summary": "HSV-1 establishes latency in the trigeminal ganglia.",
+        "whyCorrect": "This presentation is herpetic gingivostomatitis, most commonly a primary HSV-1 infection. HSV-1 establishes latency in sensory ganglia, most commonly the trigeminal ganglia.",
         "whyWrongByChoice": {
-          "A": "B lymphocytes (and some epithelial cells) are where Epstein-Barr virus, HHV-4, establishes latency.",
-          "B": "CD4 T lymphocytes are the latency site of HHV-6 and HHV-7, the agents of roseola infantum.",
-          "C": "Monocytes, macrophages, and bone marrow progenitor cells harbor latent cytomegalovirus, HHV-5.",
-          "D": "The sacral ganglia are the usual latency site of HSV-2, which causes genital rather than oral disease."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "HSV-1",
-        "latency",
-        "gingivostomatitis"
-      ],
-      "topicId": "herpesviridae-part-1-of-2",
-      "topicName": "Herpesviridae (Part 1 of 2)",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi32-002",
-      "stem": "A 26-year-old woman has had three episodes in 2 years of painful genital ulcers, each preceded by a day of tingling. PCR of a lesion swab is positive for herpes simplex virus type 2. Between these episodes, where does the virus reside?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "B lymphocytes of the regional lymph nodes"
-        },
-        {
-          "label": "B",
-          "text": "Bone marrow hematopoietic progenitor cells"
-        },
-        {
-          "label": "C",
-          "text": "Neurons of the cranial nerve ganglia"
-        },
-        {
-          "label": "D",
-          "text": "Neurons of the sacral dorsal root ganglia"
-        },
-        {
-          "label": "E",
-          "text": "Neurons of the trigeminal sensory ganglia"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "HSV-2 establishes latency in sensory ganglia, most commonly the sacral ganglia.",
-        "whyCorrect": "HSV-2 is inoculated at genital mucosa and is carried by retrograde transport up the peripheral sensory nerves that serve that territory, which drain to the sacral dorsal root ganglia. The virus remains latent there and, on reactivation, travels back down the same nerves to produce recurrent genital lesions. This is the mirror image of HSV-1, which uses the trigeminal ganglia.",
-        "whyWrongByChoice": {
-          "A": "B lymphocytes are the latency reservoir for Epstein-Barr virus.",
-          "B": "Bone marrow progenitor cells harbor cytomegalovirus, not herpes simplex virus.",
-          "C": "Cranial nerve ganglia, along with dorsal root ganglia, are latency sites for varicella zoster virus.",
-          "E": "The trigeminal ganglia serve the face and are the usual latency site for HSV-1, not genital HSV-2."
+          "A": "B lymphocytes are the main site of latency for Epstein-Barr virus.",
+          "B": "HHV-6 and HHV-7 establish latency primarily in CD4 T lymphocytes.",
+          "C": "Cytomegalovirus establishes latency in monocytes, macrophages, and bone marrow progenitor cells.",
+          "D": "The sacral ganglia are the usual latency site for HSV-2."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "HSV-2",
-        "latency",
-        "genital herpes"
+        "hsv-1",
+        "latency"
       ],
-      "topicId": "herpesviridae-part-1-of-2",
+      "topicId": "herpesviridae-part-1-of-2-2026",
       "topicName": "Herpesviridae (Part 1 of 2)",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi32-003",
-      "stem": "Epstein-Barr virus (HHV-4) persists for the life of the host after primary infection. Which of the following is its primary site of latency?",
+      "id": "mi74-002",
+      "stem": "A 68-year-old woman has a painful vesicular rash confined to a band on the left side of her torso, preceded by several days of tingling in the same area. She had chickenpox as a child. Which feature of the rash most supports the diagnosis?",
       "choices": [
         {
           "label": "A",
-          "text": "B lymphocytes and some epithelial cells"
+          "text": "It appears first on the trunk and spreads to the limbs"
         },
         {
           "label": "B",
-          "text": "CD4 T lymphocytes of the peripheral blood"
+          "text": "It follows a single dermatome on one side"
         },
         {
           "label": "C",
-          "text": "Circulating monocytes and tissue macrophages"
+          "text": "It involves the palms and soles symmetrically"
         },
         {
           "label": "D",
-          "text": "Neurons of the sacral dorsal root ganglia"
+          "text": "It is confined to the fingers of one hand"
         },
         {
           "label": "E",
-          "text": "Neurons of the trigeminal sensory ganglia"
+          "text": "It spares the skin and involves only mucosa"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Shingles is a unilateral vesicular rash in one dermatome, from reactivation of latent VZV.",
+        "whyCorrect": "Reactivation of varicella zoster virus presents as shingles, a painful vesicular rash that typically appears on one side of the body and follows the distribution of a single dermatome.",
+        "whyWrongByChoice": {
+          "A": "Spread from trunk to limbs and face is the pattern of primary chickenpox, not reactivation.",
+          "C": "A symmetric acral rash is not the described pattern of reactivation.",
+          "D": "Infection of the fingers is herpetic whitlow, usually caused by HSV-1.",
+          "E": "Mucosal involvement alone does not describe this reactivation rash."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "vzv",
+        "shingles"
+      ],
+      "topicId": "herpesviridae-part-1-of-2-2026",
+      "topicName": "Herpesviridae (Part 1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi74-003",
+      "stem": "A family of agents is characterized as having a linear double-stranded DNA genome and an icosahedral capsid, and as replicating in the host nucleus. Which additional structural feature does this family share?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A helical capsid surrounding the genome"
+        },
+        {
+          "label": "B",
+          "text": "A packaged reverse transcriptase enzyme"
+        },
+        {
+          "label": "C",
+          "text": "A segmented genome of several molecules"
+        },
+        {
+          "label": "D",
+          "text": "An envelope derived from the nuclear membrane"
+        },
+        {
+          "label": "E",
+          "text": "No envelope, giving environmental stability"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Herpesviruses take their envelope from the nuclear membrane.",
+        "whyCorrect": "All herpesviruses are enveloped, and their envelope is unusual in that budding nucleocapsids acquire it by pinching off a segment of the nuclear membrane rather than the plasma membrane.",
+        "whyWrongByChoice": {
+          "A": "The capsid of this family is icosahedral, not helical.",
+          "B": "Reverse transcriptase is carried by retroviruses, not by this family.",
+          "C": "This family has a single linear double-stranded DNA genome.",
+          "E": "These agents are enveloped; non-enveloped particles are the environmentally stable ones."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "structure",
+        "taxonomy"
+      ],
+      "topicId": "herpesviridae-part-1-of-2-2026",
+      "topicName": "Herpesviridae (Part 1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi74-004",
+      "stem": "A 24-year-old woman has recurrent painful genital ulcers preceded by burning. Between episodes she is well. Where is the agent most likely residing during her symptom-free intervals?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cranial nerve ganglia"
+        },
+        {
+          "label": "B",
+          "text": "Epithelial cells of the cervix"
+        },
+        {
+          "label": "C",
+          "text": "Sacral ganglia"
+        },
+        {
+          "label": "D",
+          "text": "Tissue macrophages and monocytes"
+        },
+        {
+          "label": "E",
+          "text": "Trigeminal ganglia"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "HSV-2 is latent in the sacral ganglia.",
+        "whyCorrect": "Genital disease of this kind is usually caused by HSV-2, which establishes latency in sensory ganglia, most commonly the sacral dorsal root ganglia, and travels back down the peripheral sensory nerves when it reactivates.",
+        "whyWrongByChoice": {
+          "A": "Cranial nerve ganglia, along with dorsal root ganglia, are latency sites for varicella zoster virus.",
+          "B": "Epithelial cells are destroyed during active replication; they are not the reservoir of dormancy.",
+          "D": "These cells harbor latent cytomegalovirus.",
+          "E": "The trigeminal ganglia are the usual latency site for HSV-1."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "hsv-2",
+        "latency"
+      ],
+      "topicId": "herpesviridae-part-1-of-2-2026",
+      "topicName": "Herpesviridae (Part 1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi74-005",
+      "stem": "Two members of this family are compared. The first remains dormant chiefly in B lymphocytes, while the second remains dormant in monocytes, macrophages, and bone marrow progenitor cells. Which pair is described, in that order?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cytomegalovirus, then Epstein-Barr virus"
+        },
+        {
+          "label": "B",
+          "text": "Epstein-Barr virus, then cytomegalovirus"
+        },
+        {
+          "label": "C",
+          "text": "Herpes simplex virus 1, then varicella zoster virus"
+        },
+        {
+          "label": "D",
+          "text": "Herpes simplex virus 2, then Epstein-Barr virus"
+        },
+        {
+          "label": "E",
+          "text": "Varicella zoster virus, then cytomegalovirus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "EBV is latent in B cells; CMV is latent in monocytes, macrophages, and marrow progenitors.",
+        "whyCorrect": "EBV primarily establishes latency in B lymphocytes, though it can also be present in epithelial and other cell types. CMV establishes latency in various cells including monocytes, macrophages, and bone marrow progenitor cells.",
+        "whyWrongByChoice": {
+          "A": "This reverses the two reservoirs described.",
+          "C": "Both of these establish latency in sensory ganglia, not in leukocytes.",
+          "D": "HSV-2 is latent in sensory ganglia, not in B lymphocytes.",
+          "E": "Varicella zoster virus is latent in sensory nerve ganglia, not in B lymphocytes."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "ebv",
+        "cmv"
+      ],
+      "topicId": "herpesviridae-part-1-of-2-2026",
+      "topicName": "Herpesviridae (Part 1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi74-006",
+      "stem": "A 52-year-old man has fever, confusion, and a focal seizure. Cerebrospinal fluid shows lymphocytes with no bacteria. Among viral causes of brain inflammation in the United States, which statement about the most likely agent is correct?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It is best confirmed by acute-phase antibody titers"
+        },
+        {
+          "label": "B",
+          "text": "It is self-limited and needs only supportive care"
+        },
+        {
+          "label": "C",
+          "text": "It is the leading cause of fatal sporadic encephalitis"
+        },
+        {
+          "label": "D",
+          "text": "It most often arises from a bacterial co-infection"
+        },
+        {
+          "label": "E",
+          "text": "It usually resolves without neurological sequelae"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "HSV-1 encephalitis is the most common fatal sporadic viral encephalitis in the US and has high mortality.",
+        "whyCorrect": "Although most viral encephalitis is self-limited and needs only supportive care, HSV-1 encephalitis carries a high mortality rate and is the most common cause of fatal sporadic viral encephalitis in the United States.",
+        "whyWrongByChoice": {
+          "A": "Antibody titers appear 4-7 days after onset and are of little use early, when time matters most.",
+          "B": "Most viral encephalitis is self-limited, but this agent carries high mortality without treatment.",
+          "D": "Brain inflammation here results from the viral infection itself, not a bacterial co-infection.",
+          "E": "Long-term neurological damage is very common even with treatment."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "encephalitis",
+        "hsv-1"
+      ],
+      "topicId": "herpesviridae-part-1-of-2-2026",
+      "topicName": "Herpesviridae (Part 1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi74-007",
+      "stem": "A scraping from the base of a fresh vesicle shows large cells containing several nuclei, as well as intranuclear eosinophilic inclusions. Which group of agents does this finding indicate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cytomegalovirus and Epstein-Barr virus only"
+        },
+        {
+          "label": "B",
+          "text": "Epstein-Barr virus and HHV-8 only"
+        },
+        {
+          "label": "C",
+          "text": "HHV-6 and HHV-7 only"
+        },
+        {
+          "label": "D",
+          "text": "Only cytomegalovirus"
+        },
+        {
+          "label": "E",
+          "text": "The alpha subfamily: HSV-1, HSV-2, or VZV"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Tzanck cells and Cowdry type A inclusions point to HSV-1, HSV-2, or VZV.",
+        "whyCorrect": "Large multinucleated cells, called Tzanck cells, indicate one of the alpha subfamily members: HSV-1, HSV-2, or varicella zoster virus. These agents can also induce Cowdry type A inclusions, which are intranuclear eosinophilic inclusions.",
+        "whyWrongByChoice": {
+          "A": "These are not the members associated with the described multinucleated cells.",
+          "B": "Neither is identified by the described cell morphology.",
+          "C": "These agents of roseola are not identified by this finding.",
+          "D": "This finding is not specific to cytomegalovirus."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "diagnosis",
+        "histology"
+      ],
+      "topicId": "herpesviridae-part-1-of-2-2026",
+      "topicName": "Herpesviridae (Part 1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi74-008",
+      "stem": "A 30-year-old man is admitted with suspected severe invasive herpes simplex disease, and treatment decisions must be made quickly. Which diagnostic method is preferred?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cell culture of a lesion swab"
+        },
+        {
+          "label": "B",
+          "text": "Convalescent antibody titers"
+        },
+        {
+          "label": "C",
+          "text": "Polymerase chain reaction"
+        },
+        {
+          "label": "D",
+          "text": "Routine Gram stain of vesicle fluid"
+        },
+        {
+          "label": "E",
+          "text": "Tzanck preparation alone"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "PCR is preferred for suspected HSV because it is faster than culture.",
+        "whyCorrect": "PCR is the preferred diagnostic tool when HSV is suspected. It is more rapid than cell culture techniques, and time is of the essence in severe invasive disease.",
+        "whyWrongByChoice": {
+          "A": "Culture is slower than amplification, and delay is costly in severe invasive disease.",
+          "B": "Convalescent titers peak 2-4 weeks later, far too late to guide urgent care.",
+          "D": "Gram staining identifies bacteria and does not detect this agent.",
+          "E": "Multinucleated cells suggest the alpha subfamily but do not distinguish members or confirm invasive disease."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "diagnosis",
+        "pcr"
+      ],
+      "topicId": "herpesviridae-part-1-of-2-2026",
+      "topicName": "Herpesviridae (Part 1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi74-009",
+      "stem": "A newborn develops vesicles around the eyes and mouth on day 8 of life and becomes lethargic. The mother had no genital lesions when she gave birth. Which route of acquisition is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Breast milk containing cell-free virus"
+        },
+        {
+          "label": "B",
+          "text": "Exposure during delivery or after birth"
+        },
+        {
+          "label": "C",
+          "text": "Reactivation of a dormant infection in the neonate"
+        },
+        {
+          "label": "D",
+          "text": "Transfusion of contaminated blood products"
+        },
+        {
+          "label": "E",
+          "text": "Transplacental spread during the first trimester"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Neonatal HSV is usually acquired at delivery or from close contact after birth, rarely transplacentally.",
+        "whyCorrect": "Neonatal herpes is typically transmitted during delivery, or after birth when a family member or hospital worker who is shedding the agent transmits it to the child through close contact. Unlike other members of this family, HSV rarely crosses the placental barrier.",
+        "whyWrongByChoice": {
+          "A": "Breast milk is not the route described for this infection.",
+          "C": "A newborn has no long-standing dormant infection to reactivate.",
+          "D": "Transfusion is not the route described for neonatal acquisition.",
+          "E": "This agent rarely crosses the placental barrier, although vertical transmission is possible."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "neonatal",
+        "transmission"
+      ],
+      "topicId": "herpesviridae-part-1-of-2-2026",
+      "topicName": "Herpesviridae (Part 1 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi74-010",
+      "stem": "A 29-year-old man with recurrent genital lesions asks whether abstaining from sexual contact whenever lesions are present will protect his partner. Which statement is the most accurate response?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Most transmission occurs between visible outbreaks"
+        },
+        {
+          "label": "B",
+          "text": "Shedding stops entirely between outbreaks"
+        },
+        {
+          "label": "C",
+          "text": "Transmission occurs only from visible ulcers"
+        },
+        {
+          "label": "D",
+          "text": "Transmission requires a primary rather than recurrent episode"
+        },
+        {
+          "label": "E",
+          "text": "Virus appears only after the lesion has crusted"
         }
       ],
       "correctAnswer": "A",
       "explanation": {
-        "summary": "EBV (HHV-4) is the herpesvirus that establishes latency primarily in B lymphocytes.",
-        "whyCorrect": "The brick groups the human herpesviruses by where each establishes latency. EBV is unusual among them in choosing a lymphoid reservoir: it primarily becomes latent in B lymphocytes, although it can also be found in epithelial cells and other cell types. This lymphotropism is why EBV disease is dominated by lymphoid rather than neurologic findings.",
+        "summary": "Up to 70% of genital transmission happens during asymptomatic shedding.",
+        "whyCorrect": "Patients can shed the agent without symptoms, and studies show that up to 70% of genital herpes transmission occurs during asymptomatic shedding. Avoiding contact with active lesions therefore does not prevent transmission.",
         "whyWrongByChoice": {
-          "B": "CD4 T lymphocytes are the latency site of HHV-6 and HHV-7.",
-          "C": "Monocytes and macrophages, together with bone marrow progenitors, harbor latent cytomegalovirus.",
-          "D": "Sacral dorsal root ganglia are the usual latency site of HSV-2.",
-          "E": "Trigeminal sensory ganglia harbor latent HSV-1."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "EBV",
-        "latency",
-        "taxonomy"
-      ],
-      "topicId": "herpesviridae-part-1-of-2",
-      "topicName": "Herpesviridae (Part 1 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi32-004",
-      "stem": "Cytomegalovirus reactivates in a kidney transplant recipient who is receiving immunosuppressive therapy. Before reactivation, the latent viral genomes in this patient were most likely carried in which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "B lymphocytes and mucosal epithelial cells"
-        },
-        {
-          "label": "B",
-          "text": "CD4 T lymphocytes of the peripheral blood"
-        },
-        {
-          "label": "C",
-          "text": "Monocytes, macrophages, and marrow progenitors"
-        },
-        {
-          "label": "D",
-          "text": "Neurons of the sacral dorsal root ganglia"
-        },
-        {
-          "label": "E",
-          "text": "Neurons of the trigeminal sensory ganglia"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Cytomegalovirus (HHV-5) establishes latency in monocytes, macrophages, and bone marrow progenitor cells.",
-        "whyCorrect": "The brick lists CMV as establishing latency in various cells including monocytes, macrophages, and bone marrow progenitor cells. Because the reservoir is myeloid rather than neuronal, reactivating CMV can seed many organs through the circulation rather than reappearing in one dermatome or at one mucocutaneous site. Immunosuppression, as in transplantation, is the classic trigger for reactivation of any herpesvirus.",
-        "whyWrongByChoice": {
-          "A": "B lymphocytes and epithelial cells are the reservoir for Epstein-Barr virus.",
-          "B": "CD4 T lymphocytes harbor latent HHV-6 and HHV-7.",
-          "D": "Sacral dorsal root ganglia harbor latent HSV-2, the usual cause of genital herpes.",
-          "E": "Trigeminal ganglia are the latency site of HSV-1, which reactivates as cold sores."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "CMV",
-        "latency",
-        "immunocompromised"
-      ],
-      "topicId": "herpesviridae-part-1-of-2",
-      "topicName": "Herpesviridae (Part 1 of 2)",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi32-005",
-      "stem": "A 10-month-old infant has 3 days of high fever followed by a rose-colored rash that appears as the fever breaks. The illness is attributed to human herpesvirus 6. This virus establishes latency in which of the following?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "B lymphocytes and mucosal epithelial cells"
-        },
-        {
-          "label": "B",
-          "text": "CD4 T lymphocytes of the peripheral blood"
-        },
-        {
-          "label": "C",
-          "text": "Monocytes and bone marrow progenitor cells"
-        },
-        {
-          "label": "D",
-          "text": "Neurons of the dorsal root and cranial nerve ganglia"
-        },
-        {
-          "label": "E",
-          "text": "Neurons of the trigeminal sensory ganglia"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "HHV-6 and HHV-7 cause roseola infantum and establish latency in CD4 T cells.",
-        "whyCorrect": "The brick identifies HHV-6 and HHV-7 as the agents of roseola infantum, a childhood illness of high fever followed by rash, and states that these viruses establish latency in CD4 T cells. This places them apart from the neurotropic alpha herpesviruses and from the myeloid reservoir used by CMV.",
-        "whyWrongByChoice": {
-          "A": "B lymphocytes and epithelial cells are the reservoir for Epstein-Barr virus.",
-          "C": "Monocytes and bone marrow progenitors are the reservoir for cytomegalovirus.",
-          "D": "Dorsal root and cranial nerve ganglia are the latency sites of varicella zoster virus.",
-          "E": "HSV-1 uses the trigeminal ganglia; it causes oral lesions, not a febrile exanthem of infancy."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "HHV-6",
-        "roseola infantum",
-        "latency"
-      ],
-      "topicId": "herpesviridae-part-1-of-2",
-      "topicName": "Herpesviridae (Part 1 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi32-006",
-      "stem": "A newly isolated virus is assigned to the family Herpesviridae. Which of the following genome and particle descriptions should be expected?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Circular double-stranded DNA, naked, icosahedral capsid"
-        },
-        {
-          "label": "B",
-          "text": "Linear double-stranded DNA, enveloped, icosahedral capsid"
-        },
-        {
-          "label": "C",
-          "text": "Linear positive-sense RNA, enveloped, helical capsid"
-        },
-        {
-          "label": "D",
-          "text": "Linear single-stranded DNA, naked, icosahedral capsid"
-        },
-        {
-          "label": "E",
-          "text": "Segmented single-stranded RNA, enveloped, helical capsid"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "All herpesviruses are enveloped, icosahedral virions carrying a linear double-stranded DNA genome.",
-        "whyCorrect": "The brick states that all herpesviruses store their genetic information as linear double-stranded DNA and have an enveloped, icosahedral capsid, with replication occurring in the host nucleus. These shared structural features are what unify an otherwise clinically diverse family.",
-        "whyWrongByChoice": {
-          "A": "Herpesvirus DNA is linear, not circular, and the virion is enveloped rather than naked.",
-          "C": "Herpesviruses do not have an RNA genome, and their capsid symmetry is icosahedral rather than helical.",
-          "D": "The herpesvirus genome is double-stranded, and herpesvirus particles carry an envelope.",
-          "E": "Herpesviruses are DNA viruses; a segmented RNA genome with helical symmetry describes a different family entirely."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "herpesviridae",
-        "virology",
-        "structure"
-      ],
-      "topicId": "herpesviridae-part-1-of-2",
-      "topicName": "Herpesviridae (Part 1 of 2)",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi32-007",
-      "stem": "Electron microscopy of a cell infected with a herpesvirus shows budding nucleocapsids acquiring an envelope at a site unusual for enveloped viruses. From which membrane is the herpesvirus envelope derived?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "The cisternal membrane of the Golgi apparatus"
-        },
-        {
-          "label": "B",
-          "text": "The limiting membrane of host cell lysosomes"
-        },
-        {
-          "label": "C",
-          "text": "The nuclear membrane of the infected host cell"
-        },
-        {
-          "label": "D",
-          "text": "The outer mitochondrial membrane of the host cell"
-        },
-        {
-          "label": "E",
-          "text": "The plasma membrane of the infected host cell"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Herpesvirus nucleocapsids become enveloped by pinching off a segment of the nuclear membrane.",
-        "whyCorrect": "The brick highlights this as the odd feature of herpesviruses: budding nucleocapsids of new virions become enveloped by pinching off a segment of the nuclear membrane, whereas most enveloped viruses take their envelope from the host cell membrane. The enveloped virions then accumulate in the endoplasmic reticulum and are transported out of the cell to infect surrounding cells.",
-        "whyWrongByChoice": {
-          "A": "The Golgi is part of the export route for many viral glycoproteins but is not where the herpesvirus envelope is acquired.",
-          "B": "Lysosomal membranes are degradative compartments and are not a source of viral envelope.",
-          "D": "Mitochondrial membranes are not used by any human virus as an envelope source.",
-          "E": "The plasma membrane is the source of the envelope for most other enveloped viruses, which is precisely the contrast the brick draws."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "herpesviridae",
-        "envelope",
-        "replication"
-      ],
-      "topicId": "herpesviridae-part-1-of-2",
-      "topicName": "Herpesviridae (Part 1 of 2)",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi32-008",
-      "stem": "An antiviral compound is designed to inhibit replication of the herpes simplex virus genome. To reach its target, the drug must be active in which of the following compartments?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Cytoplasmic membranous replication factories"
-        },
-        {
-          "label": "B",
-          "text": "Endosomal vesicles near the cell surface"
-        },
-        {
-          "label": "C",
-          "text": "The lumen of the rough endoplasmic reticulum"
-        },
-        {
-          "label": "D",
-          "text": "The matrix of host cell mitochondria"
-        },
-        {
-          "label": "E",
-          "text": "The nucleus of the infected host cell"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Herpesvirus replication occurs in the host cell nucleus.",
-        "whyCorrect": "After the virus is transported to a nuclear pore, its DNA is released into the nucleus, and the brick states that replication of all herpesviruses occurs in the host nucleus. A drug targeting genome replication must therefore act on nuclear events. The endoplasmic reticulum is involved later, when assembled virions accumulate there before export.",
-        "whyWrongByChoice": {
-          "A": "Cytoplasmic replication complexes are used by many RNA viruses, not by herpesviruses.",
-          "B": "Endosomes participate in entry for some viruses but are not where herpesvirus DNA is copied.",
-          "C": "Virions accumulate in the endoplasmic reticulum after assembly, but the genome is not replicated there.",
-          "D": "The mitochondrial matrix has no role in herpesvirus genome replication."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "herpesviridae",
-        "replication",
-        "nucleus"
-      ],
-      "topicId": "herpesviridae-part-1-of-2",
-      "topicName": "Herpesviridae (Part 1 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi32-009",
-      "stem": "After replicating in oral epithelium, herpes simplex virus enters sensory nerve endings and travels to the neuronal cell body, where it becomes latent. Which receptor interaction and which direction of axonal transport best describe this step?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Neurokinin-1 receptor with anterograde transport"
-        },
-        {
-          "label": "B",
-          "text": "Neurokinin-1 receptor with retrograde transport"
-        },
-        {
-          "label": "C",
-          "text": "Nicotinic acetylcholine receptor with anterograde transport"
-        },
-        {
-          "label": "D",
-          "text": "Nicotinic acetylcholine receptor with retrograde transport"
-        },
-        {
-          "label": "E",
-          "text": "Transferrin receptor with retrograde transport"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "HSV binds the neurokinin-1 receptor and moves up peripheral sensory nerves by retrograde transport to establish latency.",
-        "whyCorrect": "The brick states that herpes simplex virus establishes latent infection in neurons by binding the neurokinin-1 receptor and migrating up the peripheral sensory nerves from the site of initial exposure, which is retrograde transport. Once in the cell body, the virus is carried to a nuclear pore and its DNA is released into the nucleus, where it can remain latent for years.",
-        "whyWrongByChoice": {
-          "A": "The receptor is correct, but anterograde transport moves virus away from the ganglion toward the skin, which is what happens later during reactivation.",
-          "C": "The nicotinic acetylcholine receptor is not the entry receptor described for HSV, and anterograde transport is the direction used on reactivation.",
-          "D": "Retrograde transport is correct, but the nicotinic acetylcholine receptor is not the receptor the brick attributes to HSV neuronal entry.",
-          "E": "The transferrin receptor mediates iron uptake and is not the receptor used by HSV to enter neurons."
+          "B": "Shedding occurs frequently between outbreaks, when the latent agent reactivates.",
+          "C": "Transmission commonly occurs with no visible lesion present.",
+          "D": "Recurrent episodes and silent reactivation both transmit the agent.",
+          "E": "Shedding can occur for days before a lesion is even felt."
         }
       },
       "difficulty": "hard",
       "imageRef": null,
       "tags": [
-        "HSV",
-        "latency",
-        "retrograde transport"
+        "transmission",
+        "shedding"
       ],
-      "topicId": "herpesviridae-part-1-of-2",
+      "topicId": "herpesviridae-part-1-of-2-2026",
       "topicName": "Herpesviridae (Part 1 of 2)",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi32-010",
-      "stem": "A 30-year-old man develops a cold sore on his lower lip several days after a ski trip. Which of the following best describes how virus latent in his trigeminal ganglion produced this lesion?",
+      "id": "mi74-011",
+      "stem": "A healthy 62-year-old man asks about the shot that keeps the painful band-like rash from occurring. Which statement best describes the product recommended for him?",
       "choices": [
         {
           "label": "A",
-          "text": "It enters the blood and seeds the lip through dermal capillaries"
+          "text": "A live, attenuated preparation used in children"
         },
         {
           "label": "B",
-          "text": "It is carried to the lip within infected circulating monocytes"
+          "text": "A non-live recombinant vaccine given to adults 50 and older"
         },
         {
           "label": "C",
-          "text": "It is shed into saliva and reinfects the lip from outside"
+          "text": "A preparation that eradicates the dormant agent"
         },
         {
           "label": "D",
-          "text": "It moves down sensory nerves and infects flanking epithelial cells"
+          "text": "A product given only after the rash appears"
         },
         {
           "label": "E",
-          "text": "It passes from neuron to neuron across the facial dermis"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Reactivated HSV travels back down peripheral sensory nerves and destroys the epithelial cells flanking the nerve endings.",
-        "whyCorrect": "The brick describes reactivation as the reverse of latency establishment: once reactivated, HSV travels back down the peripheral sensory nerves by anterograde transport and infects flanking epithelial cells, leading to their destruction. Because HSV-1 and HSV-2 replicate rapidly and are cytolytic, this epithelial destruction produces the visible vesicle and subsequent ulcer.",
-        "whyWrongByChoice": {
-          "A": "Viremic seeding of the lip is not the mechanism of recurrent herpes labialis; the virus travels within nerves.",
-          "B": "Transport inside mononuclear cells is how varicella zoster virus reaches the skin during chicken pox, not how HSV recurs.",
-          "C": "Recurrences arise from latent virus already in the ganglion, not from external reinoculation of the lip.",
-          "E": "Spread from neuron to neuron through the dermis is not described; the virus moves within the axons of sensory nerves."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "HSV-1",
-        "reactivation",
-        "herpes labialis"
-      ],
-      "topicId": "herpesviridae-part-1-of-2",
-      "topicName": "Herpesviridae (Part 1 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi32-011",
-      "stem": "A 21-year-old medical student develops a cold sore during final examinations; a previous outbreak followed a severe sunburn. Which of the following best explains why her latent virus began replicating on both occasions?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Antibiotic therapy eliminated the protective normal oral flora"
-        },
-        {
-          "label": "B",
-          "text": "Complete loss of antibody allowed the virus to return to the lip"
-        },
-        {
-          "label": "C",
-          "text": "Mutation of the viral genome during latency restored replication"
-        },
-        {
-          "label": "D",
-          "text": "Reinfection from a new contact introduced a second viral strain"
-        },
-        {
-          "label": "E",
-          "text": "Stress, immunosuppression, and tissue damage trigger reactivation"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Herpesviruses reactivate when the host is stressed, immunocompromised, has another infection, or sustains tissue damage such as sunburn or trauma.",
-        "whyCorrect": "The brick states directly that the virus can rapidly replicate when the host is stressed, immunocompromised, has other infections, or receives tissue damage from infections, sunburns, or trauma. Both of this student's triggers, examination stress and a sunburn, appear on that list. Nothing about the latent genome itself changes; what changes is the host state that had been containing it.",
-        "whyWrongByChoice": {
-          "A": "Loss of normal bacterial flora is not one of the reactivation triggers described for herpesviruses.",
-          "B": "Antibody does not disappear between outbreaks, and its presence does not prevent recurrences.",
-          "C": "Reactivation is not attributed to mutation of the latent viral genome.",
-          "D": "Recurrences come from latent virus already established in the ganglion, not from acquiring a new strain."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "HSV",
-        "reactivation",
-        "triggers"
-      ],
-      "topicId": "herpesviridae-part-1-of-2",
-      "topicName": "Herpesviridae (Part 1 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi32-012",
-      "stem": "A 34-year-old man with established genital HSV-2 infection asks how often he might be contagious when he has no symptoms at all. Approximately what proportion of the time do patients with HSV-2 shed virus asymptomatically?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "About 5-10% of the time"
-        },
-        {
-          "label": "B",
-          "text": "About 10-20% of the time"
-        },
-        {
-          "label": "C",
-          "text": "About 30-40% of the time"
-        },
-        {
-          "label": "D",
-          "text": "About 50-60% of the time"
-        },
-        {
-          "label": "E",
-          "text": "About 70-80% of the time"
+          "text": "A single product used at any age for both diseases"
         }
       ],
       "correctAnswer": "B",
       "explanation": {
-        "summary": "Patients with HSV-2 shed virus asymptomatically roughly 10-20% of the time; for HSV-1 the figure is about 5-10%.",
-        "whyCorrect": "The brick gives these two numbers side by side: HSV-1 is shed without symptoms approximately 5-10% of the time and HSV-2 roughly 10-20% of the time. This is why avoiding contact only with visible lesions does not prevent transmission, and why a patient who feels entirely well can still infect a partner.",
+        "summary": "Shingrix, a non-live recombinant (glycoprotein E) vaccine, is recommended for adults 50 and older to prevent VZV reactivation (shingles).",
+        "whyCorrect": "Two vaccine products exist. A live, attenuated preparation is used in children and prevents 85% of chickenpox cases and 99% of severe sequelae. Shingrix is a more potent, non-live recombinant subunit vaccine recommended for adults over 50 and for patients with certain medical conditions; it prevents reactivation of latent VZV.",
         "whyWrongByChoice": {
-          "A": "About 5-10% is the asymptomatic shedding rate quoted for HSV-1, not HSV-2.",
-          "C": "No herpes simplex virus type is described as shedding asymptomatically a third of the time.",
-          "D": "This figure far exceeds the shedding rate reported for either HSV type.",
-          "E": "About 70% is the proportion of genital herpes transmissions attributed to asymptomatic shedding, not the fraction of time virus is shed."
+          "A": "The pediatric live attenuated product is directed at preventing primary chickenpox.",
+          "C": "There is no cure; nothing clears the virus once latency is established.",
+          "D": "The vaccine is preventive and is not given in response to an existing rash.",
+          "E": "Two distinct products are used: a live vaccine for children and a recombinant one for older adults."
         }
       },
       "difficulty": "hard",
       "imageRef": null,
       "tags": [
-        "HSV-2",
-        "asymptomatic shedding",
-        "epidemiology"
+        "prevention",
+        "vaccines"
       ],
-      "topicId": "herpesviridae-part-1-of-2",
+      "topicId": "herpesviridae-part-1-of-2-2026",
       "topicName": "Herpesviridae (Part 1 of 2)",
       "tier": "core"
+    },
+    {
+      "id": "mi74-012",
+      "stem": "A 26-year-old woman with a first episode of painful genital ulcers develops headache, neck stiffness, and photophobia. Cerebrospinal fluid shows lymphocytic pleocytosis with no organisms on Gram stain and a negative bacterial culture. Which statement about this complication is correct?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It carries the same mortality as bacterial meningitis"
+        },
+        {
+          "label": "B",
+          "text": "It occurs in about 10% of such cases and is usually self-limited"
+        },
+        {
+          "label": "C",
+          "text": "It occurs in about 20% of genital cases and is usually lethal"
+        },
+        {
+          "label": "D",
+          "text": "It reflects bacterial superinfection of the ulcer"
+        },
+        {
+          "label": "E",
+          "text": "It requires urgent antibacterial therapy to prevent death"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Aseptic meningitis complicates about 10% of genital herpes cases and is usually self-limited.",
+        "whyCorrect": "Aseptic meningitis is a common complication of genital herpes, occurring in about 10% of cases. Aseptic meningitis is typically self-limiting and treated with supportive care, and it rarely causes death or long-term disability.",
+        "whyWrongByChoice": {
+          "A": "Bacterial meningitis is a life-threatening emergency; the aseptic form is rarely lethal.",
+          "C": "Extragenital lesions occur in roughly 20% of cases, and this complication is rarely lethal.",
+          "D": "Gram stain and culture are negative; this complication is not bacterial.",
+          "E": "Supportive care is typically sufficient for the aseptic form."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "complications",
+        "meningitis"
+      ],
+      "topicId": "herpesviridae-part-1-of-2-2026",
+      "topicName": "Herpesviridae (Part 1 of 2)",
+      "tier": "core",
+      "hy": true
     },
     {
       "id": "mipic-147",
-      "topicId": "herpesviridae-part-1-of-2",
+      "topicId": "herpesviridae-part-1-of-2-2026",
       "topicName": "Herpesviridae (Part 1 of 2)",
       "stem": "A sexually active man has the lesions shown at the base of the penis. Infection with which agent is most likely?",
       "choices": [
@@ -1179,7 +1172,7 @@
     },
     {
       "id": "mipic-151",
-      "topicId": "herpesviridae-part-1-of-2",
+      "topicId": "herpesviridae-part-1-of-2-2026",
       "topicName": "Herpesviridae (Part 1 of 2)",
       "stem": "A dental hygienist develops the painful lesion shown on her finger. What is the causative agent?",
       "choices": [
@@ -1226,7 +1219,7 @@
     },
     {
       "id": "mipic-155",
-      "topicId": "herpesviridae-part-1-of-2",
+      "topicId": "herpesviridae-part-1-of-2-2026",
       "topicName": "Herpesviridae (Part 1 of 2)",
       "stem": "A 72-year-old has the painful rash shown on the trunk. What is it?",
       "choices": [
@@ -1272,59 +1265,153 @@
       "source": "micro-picqbank"
     },
     {
-      "id": "mi33-001",
-      "stem": "A 19-year-old college student recovers from an illness with fever, sore throat, and cervical adenopathy. Six years later, while receiving immunosuppressive therapy after a kidney transplant, the same virus reactivates. This virus establishes latency primarily in which of the following cell types?",
+      "id": "mi75-001",
+      "stem": "A 3-week-old boy born at 38 weeks by uncomplicated vaginal delivery has poor feeding, jaundice, and abdominal distention. Examination shows hepatosplenomegaly and a purple-spotted rash likened to a blueberry muffin. Cranial ultrasound shows periventricular calcifications. Which agent is most likely responsible?",
       "choices": [
         {
           "label": "A",
-          "text": "B lymphocytes"
+          "text": "Cytomegalovirus"
         },
         {
           "label": "B",
-          "text": "Bone marrow progenitor cells"
+          "text": "Epstein-Barr virus"
         },
         {
           "label": "C",
-          "text": "CD4+ T lymphocytes of the peripheral blood"
+          "text": "Herpes simplex virus 1"
         },
         {
           "label": "D",
-          "text": "Monocytes and tissue macrophages"
+          "text": "Human herpesvirus 6"
         },
         {
           "label": "E",
-          "text": "Renal tubular epithelial cells"
+          "text": "Varicella zoster virus"
         }
       ],
       "correctAnswer": "A",
       "explanation": {
-        "summary": "Epstein-Barr virus establishes latency primarily in B lymphocytes.",
-        "whyCorrect": "EBV, like other herpesviruses, causes latent infections that can reactivate when the host becomes immunosuppressed. Latency is established primarily in B lymphocytes, although the virus can also be found in epithelial cells and other cell types. This is why immunosuppression after transplantation can allow the virus to re-emerge.",
+        "summary": "Congenital CMV causes jaundice, blueberry muffin rash, hepatosplenomegaly, and periventricular calcification.",
+        "whyCorrect": "Jaundice, blueberry muffin rash, hepatosplenomegaly, and periventricular calcification make up cytomegalic inclusion disease, the severe form of congenital cytomegalovirus infection. CMV is the most common viral infection infants are born with in the United States.",
         "whyWrongByChoice": {
-          "B": "Bone marrow progenitor cells are among the cells in which CMV establishes latency.",
-          "C": "CD4+ T cells harbor latent human herpesvirus 6 and 7, not EBV.",
-          "D": "Monocytes and macrophages are sites of cytomegalovirus latency, not EBV latency.",
-          "E": "CMV latent infections are commonly established in the kidneys; EBV does not use renal tubular cells as its principal reservoir."
+          "B": "EBV causes mononucleosis and several cancers but is not the common congenital agent described here.",
+          "C": "HSV rarely crosses the placenta and does not produce periventricular calcification with this picture.",
+          "D": "HHV-6 causes roseola infantum in young children, not this congenital syndrome.",
+          "E": "VZV causes chickenpox and shingles and does not produce this congenital picture."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "EBV",
-        "latency"
+        "congenital",
+        "cmv"
       ],
-      "topicId": "herpesviridae-2-of-2",
+      "topicId": "herpesviridae-2-of-2-2026",
       "topicName": "Herpesviridae (2 of 2)",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi33-002",
-      "stem": "A laboratory studies how Epstein-Barr virus enters its principal host cell. A viral glycoprotein is shown to attach to a surface molecule that is also known as CR2. Binding to which of the following surface molecules allows the virus to enter the cell?",
+      "id": "mi75-002",
+      "stem": "A 19-year-old college student has 10 days of extreme fatigue, fever, sore throat, and tender cervical and axillary nodes. The spleen is palpable. A blood smear shows enlarged lymphocytes with abundant vacuolated cytoplasm and indented membranes. Which agent is most likely responsible?",
       "choices": [
         {
           "label": "A",
-          "text": "CD3"
+          "text": "Cytomegalovirus"
+        },
+        {
+          "label": "B",
+          "text": "Epstein-Barr virus"
+        },
+        {
+          "label": "C",
+          "text": "Herpes simplex virus 2"
+        },
+        {
+          "label": "D",
+          "text": "Human herpesvirus 7"
+        },
+        {
+          "label": "E",
+          "text": "Varicella zoster virus"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "EBV causes about 90% of infectious mononucleosis, with Downey cells on the smear.",
+        "whyCorrect": "This is classic infectious mononucleosis with atypical lymphocytes, called Downey cells. EBV is the most common cause of mononucleosis, accounting for roughly 90% of cases.",
+        "whyWrongByChoice": {
+          "A": "CMV causes a mononucleosis-like illness but accounts for only 5-10% of such cases and is the usual cause when heterophile antibodies are absent.",
+          "C": "HSV-2 causes genital disease and aseptic meningitis, not this syndrome.",
+          "D": "HHV-7 causes a roseola-like illness in young children.",
+          "E": "VZV causes chickenpox and shingles rather than this syndrome."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "mononucleosis",
+        "ebv"
+      ],
+      "topicId": "herpesviridae-2-of-2-2026",
+      "topicName": "Herpesviridae (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi75-003",
+      "stem": "An 11-month-old girl has 4 days of fever to 40°C. As the fever breaks, a rash appears on the trunk and spreads to the neck and extremities, and she appears well. Which agent is the primary cause of this illness?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cytomegalovirus"
+        },
+        {
+          "label": "B",
+          "text": "Epstein-Barr virus"
+        },
+        {
+          "label": "C",
+          "text": "Herpes simplex virus 1"
+        },
+        {
+          "label": "D",
+          "text": "Human herpesvirus 6"
+        },
+        {
+          "label": "E",
+          "text": "Varicella zoster virus"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "HHV-6 is the main cause of roseola infantum: high fever, then rash as the fever breaks.",
+        "whyCorrect": "Roseola infantum presents with 3-5 days of very high fever followed by a sudden rash starting on the trunk and spreading to the neck and extremities as the fever breaks. HHV-6 is the primary cause, with HHV-7 causing a similar but often milder illness.",
+        "whyWrongByChoice": {
+          "A": "CMV infection in infancy is usually congenital or asymptomatic rather than this febrile exanthem.",
+          "B": "EBV in children usually presents as mild pharyngitis with or without tonsillitis.",
+          "C": "HSV-1 in young children typically causes gingivostomatitis.",
+          "E": "Chickenpox vesicles appear while the child is febrile, not as the fever resolves."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "roseola",
+        "hhv-6"
+      ],
+      "topicId": "herpesviridae-2-of-2-2026",
+      "topicName": "Herpesviridae (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi75-004",
+      "stem": "Epstein-Barr virus uses a glycoprotein on its surface to bind a marker found on B lymphocytes, which explains the cell type in which it remains dormant. Which host marker does it bind?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "CD21"
         },
         {
           "label": "B",
@@ -1332,513 +1419,417 @@
         },
         {
           "label": "C",
-          "text": "CD8"
+          "text": "Heparan sulfate integrins"
         },
         {
           "label": "D",
-          "text": "CD19"
+          "text": "ICAM-1"
         },
         {
           "label": "E",
-          "text": "CD21"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "EBV uses a viral glycoprotein to bind CD21 (CR2) on B cells.",
-        "whyCorrect": "EBV attaches to its target cell through a viral glycoprotein that binds CD21, also known as CR2. CD21 is a surface marker commonly found on B cells, which explains why B lymphocytes are the principal site of EBV infection and latency.",
-        "whyWrongByChoice": {
-          "A": "CD3 is part of the T cell receptor complex and is not used by EBV for entry.",
-          "B": "CD4 is not the EBV receptor; CD4+ T cells are the latency site for HHV-6 and HHV-7.",
-          "C": "CD8 is a T cell molecule and plays no role in EBV attachment.",
-          "D": "CD19 is a B cell marker, but the brick identifies CD21/CR2 as the molecule EBV binds."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "EBV",
-        "viral entry",
-        "CD21"
-      ],
-      "topicId": "herpesviridae-2-of-2",
-      "topicName": "Herpesviridae (2 of 2)",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi33-003",
-      "stem": "A healthy 30-year-old man with no history of infectious mononucleosis asks whether he has ever been infected with Epstein-Barr virus. Approximately what proportion of adults have been infected with EBV and carry antibodies to the virus?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Fewer than 10%"
-        },
-        {
-          "label": "B",
-          "text": "About 25%"
-        },
-        {
-          "label": "C",
-          "text": "About 50%"
-        },
-        {
-          "label": "D",
-          "text": "About 75%"
-        },
-        {
-          "label": "E",
-          "text": "More than 90%"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "By adulthood, more than 90% of individuals have been infected with EBV.",
-        "whyCorrect": "Most people acquire several herpesviruses before adulthood, and latency is established early. By adulthood, more than 90% of individuals have been infected with EBV and have antibodies to the virus, and many were completely asymptomatic at the time of primary infection.",
-        "whyWrongByChoice": {
-          "A": "This drastically understates EBV seroprevalence, which is near-universal in adults.",
-          "B": "A quarter of adults is far below the observed seroprevalence of EBV.",
-          "C": "About half is closer to the seroprevalence of CMV by age 40, not EBV in adults.",
-          "D": "Three-quarters still understates the greater than 90% figure for adults."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "EBV",
-        "epidemiology"
-      ],
-      "topicId": "herpesviridae-2-of-2",
-      "topicName": "Herpesviridae (2 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi33-004",
-      "stem": "A 17-year-old girl feels entirely well and has no symptoms, but she is known to be EBV seropositive. Her boyfriend develops infectious mononucleosis three weeks after they begin dating. Which of the following best explains how she transmitted the virus?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Aerosol spread of virus from the lower respiratory tract"
-        },
-        {
-          "label": "B",
-          "text": "Bloodborne spread of virus from latently infected B lymphocytes"
-        },
-        {
-          "label": "C",
-          "text": "Sexual transmission of virus present in semen and cervical fluid"
-        },
-        {
-          "label": "D",
-          "text": "Shedding of virus in oral secretions"
-        },
-        {
-          "label": "E",
-          "text": "Shedding of virus in urine from chronically infected renal tubules"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "EBV is spread predominantly by oral secretions, and asymptomatic carriers still shed virus.",
-        "whyCorrect": "EBV infects the epithelium of the oropharynx and the salivary glands and is shed from these cells, which is why mononucleosis is called the kissing disease. Even asymptomatic patients shed virus to some degree in oral secretions, so they remain infectious and can readily spread the disease to others.",
-        "whyWrongByChoice": {
-          "A": "The brick describes spread by oral secretions, not by aerosols from the lower airway.",
-          "B": "Latently infected B cells are the viral reservoir, but person-to-person spread is by oral secretions rather than blood.",
-          "C": "Semen is listed as a body fluid that transmits cytomegalovirus, not EBV.",
-          "E": "Urine is a recognized vehicle for cytomegalovirus transmission, not for EBV."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "EBV",
-        "transmission"
-      ],
-      "topicId": "herpesviridae-2-of-2",
-      "topicName": "Herpesviridae (2 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi33-005",
-      "stem": "A 5-year-old boy and his 22-year-old aunt are both infected with Epstein-Barr virus during the same household outbreak. Compared with his aunt, the boy is most likely to have which of the following presentations?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Blueberry muffin rash with hepatosplenomegaly"
-        },
-        {
-          "label": "B",
-          "text": "Classic mononucleosis with weeks of disabling fatigue"
-        },
-        {
-          "label": "C",
-          "text": "High fever followed by a rash that begins on the trunk"
-        },
-        {
-          "label": "D",
-          "text": "Mild pharyngitis with or without tonsillitis"
-        },
-        {
-          "label": "E",
-          "text": "Oral hairy leukoplakia on the lateral borders of the tongue"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "EBV in children usually causes mild pharyngitis, while adults get classic mononucleosis.",
-        "whyCorrect": "The clinical manifestations of EBV depend on the patient's age. In children, most cases present as a mild pharyngitis with or without tonsillitis, whereas in adults the presentation is most commonly the classic symptoms of mononucleosis.",
-        "whyWrongByChoice": {
-          "A": "A blueberry muffin rash with hepatosplenomegaly describes congenital cytomegalovirus infection in a neonate.",
-          "B": "Classic mononucleosis is the adult presentation, which is what his aunt would be expected to develop.",
-          "C": "High fever followed by a truncal rash as the fever breaks is roseola infantum caused by HHV-6/7.",
-          "E": "Oral hairy leukoplakia occurs in patients with AIDS and the severely immunosuppressed, not in healthy children."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "EBV",
-        "mononucleosis",
-        "age differences"
-      ],
-      "topicId": "herpesviridae-2-of-2",
-      "topicName": "Herpesviridae (2 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi33-006",
-      "stem": "A 20-year-old woman with serologically confirmed infectious mononucleosis is otherwise healthy and asks how long she will feel ill. Which of the following is the most accurate counseling?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Most symptoms resolve in 2 to 4 weeks, but fatigue may last for months"
-        },
-        {
-          "label": "B",
-          "text": "Most symptoms resolve within 48 hours of starting antiviral therapy"
-        },
-        {
-          "label": "C",
-          "text": "Symptoms last 3 to 5 days and end abruptly as a rash appears"
-        },
-        {
-          "label": "D",
-          "text": "Symptoms recur predictably every few weeks for the rest of her life"
-        },
-        {
-          "label": "E",
-          "text": "Symptoms usually persist for 6 to 12 months in healthy patients"
+          "text": "Neurokinin-1 receptor"
         }
       ],
       "correctAnswer": "A",
       "explanation": {
-        "summary": "Mononucleosis symptoms usually persist 2 to 4 weeks, though fatigue can linger for months.",
-        "whyCorrect": "In the majority of patients with mononucleosis, symptoms persist for 2 to 4 weeks. Some symptoms, especially fatigue, may persist for months. Complications of EBV are rare in otherwise healthy patients.",
+        "summary": "EBV binds CD21 (CR2) on B lymphocytes.",
+        "whyCorrect": "EBV uses a viral glycoprotein to bind CD21, also known as CR2, a surface marker commonly found on B cells. It establishes latency primarily in B lymphocytes but can also be found in epithelial and other cell types.",
         "whyWrongByChoice": {
-          "B": "The brick describes no antiviral therapy that truncates mononucleosis to two days.",
-          "C": "A 3 to 5 day fever ending as a rash appears describes roseola infantum, not mononucleosis.",
-          "D": "Predictable lifelong recurrences are not a feature of EBV infection in a healthy host.",
-          "E": "Six to twelve months overstates the usual course; only fatigue tends to linger."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "EBV",
-        "mononucleosis",
-        "clinical course"
-      ],
-      "topicId": "herpesviridae-2-of-2",
-      "topicName": "Herpesviridae (2 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi33-007",
-      "stem": "A 41-year-old man with untreated HIV infection and a CD4 count of 90/uL has raised, white, corrugated lesions along the lateral borders of his tongue. Biopsy of the lesions contains herpesvirus DNA. Which of the following is the most likely diagnosis?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Cytomegalovirus esophagitis"
-        },
-        {
-          "label": "B",
-          "text": "Nasopharyngeal carcinoma"
-        },
-        {
-          "label": "C",
-          "text": "Oral hairy leukoplakia"
-        },
-        {
-          "label": "D",
-          "text": "Roseola infantum"
-        },
-        {
-          "label": "E",
-          "text": "Thrush"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Oral hairy leukoplakia is an EBV lesion of the lateral tongue seen in AIDS and severe immunosuppression.",
-        "whyCorrect": "In patients with AIDS and the severely immunosuppressed, oral hairy leukoplakia is a common clinical presentation caused by EBV. Patients present with raised, white, corrugated lesions on the lateral sides of the tongue, and occasionally the buccal mucosa, and these lesions contain EBV DNA.",
-        "whyWrongByChoice": {
-          "A": "CMV esophagitis presents with esophageal symptoms rather than corrugated tongue plaques.",
-          "B": "Nasopharyngeal carcinoma is an EBV-associated malignancy of the nasopharynx, not a tongue plaque.",
-          "D": "Roseola infantum is a febrile exanthem of young children caused by HHV-6/7.",
-          "E": "Thrush is a fungal infection caused by Candida species and would not contain herpesvirus DNA."
+          "B": "CD4 is used by HIV and is the latency site marker for HHV-6 and HHV-7 T cells, not the EBV receptor.",
+          "C": "Integrins and heparan sulfate are used by cytomegalovirus.",
+          "D": "ICAM-1 is used by rhinovirus.",
+          "E": "The neurokinin-1 receptor is bound by herpes simplex virus during neuronal entry."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "EBV",
-        "oral hairy leukoplakia",
-        "HIV"
+        "ebv",
+        "receptor"
       ],
-      "topicId": "herpesviridae-2-of-2",
+      "topicId": "herpesviridae-2-of-2-2026",
       "topicName": "Herpesviridae (2 of 2)",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi33-008",
-      "stem": "A physician examines a severely immunosuppressed patient with white plaques on the tongue and wants to distinguish oral hairy leukoplakia from thrush at the bedside. Which of the following findings would most strongly favor thrush?",
+      "id": "mi75-005",
+      "stem": "A 32-year-old man has 2 weeks of fever, fatigue, and lymphadenopathy with atypical lymphocytes on his smear, but testing for heterophile antibodies is negative. Which agent is the most likely cause?",
       "choices": [
         {
           "label": "A",
-          "text": "Lesions confined strictly to the lateral borders of the tongue"
+          "text": "Cytomegalovirus"
         },
         {
           "label": "B",
-          "text": "Lesions shown to contain viral DNA when a biopsy is taken"
+          "text": "Epstein-Barr virus"
         },
         {
           "label": "C",
-          "text": "Lesions that appeared only as the patient's immunity declined"
+          "text": "Herpes simplex virus 1"
         },
         {
           "label": "D",
-          "text": "Lesions that are easily removed from the tongue by light scraping"
+          "text": "Human herpesvirus 7"
         },
         {
           "label": "E",
-          "text": "Lesions with a raised, white, corrugated plaque-like surface"
+          "text": "Varicella zoster virus"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": {
-        "summary": "Thrush scrapes off the tongue easily, whereas oral hairy leukoplakia does not.",
-        "whyCorrect": "Thrush and oral hairy leukoplakia have a very similar clinical appearance, so a quick scrape test is used to distinguish them before laboratory testing. Thrush can easily be removed from the tongue with light scraping, while the plaque-like lesion of oral hairy leukoplakia is much more difficult to scrape off.",
+        "summary": "CMV is the usual cause of heterophile-negative mononucleosis-like illness.",
+        "whyCorrect": "The most common cause of heterophile-antibody-negative mononucleosis is cytomegalovirus, accounting for 5-10% of mononucleosis-like cases. CMV can also produce Downey cells, especially when mononucleosis-like symptoms are present.",
         "whyWrongByChoice": {
-          "A": "The lateral borders of the tongue are the classic site of oral hairy leukoplakia.",
-          "B": "Lesions containing viral DNA point to oral hairy leukoplakia, since thrush is fungal.",
-          "C": "Both lesions can be caused by a weakening immune system, so this does not separate them.",
-          "E": "A raised, white, corrugated surface describes the appearance of oral hairy leukoplakia."
+          "B": "EBV usually produces heterophile antibodies in this age group, so a negative result points elsewhere.",
+          "C": "HSV-1 does not cause this mononucleosis-like syndrome.",
+          "D": "HHV-7 causes a roseola-like illness in young children.",
+          "E": "VZV causes chickenpox and shingles rather than this syndrome."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "EBV",
-        "oral hairy leukoplakia",
-        "thrush"
+        "cmv",
+        "heterophile"
       ],
-      "topicId": "herpesviridae-2-of-2",
+      "topicId": "herpesviridae-2-of-2-2026",
       "topicName": "Herpesviridae (2 of 2)",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi33-009",
-      "stem": "Two immunosuppressed patients present with white oral lesions, and one of them has just finished a 10-day course of broad-spectrum antibiotics. Which of the following statements about antibiotic use and these two lesions is correct?",
+      "id": "mi75-006",
+      "stem": "A man with advanced HIV infection has raised white corrugated plaques along the lateral sides of his tongue. The plaques cannot be removed with a tongue blade. Which statement best distinguishes this lesion from the main alternative?",
       "choices": [
         {
           "label": "A",
-          "text": "Antibiotic therapy reliably clears both lesions within several days"
+          "text": "It follows recent antibiotic use, unlike the alternative"
         },
         {
           "label": "B",
-          "text": "Both thrush and oral hairy leukoplakia frequently follow antibiotic use"
+          "text": "It involves any part of the oral cavity, unlike the alternative"
         },
         {
           "label": "C",
-          "text": "Neither lesion is related to antibiotic use or to the patient's immune status"
+          "text": "It is firmly adherent, while thrush scrapes off"
         },
         {
           "label": "D",
-          "text": "Oral hairy leukoplakia frequently follows antibiotic use, but thrush does not"
+          "text": "It is painful, while the alternative is painless"
         },
         {
           "label": "E",
-          "text": "Thrush frequently follows antibiotic use, but oral hairy leukoplakia does not"
+          "text": "It occurs in healthy hosts, unlike the alternative"
         }
       ],
-      "correctAnswer": "E",
+      "correctAnswer": "C",
       "explanation": {
-        "summary": "Thrush often follows antibiotic use; oral hairy leukoplakia has no such correlation.",
-        "whyCorrect": "Both thrush and oral hairy leukoplakia can be caused by a weakening immune system, but thrush also frequently occurs after antibiotic use because antibiotics disturb the normal flora that hold Candida in check. There is no correlation between oral hairy leukoplakia and antibiotic use.",
+        "summary": "Oral hairy leukoplakia is adherent and EBV-related; thrush scrapes off and is fungal.",
+        "whyCorrect": "Oral hairy leukoplakia is caused by EBV and appears as raised, white corrugated lesions on the lateral tongue that are difficult to scrape off. Thrush, a Candida infection, can appear similar but is easily removed with light scraping.",
         "whyWrongByChoice": {
-          "A": "Antibiotics predispose to thrush rather than curing it, and they have no effect on an EBV lesion.",
-          "B": "Only thrush shows the antibiotic association; oral hairy leukoplakia does not.",
-          "C": "Both lesions are linked to a weakening immune system, and thrush is additionally linked to antibiotics.",
-          "D": "This reverses the relationship described in the brick."
+          "A": "Antibiotic use is associated with thrush; there is no correlation with this lesion.",
+          "B": "This lesion favors the lateral tongue, while the alternative can occur anywhere in the mouth.",
+          "D": "The distinguishing feature taught here is adherence, not pain.",
+          "E": "Both lesions are signs of a weakening immune system."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "EBV",
-        "thrush",
-        "normal flora"
+        "oral lesions",
+        "immunosuppression"
       ],
-      "topicId": "herpesviridae-2-of-2",
+      "topicId": "herpesviridae-2-of-2-2026",
       "topicName": "Herpesviridae (2 of 2)",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi33-010",
-      "stem": "A 9-year-old boy in the United States is diagnosed with Burkitt's lymphoma, a B cell cancer, and the tumor cells are tested for Epstein-Barr virus. In the United States, approximately what percentage of Burkitt's lymphoma cases are associated with EBV?",
+      "id": "mi75-007",
+      "stem": "A lung biopsy from a febrile, hypoxic kidney transplant recipient shows markedly enlarged cells containing large intranuclear inclusions surrounded by a clear halo. Which agent does this appearance indicate?",
       "choices": [
         {
           "label": "A",
-          "text": "Less than 1%"
+          "text": "Cytomegalovirus"
         },
         {
           "label": "B",
-          "text": "About 5%"
+          "text": "Epstein-Barr virus"
         },
         {
           "label": "C",
-          "text": "About 9%"
+          "text": "Herpes simplex virus 1"
         },
         {
           "label": "D",
-          "text": "About 15%"
-        },
-        {
-          "label": "E",
-          "text": "About 40%"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "In the U.S., about 15% of Burkitt's lymphoma cases are EBV-associated.",
-        "whyCorrect": "Burkitt's lymphoma is a B cell cancer that is one of the malignancies linked to EBV. In the United States, 15% of Burkitt's lymphoma cases are associated with EBV, a much smaller fraction than is seen in Africa.",
-        "whyWrongByChoice": {
-          "A": "Less than 1% would make the association negligible, which is not the case.",
-          "B": "About 5% understates the U.S. association with Burkitt's lymphoma.",
-          "C": "About 9% is the figure for EBV-associated gastric carcinoma worldwide.",
-          "E": "About 40% approaches the upper end of the figure for EBV-positive Hodgkin's lymphomas."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "EBV",
-        "Burkitt's lymphoma",
-        "oncogenesis"
-      ],
-      "topicId": "herpesviridae-2-of-2",
-      "topicName": "Herpesviridae (2 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi33-011",
-      "stem": "In equatorial Africa, roughly 90% of Burkitt's lymphoma cases are associated with Epstein-Barr virus, a far higher proportion than in the United States. Coinfection with which of the following is thought to contribute to this difference by causing EBV-infected B cells to proliferate?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Candida species"
-        },
-        {
-          "label": "B",
-          "text": "Helicobacter pylori"
-        },
-        {
-          "label": "C",
           "text": "Human herpesvirus 6"
         },
         {
-          "label": "D",
-          "text": "Mycobacterium tuberculosis"
-        },
-        {
           "label": "E",
-          "text": "Plasmodium species"
+          "text": "Varicella zoster virus"
         }
       ],
-      "correctAnswer": "E",
+      "correctAnswer": "A",
       "explanation": {
-        "summary": "Malaria coinfection drives proliferation of EBV-infected B cells and promotes Burkitt's lymphoma in Africa.",
-        "whyCorrect": "In Africa, 90% of Burkitt's lymphoma cases are associated with EBV. Coinfection with malaria may cause EBV-infected B cells to proliferate, enhancing viral spread and promoting tumorigenesis. HIV infection likewise increases the risk of EBV-associated Burkitt's lymphoma.",
+        "summary": "Enlarged cells with owl's eye intranuclear inclusions indicate CMV, commonly as pneumonia in immunocompromised hosts.",
+        "whyCorrect": "Cells infected by CMV are massively enlarged and show the characteristic owl's eye intranuclear inclusions. Pneumonia is the most common disease caused by CMV in immunocompromised patients and is sometimes called giant cell pneumonia.",
         "whyWrongByChoice": {
-          "A": "Candida causes thrush and has no described role in driving B cell proliferation.",
-          "B": "Helicobacter pylori is a gastric pathogen and is not the cofactor described for Burkitt's lymphoma.",
-          "C": "HHV-6 causes roseola infantum and is not implicated in Burkitt's lymphoma.",
-          "D": "Tuberculosis is not described as a cofactor for EBV-associated lymphomagenesis."
+          "B": "EBV causes atypical lymphocytes in blood rather than these enlarged inclusion-bearing tissue cells.",
+          "C": "HSV produces multinucleated Tzanck cells rather than this appearance.",
+          "D": "HHV-6 is not identified by this cellular appearance.",
+          "E": "VZV also produces multinucleated giant cells rather than this appearance."
         }
       },
-      "difficulty": "hard",
+      "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "EBV",
-        "Burkitt's lymphoma",
-        "malaria"
+        "cmv",
+        "pneumonia"
       ],
-      "topicId": "herpesviridae-2-of-2",
+      "topicId": "herpesviridae-2-of-2-2026",
       "topicName": "Herpesviridae (2 of 2)",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi33-012",
-      "stem": "A pathologist surveys gastric carcinoma specimens collected worldwide and tests each tumor for Epstein-Barr virus. Approximately what proportion of gastric carcinomas worldwide are associated with EBV?",
+      "id": "mi75-008",
+      "stem": "A 48-year-old man from Southeast Asia has a neck mass and nasal obstruction, and biopsy of the nasopharynx shows carcinoma. Which agent is strongly associated with this cancer in endemic regions?",
       "choices": [
         {
           "label": "A",
-          "text": "About 1%"
+          "text": "Cytomegalovirus"
         },
         {
           "label": "B",
-          "text": "About 5%"
+          "text": "Epstein-Barr virus"
         },
         {
           "label": "C",
-          "text": "About 9%"
+          "text": "Herpes simplex virus 1"
         },
         {
           "label": "D",
-          "text": "About 20%"
+          "text": "Human herpesvirus 7"
         },
         {
           "label": "E",
-          "text": "About 35%"
+          "text": "Varicella zoster virus"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": {
-        "summary": "About 9% of gastric carcinomas worldwide are EBV-associated.",
-        "whyCorrect": "Gastric carcinoma is one of several malignancies linked to EBV infection. Worldwide, about 9% of gastric carcinoma cases are associated with EBV, making it a substantial but minority share of this common cancer.",
+        "summary": "EBV is strongly linked to nasopharyngeal carcinoma in endemic regions.",
+        "whyCorrect": "EBV is strongly associated with nasopharyngeal carcinoma, particularly in endemic regions such as Southeast Asia, North Africa, and the Arctic.",
         "whyWrongByChoice": {
-          "A": "About 1% would make the link trivial, which understates the association.",
-          "B": "About 5% is below the reported worldwide figure for gastric carcinoma.",
-          "D": "About 20% is the lower end of the range for EBV-positive Hodgkin's lymphomas.",
-          "E": "About 35% substantially overstates the association with gastric carcinoma."
+          "A": "CMV is not among the agents linked to this carcinoma.",
+          "C": "HSV-1 is not associated with this malignancy.",
+          "D": "HHV-7 is associated with roseola, not malignancy.",
+          "E": "VZV is not associated with this malignancy."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "ebv",
+        "cancer"
+      ],
+      "topicId": "herpesviridae-2-of-2-2026",
+      "topicName": "Herpesviridae (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi75-009",
+      "stem": "A transplant team must determine quickly whether a febrile recipient has active cytomegalovirus disease. Which laboratory method is the gold standard, and why is the main alternative unsatisfactory?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amplification testing, because culture takes 2-3 weeks"
+        },
+        {
+          "label": "B",
+          "text": "Antibody titers, because amplification cannot be quantified"
+        },
+        {
+          "label": "C",
+          "text": "Culture, because amplification cannot distinguish members of this family"
+        },
+        {
+          "label": "D",
+          "text": "Heterophile antibody testing, because it is rapid"
+        },
+        {
+          "label": "E",
+          "text": "Tzanck preparation, because it is available at the bedside"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "PCR is the gold standard for CMV; culture is too slow because the agent grows slowly.",
+        "whyCorrect": "PCR is the gold standard for identifying CMV, and throat washings, blood, and urine are commonly tested. Because CMV grows slowly, culture results can take 2-3 weeks, which is far too slow for this decision.",
+        "whyWrongByChoice": {
+          "B": "Amplification can quantify titers, and antibody levels can be low in immunocompromised patients.",
+          "C": "Amplification distinguishes members well and is far faster than culture.",
+          "D": "Heterophile antibody testing relates to mononucleosis caused by EBV and does not identify this agent.",
+          "E": "Multinucleated cells point to the alpha subfamily, not to this agent."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "diagnosis",
+        "cmv"
+      ],
+      "topicId": "herpesviridae-2-of-2-2026",
+      "topicName": "Herpesviridae (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi75-010",
+      "stem": "A 24-year-old woman with prolonged fatigue has testing for Epstein-Barr virus. Anti-viral capsid antigen IgM is negative and anti-viral capsid antigen IgG is positive. Which interpretation is best supported?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Reactivation is occurring at this moment"
+        },
+        {
+          "label": "B",
+          "text": "She has a recent primary infection"
+        },
+        {
+          "label": "C",
+          "text": "She has never been infected with this agent"
+        },
+        {
+          "label": "D",
+          "text": "She is in the first week of a primary infection"
+        },
+        {
+          "label": "E",
+          "text": "She was infected at some point in the past"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Anti-VCA IgM marks recent infection; anti-VCA IgG persists for life and marks past infection.",
+        "whyCorrect": "IgM against viral capsid antigen appears early and usually disappears 2 to 4 weeks after infection, while IgG against the same antigen peaks 2 to 4 weeks after infection and persists for life. A negative IgM with positive IgG therefore indicates past infection.",
+        "whyWrongByChoice": {
+          "A": "This antibody pattern does not by itself demonstrate current reactivation.",
+          "B": "A recent primary infection would be expected to show IgM against the capsid antigen.",
+          "C": "Persistent IgG against the capsid antigen indicates she has been infected.",
+          "D": "Very early infection shows IgM rather than an isolated IgG response."
         }
       },
       "difficulty": "hard",
       "imageRef": null,
       "tags": [
-        "EBV",
-        "gastric carcinoma",
-        "oncogenesis"
+        "serology",
+        "ebv"
       ],
-      "topicId": "herpesviridae-2-of-2",
+      "topicId": "herpesviridae-2-of-2-2026",
+      "topicName": "Herpesviridae (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi75-011",
+      "stem": "A 4-year-old with fever, pharyngitis, and lymphadenopathy has a negative heterophile antibody test, and a 70-year-old man on chemotherapy with the same symptoms also tests negative. Which statement best explains these results?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Age and immunosuppression both blunt this response"
+        },
+        {
+          "label": "B",
+          "text": "Agglutination requires human rather than animal red cells"
+        },
+        {
+          "label": "C",
+          "text": "Heterophile antibodies bind the agent's own antigens directly"
+        },
+        {
+          "label": "D",
+          "text": "Negative results in these groups exclude infection"
+        },
+        {
+          "label": "E",
+          "text": "The test is falsely negative only in connective tissue disease"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Heterophile antibody testing is frequently falsely negative in children, the elderly, and the immunosuppressed.",
+        "whyCorrect": "Children, the elderly, and the severely immunosuppressed who have EBV are frequently heterophile antibody negative, so the test has little use in these groups. Patients early in infection may also test falsely negative.",
+        "whyWrongByChoice": {
+          "B": "Detection uses animal red cells, commonly sheep, horse, or cow, by design.",
+          "C": "Heterophile antibodies do not bind the agent's antigens; they are produced alongside the specific response.",
+          "D": "A negative result in these groups does not exclude infection, which is precisely the limitation.",
+          "E": "Connective tissue disease is associated with falsely positive, not falsely negative, results."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "monospot",
+        "limitations"
+      ],
+      "topicId": "herpesviridae-2-of-2-2026",
+      "topicName": "Herpesviridae (2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi75-012",
+      "stem": "A woman who has never been infected with cytomegalovirus acquires a primary infection during the second trimester. Approximately what proportion of such pregnancies transmit the infection to the fetus?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "About five percent"
+        },
+        {
+          "label": "B",
+          "text": "About one in a thousand"
+        },
+        {
+          "label": "C",
+          "text": "About one-third"
+        },
+        {
+          "label": "D",
+          "text": "About two-thirds"
+        },
+        {
+          "label": "E",
+          "text": "Essentially all pregnancies"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Primary maternal CMV in pregnancy transmits to the fetus in about one-third of cases.",
+        "whyCorrect": "In the United States, roughly 30-50% of women have never been infected with CMV. If a pregnant patient acquires a primary infection during pregnancy, approximately one-third will transmit the infection to the fetus, and vertical transmission is a very common mode of transmission for this agent.",
+        "whyWrongByChoice": {
+          "A": "This figure is well below the reported transmission risk after primary maternal infection.",
+          "B": "This figure is far below the reported transmission risk.",
+          "D": "This figure overstates the reported transmission risk.",
+          "E": "Transmission is common but far from universal."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "congenital",
+        "transmission"
+      ],
+      "topicId": "herpesviridae-2-of-2-2026",
       "topicName": "Herpesviridae (2 of 2)",
       "tier": "core"
     },
     {
       "id": "mipic-011",
-      "topicId": "herpesviridae-2-of-2",
+      "topicId": "herpesviridae-2-of-2-2026",
       "topicName": "Herpesviridae (2 of 2)",
       "stem": "A lung biopsy from a kidney transplant recipient with pneumonitis shows the cell seen here. Which virus produces this cytopathic effect?",
       "choices": [
@@ -1885,7 +1876,7 @@
     },
     {
       "id": "mipic-063",
-      "topicId": "herpesviridae-2-of-2",
+      "topicId": "herpesviridae-2-of-2-2026",
       "topicName": "Herpesviridae (2 of 2)",
       "stem": "A non-contrast head CT of an infant with microcephaly is shown (arrows). Congenital infection with which organism most characteristically produces this finding?",
       "choices": [
@@ -1932,7 +1923,7 @@
     },
     {
       "id": "mipic-156",
-      "topicId": "herpesviridae-2-of-2",
+      "topicId": "herpesviridae-2-of-2-2026",
       "topicName": "Herpesviridae (2 of 2)",
       "stem": "A patient with advanced HIV has the painless tongue lesion shown, which cannot be scraped off. Which organism is the underlying cause?",
       "choices": [
@@ -1978,152 +1969,196 @@
       "source": "micro-picqbank"
     },
     {
-      "id": "mi34-001",
-      "stem": "A 68-year-old kidney transplant recipient hospitalized for pneumonia develops a painful vesicular rash confined to one band across the left trunk that does not cross the midline. Intravenous acyclovir is started. Which of the following best describes how this drug interferes with viral replication?",
+      "id": "mi76-001",
+      "stem": "A 24-year-old woman with a first episode of painful vulvar ulcers is started on oral acyclovir. In HSV-infected cells, which enzyme performs the first phosphorylation step that converts the drug toward its active form?",
       "choices": [
         {
           "label": "A",
-          "text": "It blocks viral attachment by occupying the host cell surface receptor"
+          "text": "CMV UL97 phosphotransferase"
         },
         {
           "label": "B",
-          "text": "It competes with deoxyguanosine triphosphate for incorporation into viral DNA"
+          "text": "Host cell kinases"
         },
         {
           "label": "C",
-          "text": "It inhibits viral neuraminidase and blocks release of newly formed virions"
+          "text": "Viral DNA polymerase"
         },
         {
           "label": "D",
-          "text": "It inhibits viral RNA-dependent RNA polymerase and terminates the RNA chain"
+          "text": "Viral reverse transcriptase"
         },
         {
           "label": "E",
-          "text": "It inhibits viral thymidine kinase and prevents nucleoside phosphorylation"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "Acyclovir is a guanosine analog that is incorporated into growing viral DNA and prevents strand lengthening.",
-        "whyCorrect": "Guanosine analogs are guanosine (a purine) attached to a sugar, so their chemical structure mimics nucleosides. The activated triphosphate competes with deoxyguanosine triphosphate for incorporation into the growing viral DNA strand, and once added it prevents further lengthening of that strand. The result is reduced viral DNA synthesis and reduced viral proliferation, which shortens the duration and severity of a reactivation such as this dermatomal zoster.",
-        "whyWrongByChoice": {
-          "A": "No antiherpetic drug in this class acts at receptor binding or viral entry; they all act at nucleic acid synthesis.",
-          "C": "Neuraminidase inhibition is the mechanism of oseltamivir, an influenza drug, and is not how any antiherpetic agent works.",
-          "D": "Inhibiting RNA-dependent RNA polymerase with chain termination describes sofosbuvir, used for hepatitis C, not acyclovir.",
-          "E": "Viral thymidine kinase is the enzyme that activates acyclovir, not the enzyme acyclovir inhibits."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "guanosine analogs",
-        "acyclovir",
-        "mechanism of action"
-      ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
-      "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi34-002",
-      "stem": "Acyclovir and the other guanosine analogs have very little activity in uninfected human cells. Which of the following best explains this specificity for herpesviruses?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Human cells do not use the guanosine nucleotides that these drugs resemble"
-        },
-        {
-          "label": "B",
-          "text": "They are actively transported only into cells displaying viral surface antigens"
-        },
-        {
-          "label": "C",
-          "text": "They are destroyed by human enzymes before they can reach the cell nucleus"
-        },
-        {
-          "label": "D",
-          "text": "They bind irreversibly to the viral capsid before the particle enters a cell"
-        },
-        {
-          "label": "E",
-          "text": "They must be phosphorylated by virus-specific kinases present in infected cells"
+          "text": "Viral thymidine kinase"
         }
       ],
       "correctAnswer": "E",
       "explanation": {
-        "summary": "Guanosine analogs are specific for herpesviruses because viral kinases are required to activate them.",
-        "whyCorrect": "Acyclovir, valacyclovir, famciclovir, and ganciclovir are prodrug-like nucleoside analogs that must be phosphorylated before they can be incorporated into DNA. That first phosphorylation is carried out by virus-specific enzymes such as thymidine kinase and UL97, which are present only where the virus is replicating. Drug is therefore activated preferentially inside infected cells.",
+        "summary": "Acyclovir activation begins with HSV/VZV thymidine kinase; host kinases complete it.",
+        "whyCorrect": "In HSV- and VZV-infected cells, viral thymidine kinase adds the first phosphate to acyclovir and penciclovir. Host kinases then add two more phosphates to form the active triphosphate that inhibits viral DNA polymerase.",
         "whyWrongByChoice": {
-          "A": "Human cells use guanosine nucleotides constantly; that is precisely why these drugs are not perfectly selective.",
-          "B": "Selectivity comes from intracellular activation, not from a transport system that recognizes viral antigens.",
-          "C": "The drugs are active in infected human cells, so host degradation cannot be the basis of their selectivity.",
-          "D": "These agents act on DNA synthesis inside the cell and have no effect on the capsid of an extracellular virion."
+          "A": "UL97 performs the initial phosphorylation of ganciclovir in CMV-infected cells, not acyclovir in HSV-infected cells.",
+          "B": "Host kinases add the second and third phosphates; the first step requires the viral kinase.",
+          "C": "Viral DNA polymerase is the target that the active triphosphate inhibits, not the activating enzyme.",
+          "D": "Herpesviruses are DNA viruses; reverse transcriptase plays no role in acyclovir activation."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "guanosine analogs",
-        "selective toxicity",
-        "viral kinases"
+        "acyclovir",
+        "activation"
       ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
       "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi34-003",
-      "stem": "A 41-year-old man with AIDS has perianal herpes simplex ulcers that continue to enlarge despite several weeks of oral acyclovir followed by valacyclovir. A viral isolate is confirmed to be drug resistant. Which of the following changes in the virus is the most likely cause?",
+      "id": "mi76-002",
+      "stem": "Acyclovir triphosphate competes with deoxyguanosine triphosphate and is incorporated into a growing herpes simplex virus DNA strand. Which structural feature explains why DNA synthesis stops after incorporation?",
       "choices": [
         {
           "label": "A",
-          "text": "A mutation in the host DNA polymerase gene that reduces drug binding"
+          "text": "Absence of a 3'-OH group"
         },
         {
           "label": "B",
-          "text": "A mutation in the UL97 phosphotransferase gene carried by the virus"
+          "text": "Covalent cross-linking of strands"
         },
         {
           "label": "C",
-          "text": "A mutation that results in decreased viral thymidine kinase activity"
+          "text": "Mimicry of the pyrophosphate group"
         },
         {
           "label": "D",
-          "text": "Overproduction of viral DNA polymerase that outcompetes the drug"
+          "text": "Presence of a diphosphate group"
         },
         {
           "label": "E",
-          "text": "Upregulation of an efflux pump that exports drug from the infected cell"
+          "text": "Substitution for deoxythymidine"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": {
-        "summary": "Acyclovir resistance in herpes simplex is caused by mutations that lower viral thymidine kinase activity.",
-        "whyCorrect": "Thymidine kinase phosphorylation is the first step in activating acyclovir and its relatives. A mutation that decreases thymidine kinase activity decreases the amount of active drug generated inside the infected cell, so the drug fails despite adequate dosing. Resistant herpesvirus strains are found primarily in immunosuppressed patients such as this one, where a persistently high viral load and chronic antiviral exposure give resistant strains the chance to emerge.",
+        "summary": "Incorporated acyclovir is a chain terminator because it has no 3'-OH.",
+        "whyCorrect": "Acyclovir is a guanosine analog. Once incorporated, it terminates chain elongation because it lacks the 3'-hydroxyl group needed to attach the next nucleotide.",
         "whyWrongByChoice": {
-          "A": "Resistance is a property of the virus; a host polymerase mutation is not a described mechanism of antiherpetic failure.",
-          "B": "UL97 mutation is the resistance mechanism for ganciclovir in cytomegalovirus, not for acyclovir in herpes simplex.",
-          "D": "Resistance arises from failure to activate the drug, not from making more of the polymerase target.",
-          "E": "Efflux pump upregulation is not a described mechanism of herpesvirus resistance to these agents."
+          "B": "Acyclovir does not cross-link DNA; it terminates elongation.",
+          "C": "Pyrophosphate mimicry describes foscarnet, which binds the polymerase directly and is not incorporated.",
+          "D": "Cidofovir's active form is a diphosphate; acyclovir acts as a triphosphate, and phosphate number is not why elongation stops.",
+          "E": "Acyclovir is a guanosine analog that competes with deoxyguanosine triphosphate, not thymidine."
         }
       },
-      "difficulty": "hard",
+      "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "drug resistance",
-        "thymidine kinase",
-        "HSV"
+        "acyclovir",
+        "mechanism"
       ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
       "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi34-004",
-      "stem": "The patient described above has herpes simplex ulcers caused by a strain with markedly reduced thymidine kinase activity. Which of the following drugs is the most appropriate choice for his infection?",
+      "id": "mi76-003",
+      "stem": "A 41-year-old man with advanced HIV has genital ulcers that have persisted for 6 weeks despite oral acyclovir. Testing of the HSV isolate shows reduced thymidine kinase activity. Which treatment is most appropriate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "IV acyclovir"
+        },
+        {
+          "label": "B",
+          "text": "IV foscarnet"
+        },
+        {
+          "label": "C",
+          "text": "Oral famciclovir"
+        },
+        {
+          "label": "D",
+          "text": "Oral valacyclovir"
+        },
+        {
+          "label": "E",
+          "text": "Topical penciclovir"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Acyclovir-resistant (TK-deficient) HSV is treated with IV foscarnet.",
+        "whyCorrect": "Reduced HSV thymidine kinase activity blocks the first activation step of acyclovir and related drugs. IV foscarnet is the treatment of choice for acyclovir-resistant genital HSV because it directly inhibits viral DNA polymerase without needing phosphorylation.",
+        "whyWrongByChoice": {
+          "A": "Changing the route does not overcome a loss of thymidine kinase activation; the virus remains resistant.",
+          "C": "Most acyclovir-resistant strains are also resistant to famciclovir, since penciclovir needs the same viral kinase.",
+          "D": "Valacyclovir is converted to acyclovir, so acyclovir-resistant HSV is also resistant to it.",
+          "E": "Topical penciclovir is only for orolabial herpes and also needs thymidine kinase activation."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "resistance",
+        "hsv"
+      ],
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
+      "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi76-004",
+      "stem": "A 36-year-old man with HIV and a low CD4 count reports floaters and blurred vision. Fundoscopy shows findings consistent with CMV retinitis. Which oral drug is a first-line systemic option?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cidofovir"
+        },
+        {
+          "label": "B",
+          "text": "Famciclovir"
+        },
+        {
+          "label": "C",
+          "text": "Foscarnet"
+        },
+        {
+          "label": "D",
+          "text": "Valacyclovir"
+        },
+        {
+          "label": "E",
+          "text": "Valganciclovir"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "First-line CMV retinitis therapy is oral valganciclovir or IV ganciclovir.",
+        "whyCorrect": "Oral valganciclovir or IV ganciclovir are first-line systemic options for CMV retinitis in HIV. Valganciclovir is the oral prodrug of ganciclovir.",
+        "whyWrongByChoice": {
+          "A": "Cidofovir is given IV and is generally reserved for patients who cannot receive the other agents.",
+          "B": "Famciclovir is a prodrug of penciclovir used for HSV and VZV, not CMV.",
+          "C": "Foscarnet is an IV alternative when ganciclovir resistance or toxicity is a concern, not first-line oral therapy.",
+          "D": "Valacyclovir is an acyclovir prodrug used for HSV and VZV infections."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "cmv",
+        "indications"
+      ],
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
+      "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi76-005",
+      "stem": "A 52-year-old kidney transplant recipient has CMV disease that progresses despite IV ganciclovir. Genotyping shows a mutation in the viral gene encoding the enzyme that performs the drug's first phosphorylation; the viral DNA polymerase gene is unchanged. Which agent is most likely to retain activity?",
       "choices": [
         {
           "label": "A",
@@ -2143,410 +2178,357 @@
         },
         {
           "label": "E",
-          "text": "Valacyclovir"
+          "text": "Valganciclovir"
         }
       ],
       "correctAnswer": "C",
       "explanation": {
-        "summary": "Foscarnet is the drug of choice for thymidine kinase-deficient, acyclovir-resistant herpes simplex.",
-        "whyCorrect": "Foscarnet inhibits the viral DNA polymerase directly and does not need to be activated by a viral enzyme first. Because the resistance mechanism here is loss of the activating kinase, foscarnet bypasses the problem entirely and remains effective.",
+        "summary": "UL97-mutant CMV is ganciclovir/valganciclovir resistant; foscarnet bypasses activation.",
+        "whyCorrect": "The mutation is in UL97, which performs ganciclovir's initial phosphorylation. Foscarnet directly inhibits viral DNA polymerase without phosphorylation, so it bypasses the defective activation step.",
         "whyWrongByChoice": {
-          "A": "Acyclovir is the drug that already failed; the thymidine kinase mutation is specifically resistance to it.",
-          "B": "Famciclovir is in the same family and shares the same activation step, so the mutation confers resistance to it as well.",
-          "D": "Penciclovir also requires viral kinase activation and is only a topical agent for orolabial herpes.",
-          "E": "Valacyclovir is a prodrug of acyclovir and still depends on viral thymidine kinase for activation."
+          "A": "Acyclovir is used for HSV and VZV and depends on viral thymidine kinase, not a CMV option here.",
+          "B": "Famciclovir yields penciclovir, an HSV/VZV drug activated by viral thymidine kinase.",
+          "D": "Penciclovir requires HSV/VZV thymidine kinase and is not used for CMV.",
+          "E": "Valganciclovir is converted to ganciclovir and shares its UL97-dependent resistance."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "resistance",
+        "cmv"
+      ],
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
+      "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi76-006",
+      "stem": "A 45-year-old woman receiving IV foscarnet for ganciclovir-resistant CMV retinitis develops perioral tingling and carpopedal spasm partway through the infusion. Which mechanism best explains these symptoms?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Chelation of ionized calcium"
+        },
+        {
+          "label": "B",
+          "text": "Crystal deposition in renal tubules"
+        },
+        {
+          "label": "C",
+          "text": "Hyperkalemia from tubular injury"
+        },
+        {
+          "label": "D",
+          "text": "Hypermagnesemia from reduced excretion"
+        },
+        {
+          "label": "E",
+          "text": "Neutropenia from marrow suppression"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Foscarnet binds ionized calcium, causing acute tetany-like symptoms during infusion.",
+        "whyCorrect": "Foscarnet can bind ionized calcium. An acute fall in ionized calcium during infusion increases neuromuscular excitability, causing perioral tingling, tetany or seizures.",
+        "whyWrongByChoice": {
+          "B": "Crystal nephropathy is a toxicity of IV acyclovir, and it would not cause acute perioral tingling.",
+          "C": "Foscarnet disturbs potassium, but acute perioral tingling and spasm point to falling ionized calcium.",
+          "D": "High magnesium depresses neuromuscular excitability rather than causing tetany.",
+          "E": "Bone marrow suppression is the hallmark of ganciclovir and would not produce tetany."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
         "foscarnet",
-        "drug resistance",
-        "HSV"
+        "adverse effects"
       ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
       "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi34-005",
-      "stem": "A 39-year-old man with AIDS is treated with foscarnet for a herpesvirus infection. Which of the following best characterizes this drug?",
+      "id": "mi76-007",
+      "stem": "A 58-year-old liver transplant recipient has been taking valganciclovir for CMV disease for 3 weeks. Which laboratory finding is the most expected drug-related toxicity?",
       "choices": [
         {
           "label": "A",
-          "text": "A guanosine analog that terminates the chain after viral kinase activation"
+          "text": "Ionized calcium 0.8 mmol/L"
         },
         {
           "label": "B",
-          "text": "A neuraminidase inhibitor that prevents budding of virions from the cell"
+          "text": "Neutrophil count of 600/mm3"
         },
         {
           "label": "C",
-          "text": "A nucleoside analog phosphorylated by host kinases to an active triphosphate"
+          "text": "Serum ALT 450 U/L"
         },
         {
           "label": "D",
-          "text": "A protease inhibitor that blocks cleavage of viral polyprotein precursors"
+          "text": "Serum glucose 280 mg/dL"
         },
         {
           "label": "E",
-          "text": "A pyrophosphate analog that noncompetitively inhibits viral polymerases"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Foscarnet is a pyrophosphate analog and a noncompetitive inhibitor of viral RNA and DNA polymerases.",
-        "whyCorrect": "Foscarnet belongs to the viral DNA polymerase inhibitor class along with cidofovir. It is a pyrophosphate analog rather than a nucleoside analog, and it acts as a noncompetitive inhibitor of many viral RNA and DNA polymerases. Because it does not need phosphorylation by a viral enzyme, it works against strains that have lost their activating kinase.",
-        "whyWrongByChoice": {
-          "A": "That describes acyclovir and its relatives, which are nucleoside analogs activated by viral kinases.",
-          "B": "Neuraminidase inhibition is an influenza drug mechanism and has no role against herpesviruses.",
-          "C": "Host kinase activation describes cidofovir; foscarnet is not a nucleoside analog and is not phosphorylated.",
-          "D": "No antiherpetic agent covered here acts as a protease inhibitor."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "foscarnet",
-        "viral DNA polymerase inhibitors",
-        "mechanism of action"
-      ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
-      "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi34-006",
-      "stem": "A 55-year-old transplant recipient receiving intravenous ganciclovir for cytomegalovirus disease has a leukocyte count of 1,800/mm3, platelet count of 62,000/mm3, and hemoglobin of 8.4 g/dL. Which of the following adverse effects of this drug best accounts for these findings?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Autoimmune hemolysis"
-        },
-        {
-          "label": "B",
-          "text": "Bone marrow suppression"
-        },
-        {
-          "label": "C",
-          "text": "Folate antagonism"
-        },
-        {
-          "label": "D",
-          "text": "Iron malabsorption"
-        },
-        {
-          "label": "E",
-          "text": "Splenic sequestration"
+          "text": "Urine with needle-shaped crystals"
         }
       ],
       "correctAnswer": "B",
       "explanation": {
-        "summary": "Ganciclovir characteristically causes leukopenia, thrombocytopenia, and anemia.",
-        "whyCorrect": "Among the antiherpetic drugs, ganciclovir is the one associated with myelosuppression. The expected pattern is exactly what this patient shows: a low white cell count, a low platelet count, and anemia. Blood counts must therefore be followed during ganciclovir therapy.",
+        "summary": "Ganciclovir/valganciclovir cause myelosuppression, especially neutropenia.",
+        "whyCorrect": "Ganciclovir and its prodrug valganciclovir cause bone marrow suppression, particularly neutropenia, with possible anemia and thrombocytopenia. Blood counts and renal function are monitored.",
         "whyWrongByChoice": {
-          "A": "Ganciclovir is not described as a cause of immune-mediated red cell destruction.",
-          "C": "Antiherpetic drugs are nucleoside and pyrophosphate analogs, not folate antagonists.",
-          "D": "Impaired iron absorption would not explain the simultaneous drop in white cells and platelets.",
-          "E": "Splenic sequestration is not a listed adverse effect of any antiherpetic agent."
+          "A": "An acute fall in ionized calcium is characteristic of foscarnet infusion.",
+          "C": "Hepatotoxicity is not the toxicity the lecture attributes to ganciclovir.",
+          "D": "Hyperglycemia is not an adverse effect of ganciclovir.",
+          "E": "Crystal nephropathy is associated with IV acyclovir."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
         "ganciclovir",
-        "adverse effects",
-        "myelosuppression"
+        "adverse effects"
       ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
       "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi34-007",
-      "stem": "A 44-year-old man with AIDS begins foscarnet therapy. Two days later he reports perioral tingling and develops carpopedal spasm during blood pressure measurement. Which of the following laboratory abnormalities is most likely present?",
+      "id": "mi76-008",
+      "stem": "A 40-year-old man with HIV and CMV retinitis who cannot tolerate ganciclovir or foscarnet is to begin IV cidofovir. Which regimen must accompany each infusion?",
       "choices": [
         {
           "label": "A",
-          "text": "Hypercalcemia"
+          "text": "Calcium and magnesium infusion"
         },
         {
           "label": "B",
-          "text": "Hyperkalemia"
+          "text": "Filgrastim and red cell transfusion"
         },
         {
           "label": "C",
-          "text": "Hypernatremia"
+          "text": "IV saline and oral probenecid"
         },
         {
           "label": "D",
-          "text": "Hyperphosphatemia"
+          "text": "Oral famciclovir and leucovorin"
         },
         {
           "label": "E",
-          "text": "Hypocalcemia"
+          "text": "Slow 1-hour infusion alone"
         }
       ],
-      "correctAnswer": "E",
+      "correctAnswer": "C",
       "explanation": {
-        "summary": "Foscarnet causes renal impairment together with electrolyte disturbances, notably hypocalcemia.",
-        "whyCorrect": "Beyond renal impairment, foscarnet is specifically associated with electrolyte derangements including hypokalemia, hypocalcemia, and hypomagnesemia. Perioral paresthesias and carpopedal spasm are the classic bedside signs of a low ionized calcium, so electrolytes should be checked and repleted during therapy.",
+        "summary": "Each cidofovir dose is given with saline hydration and probenecid to protect the kidney.",
+        "whyCorrect": "Cidofovir causes dose-limiting nephrotoxicity. IV saline hydration and oral probenecid are required with each infusion; probenecid reduces cidofovir uptake into proximal tubular cells.",
         "whyWrongByChoice": {
-          "A": "A high calcium level would not cause tetany; foscarnet lowers calcium rather than raising it.",
-          "B": "Foscarnet drives potassium down rather than up, so hypokalemia is the expected direction.",
-          "C": "Sodium excess is not among the electrolyte disturbances attributed to foscarnet.",
-          "D": "Phosphate elevation is not a described foscarnet effect and would not produce these symptoms."
+          "A": "Electrolyte replacement is a concern with foscarnet, not the required cidofovir co-regimen.",
+          "B": "Marrow support relates to ganciclovir-associated cytopenias, not cidofovir.",
+          "D": "Neither drug prevents cidofovir nephrotoxicity.",
+          "E": "Infusing over at least 1 hour is a measure for IV acyclovir; cidofovir requires saline and probenecid."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "foscarnet",
-        "adverse effects",
-        "electrolytes"
+        "cidofovir",
+        "adverse effects"
       ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
       "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
-      "id": "mi34-008",
-      "stem": "A 33-year-old woman with severe disseminated herpes simplex infection is given high-dose intravenous acyclovir. Over the next 48 hours her serum creatinine rises from 0.8 mg/dL to 2.3 mg/dL. Which of the following best explains this change?",
+      "id": "mi76-009",
+      "stem": "A 67-year-old woman is started on high-dose IV acyclovir for HSV encephalitis. Which measure most directly reduces her risk of crystal nephropathy?",
       "choices": [
         {
           "label": "A",
-          "text": "Direct toxic injury to the renal artery endothelium"
+          "text": "Coadministration of oral probenecid"
         },
         {
           "label": "B",
-          "text": "Drug-induced diuresis producing severe volume depletion"
+          "text": "Concurrent tenofovir to compete for tubular secretion"
         },
         {
           "label": "C",
-          "text": "Immune complex glomerulonephritis triggered by the drug"
+          "text": "Hydration with dose adjusted to renal function"
         },
         {
           "label": "D",
-          "text": "Obstruction of both ureters by retroperitoneal fibrosis"
+          "text": "Rapid bolus to shorten exposure time"
         },
         {
           "label": "E",
-          "text": "Precipitation of crystallized drug within the renal tubules"
+          "text": "Routine calcium and magnesium supplements"
         }
       ],
-      "correctAnswer": "E",
+      "correctAnswer": "C",
       "explanation": {
-        "summary": "Renal impairment from intravenous acyclovir and ganciclovir results from crystal nephropathy.",
-        "whyCorrect": "Intravenous acyclovir and ganciclovir can crystallize and precipitate within the renal tubules, a process called crystal nephropathy, which produces an acute rise in creatinine. This is why proper hydration is maintained whenever these agents are given intravenously.",
+        "summary": "Hydrate, renally dose and infuse IV acyclovir slowly to prevent crystal nephropathy.",
+        "whyCorrect": "IV acyclovir can cause crystal nephropathy. Adequate hydration, renal dose adjustment and infusing over at least 1 hour reduce the risk.",
         "whyWrongByChoice": {
-          "A": "Renal arterial endothelial toxicity is not a described mechanism for these agents.",
-          "B": "The injury comes from drug precipitating in the tubules, not from excessive urine output.",
-          "C": "An immune complex mechanism is not how antiherpetic drugs injure the kidney.",
-          "D": "These drugs do not cause retroperitoneal fibrosis or mechanical ureteral obstruction."
+          "A": "Probenecid is paired with cidofovir to limit proximal tubular uptake.",
+          "B": "Adding another renally secreted drug would raise, not lower, renal risk.",
+          "D": "Rapid infusion increases risk; acyclovir should be infused over at least 1 hour.",
+          "E": "Electrolyte replacement addresses foscarnet toxicity, not acyclovir crystals."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
         "acyclovir",
-        "adverse effects",
-        "crystal nephropathy"
+        "adverse effects"
       ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
       "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi34-009",
-      "stem": "A 70-year-old woman admitted for intravenous acyclovir has a generalized tonic-clonic seizure on hospital day 2, and there is erythema and tenderness along the vein used for infusion. Apart from renal impairment, which of the following additional findings fits this drug's adverse effect profile?",
+      "id": "mi76-010",
+      "stem": "A 63-year-old man has had a painful, unilateral band of vesicles across his left T6 dermatome for 2 days. Which management is most appropriate?",
       "choices": [
         {
           "label": "A",
-          "text": "Elevated serum aminotransferase levels"
+          "text": "IV foscarnet now"
         },
         {
           "label": "B",
-          "text": "Irreversible sensorineural hearing loss"
+          "text": "Oral valacyclovir now"
         },
         {
           "label": "C",
-          "text": "Optic neuritis with loss of color vision"
+          "text": "Oral valganciclovir now"
         },
         {
           "label": "D",
-          "text": "Severe neutropenia with thrombocytopenia"
+          "text": "Supportive care only"
         },
         {
           "label": "E",
-          "text": "Symptomatic hypocalcemia and hypomagnesemia"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "summary": "Acyclovir is associated with increased liver enzymes, increased seizure risk, and phlebitis when given intravenously.",
-        "whyCorrect": "The adverse effect list specific to acyclovir includes rising liver enzymes and an increased risk of seizures, plus vein irritation when the drug is infused. This patient shows the neurologic and local vascular effects, so an increase in aminotransferases is the expected accompanying laboratory abnormality.",
-        "whyWrongByChoice": {
-          "B": "Hearing loss is not a described toxicity of acyclovir or any other agent in this group.",
-          "C": "Optic neuritis is not among the adverse effects attributed to antiherpetic drugs.",
-          "D": "Leukopenia and thrombocytopenia belong to ganciclovir, not acyclovir.",
-          "E": "Electrolyte disturbances of this kind are characteristic of foscarnet."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "acyclovir",
-        "adverse effects",
-        "phlebitis"
-      ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
-      "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi34-010",
-      "stem": "A 27-year-old woman with frequent recurrences of genital herpes is prescribed valacyclovir instead of acyclovir and asks why. Which of the following is the best explanation?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "It acts on a different viral enzyme than acyclovir does"
-        },
-        {
-          "label": "B",
-          "text": "It can be applied topically as well as taken by mouth"
-        },
-        {
-          "label": "C",
-          "text": "It does not require activation by any viral kinase enzyme"
-        },
-        {
-          "label": "D",
-          "text": "It eliminates virus that lies dormant in the sensory neurons"
-        },
-        {
-          "label": "E",
-          "text": "It is a prodrug of acyclovir with greater oral bioavailability"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Valacyclovir is a prodrug of acyclovir with better gastrointestinal absorption and bioavailability.",
-        "whyCorrect": "A prodrug is metabolized into its active form within the host. Valacyclovir is converted to acyclovir after absorption, and it is absorbed from the gut better than acyclovir itself, so more active drug reaches the circulation from an oral dose. That pharmacokinetic advantage is the reason it is often chosen for oral therapy of recurrent outbreaks.",
-        "whyWrongByChoice": {
-          "A": "Once converted, valacyclovir is acyclovir and acts by exactly the same mechanism.",
-          "B": "Valacyclovir is an oral agent; penciclovir is the topical drug in this group.",
-          "C": "As an acyclovir prodrug it still depends on viral kinase activation after conversion.",
-          "D": "No antiherpetic drug clears latent virus from neurons; these agents manage outbreaks but do not cure the infection."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "valacyclovir",
-        "prodrug",
-        "pharmacokinetics"
-      ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
-      "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi34-011",
-      "stem": "A clinician is choosing among oral agents for an outbreak of orolabial herpes. Famciclovir differs from acyclovir chiefly in which of the following ways?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "It inhibits viral DNA polymerase without needing activation"
-        },
-        {
-          "label": "B",
-          "text": "It is a prodrug with better gastrointestinal absorption"
-        },
-        {
-          "label": "C",
-          "text": "It is a pyrophosphate analog rather than a nucleoside analog"
-        },
-        {
-          "label": "D",
-          "text": "It is available only as an intravenous preparation"
-        },
-        {
-          "label": "E",
-          "text": "It is effective against cytomegalovirus but not against HSV-2"
+          "text": "Topical penciclovir now"
         }
       ],
       "correctAnswer": "B",
       "explanation": {
-        "summary": "Famciclovir is a prodrug whose advantage over acyclovir is better gastrointestinal absorption.",
-        "whyCorrect": "Famciclovir and valacyclovir are the two prodrugs among the antiherpetic guanosine analogs, meaning they are metabolized into their active form within the host. Famciclovir's stated advantage is improved gastrointestinal absorption, which makes oral dosing more reliable than with acyclovir.",
+        "summary": "Start an oral antiviral for shingles, ideally within 72 hours of rash onset.",
+        "whyCorrect": "Shingles is VZV reactivation from sensory ganglia. Oral valacyclovir, famciclovir or acyclovir can shorten the course, especially when started within 72 hours of rash onset.",
         "whyWrongByChoice": {
-          "A": "Activation-independent polymerase inhibition describes foscarnet, not famciclovir.",
-          "C": "Famciclovir is a guanosine analog; foscarnet is the pyrophosphate analog.",
-          "D": "Famciclovir is an oral drug; acyclovir is the only agent in this class given both orally and intravenously.",
-          "E": "Famciclovir is used for HSV-1, HSV-2, and varicella-zoster virus, not for cytomegalovirus."
+          "A": "Foscarnet is reserved for resistant infection and has major renal and electrolyte toxicity.",
+          "C": "Valganciclovir is a ganciclovir prodrug used primarily for CMV.",
+          "D": "Unlike uncomplicated EBV, shingles treated early benefits from an oral antiviral.",
+          "E": "Topical penciclovir is indicated only for orolabial herpes."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "famciclovir",
-        "prodrug",
-        "guanosine analogs"
+        "vzv",
+        "indications"
       ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
+      "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi76-011",
+      "stem": "A hematopoietic stem cell transplant recipient has CMV that fails ganciclovir, then foscarnet. Sequencing reveals a mutation in UL54. Why does this mutation threaten multiple drug classes at once?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It alters the shared target enzyme"
+        },
+        {
+          "label": "B",
+          "text": "It blocks host kinase phosphorylation"
+        },
+        {
+          "label": "C",
+          "text": "It disables viral thymidine kinase"
+        },
+        {
+          "label": "D",
+          "text": "It increases renal drug clearance"
+        },
+        {
+          "label": "E",
+          "text": "It prevents UL97 phosphorylation"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "UL54 (DNA polymerase) mutations can confer multidrug resistance.",
+        "whyCorrect": "UL54 encodes the viral DNA polymerase, the target of ganciclovir, cidofovir and foscarnet. Mutations there can cause resistance to multiple agents, unlike UL97 mutations, which only impair ganciclovir activation.",
+        "whyWrongByChoice": {
+          "B": "UL54 is a viral gene; host kinases are not altered by viral mutations.",
+          "C": "Thymidine kinase mutations cause HSV acyclovir resistance, not this CMV pattern.",
+          "D": "Viral mutations do not change how the patient's kidneys eliminate drugs.",
+          "E": "UL97 mutations affect only ganciclovir activation; foscarnet would still work."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "resistance",
+        "cmv"
+      ],
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
       "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
       "tier": "core"
     },
     {
-      "id": "mi34-012",
-      "stem": "A 22-year-old man has recurrent mild cold sores on the vermilion border of the lip and prefers a cream to pills. Which of the following agents is used topically for this indication?",
+      "id": "mi76-012",
+      "stem": "A 38-year-old woman with HIV who takes tenofovir disoproxil fumarate begins IV ganciclovir for CMV retinitis. Her creatinine is mildly elevated. Which shared pharmacokinetic process is the basis for closer monitoring?",
       "choices": [
         {
           "label": "A",
-          "text": "Cidofovir"
+          "text": "CYP3A4-mediated oxidation"
         },
         {
           "label": "B",
-          "text": "Foscarnet"
+          "text": "Enterohepatic recirculation"
         },
         {
           "label": "C",
-          "text": "Ganciclovir"
+          "text": "Glucuronidation in the liver"
         },
         {
           "label": "D",
-          "text": "Penciclovir"
+          "text": "P-glycoprotein efflux in the intestinal wall"
         },
         {
           "label": "E",
-          "text": "Valganciclovir"
+          "text": "Renal tubular secretion"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "E",
       "explanation": {
-        "summary": "Penciclovir is the topical antiherpetic agent, and its use is limited to orolabial herpes.",
-        "whyCorrect": "Localized herpes infection can be treated topically or orally, with topical therapy reserved for mild cases because it is less effective than oral therapy. Penciclovir is specifically the topical treatment for orolabial herpes only, which matches this patient's mild recurrent cold sores.",
+        "summary": "Ganciclovir and tenofovir share renal tubular secretion; monitor renal function.",
+        "whyCorrect": "Tenofovir disoproxil fumarate and ganciclovir are both renally eliminated, including tubular secretion. Coadministration may increase exposure and toxicity, especially with impaired renal function, so renal function is monitored closely; the combination is not universally contraindicated.",
         "whyWrongByChoice": {
-          "A": "Cidofovir is a parenteral drug used mainly for cytomegalovirus retinitis in patients with AIDS.",
-          "B": "Foscarnet is given intravenously for herpesvirus infection in immunocompromised patients.",
-          "C": "Ganciclovir is an intravenous agent used for cytomegalovirus, not a topical cold sore treatment.",
-          "E": "Valganciclovir is the oral prodrug of ganciclovir and is used for cytomegalovirus."
+          "A": "Neither drug's interaction is explained by hepatic CYP3A4 metabolism.",
+          "B": "These drugs are cleared by the kidney; enterohepatic cycling is not the issue.",
+          "C": "Hepatic conjugation is not their shared elimination pathway.",
+          "D": "Intestinal efflux is not the basis of this interaction."
         }
       },
-      "difficulty": "medium",
+      "difficulty": "hard",
       "imageRef": null,
       "tags": [
-        "penciclovir",
-        "topical therapy",
-        "orolabial herpes"
+        "ganciclovir",
+        "interactions"
       ],
-      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
+      "topicId": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
       "topicName": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     }
   ]
 }

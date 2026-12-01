@@ -559,8 +559,55 @@
       "tier": "core"
     },
     {
-      "id": "mi40-001",
-      "stem": "A 2-year-old boy is brought to the clinic in October with 2 days of runny nose, sore throat, and low-grade fever. Last night he developed a harsh, seal-like cough and a high-pitched noise when he breathes in, both of which were worse after he went to bed. He is alert and drooling is absent. Which of the following is the most likely causal organism?",
+      "id": "mi81-001",
+      "stem": "A 4-year-old unvaccinated girl has 4 days of high fever, cough, runny nose, and red, watery eyes. Tiny white spots resembling grains of salt are seen on her buccal mucosa. A day later a maculopapular rash appears at her hairline and spreads down to her neck, trunk, and limbs. Which virus is most likely responsible?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Human herpesvirus 6"
+        },
+        {
+          "label": "B",
+          "text": "Mumps virus"
+        },
+        {
+          "label": "C",
+          "text": "Parainfluenza virus type 1"
+        },
+        {
+          "label": "D",
+          "text": "Respiratory syncytial virus"
+        },
+        {
+          "label": "E",
+          "text": "Rubeola virus"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Measles (rubeola): cough, coryza, conjunctivitis, Koplik spots, then a maculopapular rash spreading from the face downward.",
+        "whyCorrect": "Measles begins with the '3Cs' (cough, coryza, conjunctivitis) and often high fever. Koplik spots, tiny white oral spots, appear 2-3 days after the first symptoms, and about 3-5 days after onset a maculopapular rash starts on the face at the hairline and spreads downward. Lack of vaccination supports the diagnosis.",
+        "whyWrongByChoice": {
+          "A": "HHV-6 causes roseola, in which the rash appears on the trunk after the fever resolves.",
+          "B": "Mumps causes parotitis, not a descending rash with oral white spots.",
+          "C": "PIV-1 causes croup with barking cough and stridor.",
+          "D": "RSV causes bronchiolitis and pneumonia, not this rash illness."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "measles",
+        "clinical presentation"
+      ],
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
+      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi81-002",
+      "stem": "A 2-year-old boy has had a runny nose and mild fever for 2 days. Tonight he developed a harsh, seal-like cough, hoarseness, and high-pitched noisy breathing on inspiration. Lung sounds are otherwise normal. A neck radiograph shows narrowing of the upper trachea. Which virus is the most likely cause?",
       "choices": [
         {
           "label": "A",
@@ -585,550 +632,500 @@
       ],
       "correctAnswer": "C",
       "explanation": {
-        "summary": "PIV-1 is the most common cause of croup (laryngotracheobronchitis), with fall outbreaks and a barking cough plus stridor that worsen at night.",
-        "whyCorrect": "Croup begins with mild upper respiratory symptoms and progresses to a harsh, seal-like barking cough with hoarseness and stridor that worsens at night. PIV-1 is the most common cause of croup/LTB in infants and children, and its outbreaks occur most often in the fall, matching this October presentation.",
+        "summary": "PIV-1 (then PIV-2) is the most common cause of croup: barking cough, hoarseness, stridor, steeple sign.",
+        "whyCorrect": "Croup (laryngotracheobronchitis) starts with mild upper respiratory symptoms and progresses to a barking cough that worsens at night, with hoarseness and stridor. Inflammation of the larynx, windpipe, and bronchi narrows the airway (the steeple sign on imaging). PIV-1, and to a lesser extent PIV-2, are the most common causes.",
         "whyWrongByChoice": {
-          "A": "Measles produces the 3Cs and a descending maculopapular rash, neither of which is present here.",
-          "B": "Mumps causes parotid gland swelling with fever and myalgia, not a barking cough with stridor.",
-          "D": "PIV-3 causes severe lower respiratory disease such as bronchiolitis and pneumonia, not classic croup.",
-          "E": "PIV-4 is the rarest PIV type and usually produces only moderate upper respiratory symptoms."
+          "A": "Measles causes the 3Cs, Koplik spots, and a descending rash.",
+          "B": "Mumps causes parotid swelling, not croup.",
+          "D": "PIV-3 is a major cause of lower respiratory infection (bronchiolitis, pneumonia) in infants, not the leading cause of croup.",
+          "E": "PIV-4 is the rarest type and usually causes moderate upper respiratory infection."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
         "parainfluenza",
-        "croup",
-        "PIV-1"
+        "croup"
       ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
       "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi40-002",
-      "stem": "A 7-month-old infant is admitted in May with 3 days of cough and increasing work of breathing. She is tachypneic with diffuse wheezes and crackles, and she has no barking cough or stridor. A respiratory viral panel is positive for a parainfluenza virus. Which type is most likely responsible?",
+      "id": "mi81-003",
+      "stem": "Several university students who each received two doses of MMR in childhood develop low-grade fever, headache, muscle aches, tiredness, and loss of appetite. Within 2 days, each has painful swelling in front of one or both ears that obscures the angle of the jaw. Which virus is most likely responsible for this outbreak?",
       "choices": [
         {
           "label": "A",
+          "text": "Influenza A virus"
+        },
+        {
+          "label": "B",
           "text": "Mumps virus"
         },
         {
-          "label": "B",
-          "text": "Parainfluenza virus type 1"
-        },
-        {
           "label": "C",
           "text": "Parainfluenza virus type 2"
         },
         {
           "label": "D",
-          "text": "Parainfluenza virus type 3"
+          "text": "Respiratory syncytial virus"
         },
         {
           "label": "E",
-          "text": "Parainfluenza virus type 4"
+          "text": "Rubeola virus"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": {
-        "summary": "PIV-3 is a major cause of severe lower respiratory tract infection in infants, including bronchiolitis and pneumonia, and peaks March through June.",
-        "whyCorrect": "In children younger than 1 year, PIV-3 is a common cause of bronchitis, bronchiolitis, and pneumonia. PIV-3 infections occur in any season, but March through June is the peak, which fits a May admission with lower respiratory findings rather than croup.",
+        "summary": "Mumps: nonspecific viral symptoms plus parotitis; outbreaks occur in vaccinated young adults as immunity wanes.",
+        "whyCorrect": "Mumps presents with mild fever, headache, muscle aches, tiredness, loss of appetite, and swelling of one or both parotid glands, which distinguishes it from other viral illnesses. Since 2006, outbreaks have occurred mainly in young adults and vaccinated people because vaccine-induced immunity can diminish over time.",
         "whyWrongByChoice": {
-          "A": "Mumps virus targets the parotid glands and other glandular tissue rather than the lower airways.",
-          "B": "PIV-1 chiefly produces croup and other upper respiratory illness, and its outbreaks cluster in the fall.",
-          "C": "PIV-2 causes disease similar to PIV-1 but much less often, and it also peaks in the fall.",
-          "E": "PIV-4 is the rarest type and typically causes moderate upper respiratory infection only."
+          "A": "Influenza causes abrupt fever and aches but not salivary gland swelling.",
+          "C": "PIV-2 causes croup-like illness, not parotid swelling.",
+          "D": "RSV causes mild colds in adults and bronchiolitis in infants.",
+          "E": "Rubeola (measles) causes the 3Cs, Koplik spots, and rash."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "parainfluenza",
-        "PIV-3",
-        "bronchiolitis"
+        "mumps",
+        "parotitis"
       ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
       "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi40-003",
-      "stem": "An 18-month-old girl has a barking cough, hoarseness, and inspiratory stridor. An anteroposterior radiograph of the neck is obtained. Which of the following findings is most likely to be seen?",
+      "id": "mi81-004",
+      "stem": "A 21-year-old man had bilateral parotid swelling 6 days ago. He now has fever and a painful, swollen right testis. He asks whether this new problem can have any lasting effects. About which long-term consequence should he be counseled?",
       "choices": [
         {
           "label": "A",
-          "text": "A large layering pleural effusion on the left"
+          "text": "Chronic kidney disease"
         },
         {
           "label": "B",
-          "text": "A thumbprint sign at the epiglottis"
+          "text": "Insulin-dependent diabetes in most patients"
         },
         {
           "label": "C",
-          "text": "Dense lobar consolidation of the right lower lobe"
+          "text": "Malignant testicular tumor within a year"
         },
         {
           "label": "D",
-          "text": "Hyperinflation with flattened hemidiaphragms"
+          "text": "Progressive neurodegeneration years later"
         },
         {
           "label": "E",
-          "text": "Tapered subglottic narrowing of the tracheal air column"
+          "text": "Reduced fertility, rarely sterility"
         }
       ],
       "correctAnswer": "E",
       "explanation": {
-        "summary": "Croup causes inflammatory narrowing of the upper trachea, seen radiographically as the steeple sign.",
-        "whyCorrect": "Croup inflames the larynx, windpipe, and bronchi. The resulting narrowing of the subglottic tracheal air column tapers to a point on an AP neck film, an appearance called the steeple sign, and this same narrowing produces the barking cough and stridor.",
+        "summary": "Mumps orchitis affects 15-30% of post-pubertal males and can rarely cause infertility or sterility.",
+        "whyCorrect": "Complications of mumps are more frequent in adults. Orchitis occurs in about 15-30% of post-pubertal males and may be unilateral or bilateral; rarely, infertility and sterility can follow. Oophoritis and mastitis can also occur.",
         "whyWrongByChoice": {
-          "A": "A pleural effusion is not part of the airway inflammation that causes croup.",
-          "B": "A thumbprint appearance reflects a swollen epiglottis, which is not the lesion described in croup.",
-          "C": "Lobar consolidation indicates pneumonia rather than the upper airway inflammation of croup.",
-          "D": "Hyperinflation reflects distal small airway obstruction, not narrowing at the subglottis."
+          "A": "Kidney disease is not a listed mumps complication.",
+          "B": "Although mumps spreads to the pancreas, diabetes is not the consequence of orchitis described.",
+          "C": "The lecture names infertility and sterility, not malignancy.",
+          "D": "Late neurodegeneration (SSPE) is a measles complication."
         }
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "croup",
-        "steeple sign",
-        "imaging"
+        "mumps",
+        "orchitis",
+        "complications"
       ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
       "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi40-004",
-      "stem": "A medical student is asked to summarize the four parainfluenza virus types. Which type is the rarest cause of disease overall and most commonly produces only moderate upper respiratory tract infection?",
+      "id": "mi81-005",
+      "stem": "A 9-year-old boy who had a febrile rash illness at 14 months of age, before he was vaccinated, recovered fully. Over the past several months his teachers note behavioral changes and declining memory. He now has sudden jerking movements of his limbs and an unsteady gait. Which diagnosis is most likely?",
       "choices": [
         {
           "label": "A",
-          "text": "Human metapneumovirus"
+          "text": "Acute measles encephalitis"
         },
         {
           "label": "B",
-          "text": "Parainfluenza virus type 1"
+          "text": "Aseptic meningitis from mumps"
         },
         {
           "label": "C",
-          "text": "Parainfluenza virus type 2"
+          "text": "Reye syndrome"
         },
         {
           "label": "D",
-          "text": "Parainfluenza virus type 3"
+          "text": "Roseola with febrile seizures"
         },
         {
           "label": "E",
-          "text": "Parainfluenza virus type 4"
+          "text": "Subacute sclerosing panencephalitis"
         }
       ],
       "correctAnswer": "E",
       "explanation": {
-        "summary": "PIV-4 is the rarest of the four parainfluenza types and usually causes moderate upper respiratory illness.",
-        "whyCorrect": "Of the four PIV types, PIV-4 causes disease least often. When it does cause illness, moderate upper respiratory tract infection is the most common clinical manifestation rather than croup or lower respiratory disease.",
+        "summary": "SSPE is a rare, fatal late measles complication, more likely after infection before age 2, appearing 6-10 years later.",
+        "whyCorrect": "SSPE occurs in about 4-11 per 100,000 measles cases, with higher risk in children infected before age 2. After initial recovery, progressive neurodegeneration appears typically 6-10 years later due to viral persistence and chronic inflammation: behavioral changes and memory loss, then seizures, myoclonus, ataxia, and eventually dementia and death.",
         "whyWrongByChoice": {
-          "A": "Human metapneumovirus is a separate virus and, with RSV and PIV-3, is a leading cause of childhood lower respiratory infection.",
-          "B": "PIV-1 is the leading cause of croup and is one of the more frequently encountered types.",
-          "C": "PIV-2 causes disease less often than PIV-1 but is not the rarest type.",
-          "D": "PIV-3 is very common and is a major cause of severe lower respiratory infection in infants."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "parainfluenza",
-        "PIV-4",
-        "taxonomy"
-      ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
-      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi40-005",
-      "stem": "A 3-year-old boy had documented croup caused by parainfluenza virus type 1 at 14 months of age. He now presents with croup again, and testing identifies parainfluenza virus type 2. Which of the following best explains why the earlier infection did not protect him?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Antibody made in infancy is exclusively IgA and is no longer produced after the first year of life"
-        },
-        {
-          "label": "B",
-          "text": "Maternal antibody blocks the infant from mounting any antibody response to all four PIV types"
-        },
-        {
-          "label": "C",
-          "text": "The segmented genome reassorts between types, generating a new subtype with every infection"
-        },
-        {
-          "label": "D",
-          "text": "The surface antigens of the PIV types are distinct, so immunity to one does not extend to the others"
-        },
-        {
-          "label": "E",
-          "text": "The virus integrates into host DNA and reactivates whenever cell-mediated immunity declines with age"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Infection with one PIV type does not protect against the others because their surface antigens are distinct.",
-        "whyCorrect": "The brick states that infection by one type of PIV does not provide protection against other types, since the surface antigens are distinct. Reinfection is therefore common, and children may have repeated PIV illnesses caused by different types.",
-        "whyWrongByChoice": {
-          "A": "Children do generate lasting antibody, and by age 3 virtually all possess antibodies against PIV-3.",
-          "B": "Maternal antibody does not abolish the infant's own response; most children are infected and seroconvert early.",
-          "C": "Reassortment of a segmented genome is a feature of influenza viruses, not the parainfluenza viruses.",
-          "E": "PIV does not establish a latent, integrated state that reactivates; each episode is a new infection."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "parainfluenza",
-        "antigens",
-        "reinfection"
-      ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
-      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi40-006",
-      "stem": "Several toddlers in the same daycare room develop croup within a week of one another. Which of the following best describes how parainfluenza virus is transmitted between these children?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Bites from an arthropod vector that feeds on infected hosts"
-        },
-        {
-          "label": "B",
-          "text": "Consumption of unpasteurized milk from an infected animal"
-        },
-        {
-          "label": "C",
-          "text": "Ingestion of contaminated food and water by the fecal-oral route"
-        },
-        {
-          "label": "D",
-          "text": "Percutaneous exposure to infected blood or body fluids"
-        },
-        {
-          "label": "E",
-          "text": "Respiratory droplets and contact with contaminated fomites"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "PIV spreads by respiratory droplets and fomites, which is why it moves rapidly through daycares, schools, and families.",
-        "whyCorrect": "The brick states that PIV is spread by respiratory droplets and fomites and that these viruses are particularly good at spreading rapidly among closely knit populations such as families, schools, and daycares. A daycare cluster of croup fits this transmission pattern exactly.",
-        "whyWrongByChoice": {
-          "A": "No arthropod vector is involved in parainfluenza transmission.",
-          "B": "Unpasteurized milk transmits foodborne bacterial pathogens, not parainfluenza virus.",
-          "C": "PIV is a respiratory pathogen and is not acquired by the fecal-oral route.",
-          "D": "PIV is not a bloodborne pathogen and does not require percutaneous exposure."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "parainfluenza",
-        "transmission",
-        "epidemiology"
-      ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
-      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi40-007",
-      "stem": "A pediatrician is counseling a parent about how common parainfluenza virus type 3 infection is in early childhood. Which of the following pairs of figures is most accurate?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "About 25% infected in the first year of life; antibodies present in nearly all children by age 8"
-        },
-        {
-          "label": "B",
-          "text": "About 40% infected in the first year of life; antibodies present in nearly all children by age 6"
-        },
-        {
-          "label": "C",
-          "text": "Fewer than 10% infected in the first year of life; antibodies present in nearly all children by age 10"
-        },
-        {
-          "label": "D",
-          "text": "Nearly all infected in the first month of life; antibodies present in nearly all children by age 1"
-        },
-        {
-          "label": "E",
-          "text": "Over 60% infected in the first year of life; antibodies present in nearly all children by age 3"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Over 60% of infants are infected with PIV-3 in their first year, and by age 3 virtually all children have antibodies to it.",
-        "whyCorrect": "PIV-3 is an extremely common infection in infancy: more than 60% of infants are infected in the first year of life, and by age three virtually all children possess antibodies against PIV-3. Most children are infected in the first or second year of life, and reinfection is common.",
-        "whyWrongByChoice": {
-          "A": "A quarter of infants is far below the observed rate of more than 60%.",
-          "B": "Forty percent still understates infant infection, and seroprevalence is near universal well before age 6.",
-          "C": "This underestimates infant infection badly; PIV-3 infects the majority of infants in year one.",
-          "D": "Infection is not essentially universal within the first month of life; it accrues over the first years."
+          "A": "Acute encephalitis occurs during the measles illness, not years after recovery.",
+          "B": "Mumps meningitis occurs during acute infection and is not a late degenerative process.",
+          "C": "Reye syndrome causes acute brain and liver swelling after influenza or varicella with aspirin use.",
+          "D": "Roseola is an acute HHV-6/7 illness, not a progressive disease years later."
         }
       },
       "difficulty": "hard",
       "imageRef": null,
       "tags": [
-        "PIV-3",
-        "epidemiology",
-        "seroprevalence"
+        "measles",
+        "sspe",
+        "complications"
       ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
       "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi40-008",
-      "stem": "A 52-year-old woman who received a lung transplant 4 months ago has 3 days of cough, congestion, and dyspnea. Because she is at high risk for severe disease, the team wants to identify the responsible respiratory virus quickly and exclude other agents. Which of the following is the most appropriate test?",
+      "id": "mi81-006",
+      "stem": "A 3-year-old unvaccinated boy is hospitalized with measles during a community outbreak. His parents ask which complication is responsible for most measles deaths in children. Which is it?",
       "choices": [
         {
           "label": "A",
-          "text": "Culture of a nasal swab on Thayer-Martin agar"
+          "text": "Diarrhea"
         },
         {
           "label": "B",
-          "text": "Gram stain and routine bacterial culture of sputum"
+          "text": "Ear infection"
         },
         {
           "label": "C",
-          "text": "Nucleic acid amplification testing of a nasopharyngeal specimen"
+          "text": "Encephalitis"
         },
         {
           "label": "D",
-          "text": "Paired serum IgG titers drawn 4 weeks apart"
+          "text": "Orchitis"
         },
         {
           "label": "E",
-          "text": "Serum cold agglutinin titer obtained at presentation"
+          "text": "Pneumonia"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "E",
       "explanation": {
-        "summary": "Nucleic acid amplification testing such as PCR rapidly identifies PIV along with the other respiratory viruses that mimic it.",
-        "whyCorrect": "Identification of PIV is rarely needed because supportive therapy suffices in healthy hosts, but in patients at high risk for severe disease testing is valuable to rule out other infectious agents. Nucleic acid amplification testing, like PCR, can rapidly identify PIV and the other common respiratory viruses that cause similar presentations.",
+        "summary": "Pneumonia (about 1 in 20 children) is the most common cause of measles death.",
+        "whyCorrect": "Measles complications include ear infections (about 1 in 10 children), diarrhea (under 1 in 10), pneumonia (1 in 20 children, the most common cause of death), encephalitis (1 in 1,000), and pregnancy complications such as premature birth and low birth weight.",
         "whyWrongByChoice": {
-          "A": "Thayer-Martin agar is a selective bacterial medium and will not recover a respiratory virus.",
-          "B": "Bacterial stain and culture do not detect viruses and would miss PIV entirely.",
-          "D": "Paired titers require weeks and are retrospective, so they cannot guide care in a deteriorating patient.",
-          "E": "Cold agglutinins are a nonspecific test and do not identify parainfluenza virus."
+          "A": "Diarrhea occurs in fewer than 1 in 10 cases and is not the leading cause of death.",
+          "B": "Ear infection is common (about 1 in 10) but not the leading cause of death.",
+          "C": "Encephalitis (about 1 in 1,000) can be fatal but is less common than pneumonia.",
+          "D": "Orchitis is a complication of mumps."
         }
       },
-      "difficulty": "medium",
+      "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "parainfluenza",
-        "lab identification",
-        "PCR"
+        "measles",
+        "complications"
       ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
       "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi40-009",
-      "stem": "An unvaccinated 4-year-old with fever, cough, coryza, conjunctivitis, and white spots on the buccal mucosa arrives in a busy clinic. Which of the following is the most appropriate immediate management?",
+      "id": "mi81-007",
+      "stem": "An unvaccinated 5-year-old with fever, cough, coryza, conjunctivitis, and a new rash spreading down from his face arrives at a busy emergency department. Measles is suspected. Which of the following is the most important immediate step to protect others?",
       "choices": [
         {
           "label": "A",
-          "text": "Airborne precautions with an N95, with a throat swab sent for RT-PCR"
+          "text": "Discharge home with acetaminophen and follow-up"
         },
         {
           "label": "B",
-          "text": "Contact precautions in an open bay, with a stool specimen sent for virus"
+          "text": "Isolate him; staff wear N95 respirators"
         },
         {
           "label": "C",
-          "text": "Droplet precautions with a surgical mask, with blood cultures drawn"
+          "text": "Place a surgical mask on staff only"
         },
         {
           "label": "D",
-          "text": "No precautions until the rash becomes confluent, then routine testing"
+          "text": "Seat him in the waiting room once he is masked"
         },
         {
           "label": "E",
-          "text": "Standard precautions alone, with a serum IgG titer sent from the clinic"
+          "text": "Start contact precautions with gloves alone"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": {
-        "summary": "Suspected measles requires an N95 and prompt isolation, plus a throat or nasopharyngeal swab for RT-PCR and serum for IgM.",
-        "whyCorrect": "Measles is extremely contagious and spreads predominantly through airborne droplets, so an N95 mask and isolating the patient are critical to prevent spread. A throat or nasopharyngeal swab should be collected for RT-PCR along with serum for measles IgM, and infection control and local or state public health offices should be contacted.",
+        "summary": "Suspected measles requires isolation and N95 respirators; notify infection control and public health.",
+        "whyCorrect": "Measles is extremely contagious, spreads by the airborne route, and the virus can float in the air for at least 2 hours. If measles is suspected, the patient is isolated and staff use N95 masks; infection control and local or state public health authorities are contacted.",
         "whyWrongByChoice": {
-          "B": "Contact precautions in an open bay leave other patients exposed, and stool is not the diagnostic specimen.",
-          "C": "A surgical mask is inadequate for an airborne pathogen, and blood cultures address bacterial disease.",
-          "D": "Waiting delays isolation during the period when the patient is already highly contagious.",
-          "E": "Standard precautions do not stop airborne spread, and an IgG titer does not confirm acute measles."
+          "A": "Measles is highly contagious; prompt isolation is required, not discharge before precautions.",
+          "C": "Measles is airborne; N95 respirators, not surgical masks, are used.",
+          "D": "The virus remains airborne for at least 2 hours; he must be isolated.",
+          "E": "Contact precautions alone do not prevent airborne spread."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
         "measles",
-        "isolation",
+        "infection control"
+      ],
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
+      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+      "tier": "core"
+    },
+    {
+      "id": "mi81-008",
+      "stem": "A 13-month-old girl has had a sudden high fever of 39.8°C for 4 days with irritability but no cough, coryza, or conjunctivitis. The fever resolves abruptly, and the next day a pink maculopapular rash appears on her trunk and then spreads to her neck and extremities. She is up to date on vaccines. Which virus is most likely responsible?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Human herpesvirus 6"
+        },
+        {
+          "label": "B",
+          "text": "Measles virus"
+        },
+        {
+          "label": "C",
+          "text": "Mumps virus"
+        },
+        {
+          "label": "D",
+          "text": "Parainfluenza virus type 3"
+        },
+        {
+          "label": "E",
+          "text": "Respiratory syncytial virus"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Roseola (HHV-6/7): high fever for 3-5 days, then a rash starting on the trunk after defervescence; measles rash begins on the face during fever.",
+        "whyCorrect": "Roseola, caused by HHV-6 or HHV-7, presents with sudden high fever (39-40°C) lasting 3-5 days, often with irritability; once the fever resolves a pink maculopapular rash starts on the trunk and spreads to the neck and extremities. Measles occurs in unvaccinated people, has a 3C prodrome and Koplik spots, and its rash appears while fever persists and spreads from the face downward.",
+        "whyWrongByChoice": {
+          "B": "Measles has a 3C prodrome and Koplik spots, and its rash starts on the face while fever persists.",
+          "C": "Mumps causes parotitis, not this rash pattern.",
+          "D": "PIV-3 causes lower respiratory infections in infants.",
+          "E": "RSV causes bronchiolitis and pneumonia."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "roseola",
+        "measles",
+        "differential"
+      ],
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
+      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi81-009",
+      "stem": "A 7-month-old girl is brought to the clinic in May with fever, cough, and wheezing. Examination and imaging indicate bronchiolitis with pneumonia. A respiratory PCR panel detects a parainfluenza virus. Which type is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Type 1"
+        },
+        {
+          "label": "B",
+          "text": "Type 2"
+        },
+        {
+          "label": "C",
+          "text": "Type 3"
+        },
+        {
+          "label": "D",
+          "text": "Type 4"
+        },
+        {
+          "label": "E",
+          "text": "Type 5"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "PIV-3 is a major cause of severe lower respiratory infection in infants, peaking March-June.",
+        "whyCorrect": "PIV-3 is a major cause of severe lower respiratory infection in children and infants; in children younger than 1 it commonly causes bronchitis, bronchiolitis, and pneumonia. It can occur in any season, with a peak from March to June. RSV, MPV, and PIV-3 are the most common causes of lower respiratory tract infection in children.",
+        "whyWrongByChoice": {
+          "A": "PIV-1 is the most common cause of croup, with outbreaks most often in the fall.",
+          "B": "PIV-2 resembles PIV-1 (croup) at lower frequency, with fall outbreaks.",
+          "D": "PIV-4 is the rarest type and mostly causes moderate upper respiratory infection.",
+          "E": "The lecture describes four PIV types."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "parainfluenza",
+        "lower respiratory infection"
+      ],
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
+      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi81-010",
+      "stem": "A 6-year-old unvaccinated boy develops a maculopapular rash on Thursday that started at his hairline, and measles is confirmed. Public health officials need to identify everyone he may have infected. From when was he most likely contagious?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "About 2 weeks before the rash appeared"
+        },
+        {
+          "label": "B",
+          "text": "About 4 days before the rash appeared"
+        },
+        {
+          "label": "C",
+          "text": "About 8 days before the rash appeared"
+        },
+        {
+          "label": "D",
+          "text": "Only after the rash appeared"
+        },
+        {
+          "label": "E",
+          "text": "Only once Koplik spots appeared"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Measles is contagious from about 4 days before until 4 days after rash onset.",
+        "whyCorrect": "Measles patients are contagious from about 4 days before rash onset until 4 days after it appears. Because early symptoms are nonspecific and the attack rate among susceptible contacts is about 90%, measles spreads rapidly before the rash is recognized.",
+        "whyWrongByChoice": {
+          "A": "Symptoms occur 7-14 days after exposure; contagiousness begins about 4 days before the rash.",
+          "C": "This overestimates the pre-rash contagious period.",
+          "D": "Patients spread measles before the hallmark rash, which is why it spreads so quickly.",
+          "E": "Contagiousness begins with the nonspecific prodrome, not with Koplik spots."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "measles",
+        "transmission"
+      ],
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
+      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+      "tier": "core"
+    },
+    {
+      "id": "mi81-011",
+      "stem": "During a mumps outbreak in a university residence hall, a 19-year-old student who received two doses of MMR as a child asks what she should do. She lives in close quarters with several infected students. Which of the following is most appropriate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Immune globulin because MMR fails against mumps"
+        },
+        {
+          "label": "B",
+          "text": "No action, since two doses give lifelong mumps immunity"
+        },
+        {
+          "label": "C",
+          "text": "Oral antiviral prophylaxis for the outbreak period"
+        },
+        {
+          "label": "D",
+          "text": "Serum IgM testing before any further vaccination"
+        },
+        {
+          "label": "E",
+          "text": "Third MMR dose given to high-risk contacts"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "During mumps outbreaks, a third MMR dose may be recommended for people at increased risk, such as those in close-contact settings.",
+        "whyCorrect": "The MMR vaccine is about 88% effective against mumps after two doses, and immunity can wane, so breakthrough mumps occurs even in vaccinated adults. During a mumps outbreak a third MMR dose may be recommended for people at increased risk, such as those in close-contact settings. For measles exposure, post-exposure MMR or immune globulin is used instead of a routine third dose.",
+        "whyWrongByChoice": {
+          "A": "Post-exposure immune globulin is described for measles exposure, not mumps outbreaks.",
+          "B": "Mumps immunity can wane, and breakthrough cases occur in vaccinated adults.",
+          "C": "The lecture describes vaccination, not antiviral prophylaxis, for mumps outbreaks.",
+          "D": "IgM supports diagnosis of active infection; it does not guide outbreak vaccination."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "mumps",
+        "mmr",
+        "outbreak"
+      ],
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
+      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+      "tier": "core"
+    },
+    {
+      "id": "mi81-012",
+      "stem": "A 20-year-old man has had painful swelling of his left parotid gland for 3 days during a campus outbreak. His physician wants laboratory confirmation by RT-PCR. Which specimen is preferred?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Buccal swab after massaging the gland for 30 seconds"
+        },
+        {
+          "label": "B",
+          "text": "Cerebrospinal fluid from a lumbar puncture"
+        },
+        {
+          "label": "C",
+          "text": "Fine-needle aspirate of the swollen parotid gland itself"
+        },
+        {
+          "label": "D",
+          "text": "Stool sample collected within 10 days"
+        },
+        {
+          "label": "E",
+          "text": "Urine sample collected on the first day"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Mumps RT-PCR uses a buccal swab after 30 seconds of parotid massage, ideally 3 days after parotitis begins; IgM is often paired.",
+        "whyCorrect": "Mumps is commonly diagnosed clinically. The two main lab methods are RT-PCR and mumps-specific IgM. The preferred RT-PCR specimen is a buccal swab collected after massaging the parotid gland for 30 seconds, ideally 3 days after parotitis begins and up to 10 days afterward. IgM testing is typically paired with RT-PCR.",
+        "whyWrongByChoice": {
+          "B": "CSF is not the preferred specimen for routine RT-PCR confirmation.",
+          "C": "An invasive aspirate is not the recommended sample.",
+          "D": "Stool is not the preferred specimen.",
+          "E": "Urine is not the preferred specimen in the lecture."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "mumps",
         "diagnosis"
       ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
       "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
       "tier": "core",
       "hy": true
-    },
-    {
-      "id": "mi40-010",
-      "stem": "A student asks why measles cases continue to be reported in the United States. Which of the following statements is most accurate?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Measles disappears each winter and returns each summer from an animal reservoir"
-        },
-        {
-          "label": "B",
-          "text": "Measles has never been eliminated in the United States and remains endemic nationwide"
-        },
-        {
-          "label": "C",
-          "text": "Measles was eliminated in 2000, and cases still occur in travelers and low-vaccination areas"
-        },
-        {
-          "label": "D",
-          "text": "Measles was eliminated when the vaccine was licensed in 1963, and outbreaks then stopped"
-        },
-        {
-          "label": "E",
-          "text": "Measles was eradicated worldwide in 1980, and all current cases are vaccine-derived"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Measles was officially eliminated from the U.S. in 2000 through vaccination, but importation and low vaccination coverage keep producing outbreaks.",
-        "whyCorrect": "Elimination was declared in 2000, yet cases still occur in travelers and in areas with low vaccination rates. Coverage has slipped: in the 2022-2023 school year only 93.1% of kindergartners had received MMR, leaving roughly 250,000 kindergartners unprotected, and outbreaks have been increasing over the last decade.",
-        "whyWrongByChoice": {
-          "A": "Measles has no animal reservoir; resurgence comes from importation into susceptible populations.",
-          "B": "Endemic transmission was interrupted; elimination was formally declared in 2000.",
-          "D": "Vaccine licensure in 1963 sharply reduced cases, but elimination was not achieved until 2000.",
-          "E": "Smallpox, not measles, was eradicated globally, and U.S. measles cases are wild-type infections."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "measles",
-        "epidemiology",
-        "vaccination"
-      ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
-      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi40-011",
-      "stem": "A clinic is deciding which adult patients to prioritize for early evaluation during a community outbreak of respiratory viral illness. Which of the following groups is most likely to experience exacerbations and further complications from these infections?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Patients with COPD, chronic asthma, or cystic fibrosis"
-        },
-        {
-          "label": "B",
-          "text": "Patients with stable primary hypothyroidism"
-        },
-        {
-          "label": "C",
-          "text": "Patients with symptomatic knee osteoarthritis"
-        },
-        {
-          "label": "D",
-          "text": "Patients with treated iron deficiency anemia"
-        },
-        {
-          "label": "E",
-          "text": "Patients with well-controlled essential hypertension"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "summary": "Chronic lung disease is the comorbidity that most consistently worsens outcomes from these respiratory viruses.",
-        "whyCorrect": "The brick states that, as with all the viruses discussed, people with lung diseases such as COPD, chronic asthma, and cystic fibrosis are high-risk groups who commonly have exacerbations of symptoms along with further complications. Comorbidities that affect the lungs can rapidly worsen during any of these respiratory tract infections.",
-        "whyWrongByChoice": {
-          "B": "Stable hypothyroidism is not among the comorbidities that worsen these infections.",
-          "C": "Osteoarthritis is a joint disease and does not affect pulmonary reserve.",
-          "D": "Treated iron deficiency anemia does not impair airway or pulmonary reserve in this way.",
-          "E": "Controlled hypertension is not identified as a risk factor for severe respiratory viral disease here."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "parainfluenza",
-        "risk factors",
-        "comorbidity"
-      ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
-      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
-      "tier": "core"
-    },
-    {
-      "id": "mi40-012",
-      "stem": "A 9-month-old infant is hospitalized in July with parainfluenza pneumonia. Which of the following best identifies the likely type and explains the timing?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "PIV-1, because it is the most common cause of bronchiolitis in infants"
-        },
-        {
-          "label": "B",
-          "text": "PIV-1, because its outbreaks are concentrated in the summer months"
-        },
-        {
-          "label": "C",
-          "text": "PIV-2, because it circulates only during the fall and winter months"
-        },
-        {
-          "label": "D",
-          "text": "PIV-3, because it circulates in any season and peaks March through June"
-        },
-        {
-          "label": "E",
-          "text": "PIV-4, because it is the leading cause of pneumonia in young infants"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "PIV-3 causes severe lower respiratory disease in infants and, unlike PIV-1 and PIV-2, occurs in any season with a spring peak.",
-        "whyCorrect": "PIV-1 and PIV-2 outbreaks tend to occur in the fall, whereas PIV-3 infections can occur in any season, with March through June the peak. A July pneumonia in an infant therefore points to PIV-3, which is a major cause of bronchitis, bronchiolitis, and pneumonia in children younger than 1 year.",
-        "whyWrongByChoice": {
-          "A": "Bronchiolitis in infants is attributed to PIV-3, not PIV-1.",
-          "B": "PIV-1 outbreaks cluster in the fall, and PIV-1 causes croup rather than infant pneumonia.",
-          "C": "PIV-2 also peaks in the fall and causes PIV-1-like illness at much lower frequency.",
-          "E": "PIV-4 is the rarest type and typically causes only moderate upper respiratory infection."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "PIV-3",
-        "seasonality",
-        "pneumonia"
-      ],
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
-      "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
-      "tier": "core"
     },
     {
       "id": "mipic-064",
-      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
+      "topicId": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
       "topicName": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
       "stem": "A frontal neck radiograph of a 2-year-old with fever and inspiratory stridor is shown. This imaging finding is most characteristic of which condition?",
       "choices": [
@@ -1174,210 +1171,394 @@
       "source": "micro-picqbank"
     },
     {
-      "id": "mi41-001",
-      "stem": "A virology laboratory characterizes the rotavirus particle recovered from the stool of an infant with vomiting and watery diarrhea. Which of the following best describes the structure and genome of this virus and the other members of its family?",
+      "id": "mi82-001",
+      "stem": "A virologist characterizes the agent responsible for severe watery diarrhea in unvaccinated toddlers. It is a nonenveloped virus with an icosahedral capsid whose genome exists as 11 separate pieces, allowing two co-infecting strains to swap pieces and generate novel variants. Which genome type does this virus have?",
       "choices": [
         {
           "label": "A",
-          "text": "Double-stranded DNA genome, nonenveloped, icosahedral capsid"
+          "text": "Circular double-stranded DNA"
         },
         {
           "label": "B",
-          "text": "Double-stranded RNA genome, enveloped, helical capsid"
+          "text": "Nonsegmented negative-sense RNA"
         },
         {
           "label": "C",
-          "text": "Double-stranded RNA genome, nonenveloped, icosahedral capsid"
+          "text": "Nonsegmented positive-sense RNA"
         },
         {
           "label": "D",
-          "text": "Single-stranded RNA genome, enveloped, icosahedral capsid"
+          "text": "Segmented double-stranded RNA"
         },
         {
           "label": "E",
-          "text": "Single-stranded RNA genome, nonenveloped, helical capsid"
+          "text": "Single-stranded linear DNA"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": {
-        "summary": "Reoviridae, the family containing rotavirus, are nonenveloped icosahedral viruses with a double-stranded RNA genome.",
-        "whyCorrect": "Reoviridae store their genetic information as complementary strands of double-stranded RNA rather than as a single strand. Like Caliciviridae and Matonaviridae, they are nonenveloped and have an icosahedral capsule. The defining difference from those two families is the double-stranded, segmented nature of the reovirus genome.",
+        "summary": "Reoviridae (rotavirus) are nonenveloped, icosahedral viruses with a segmented dsRNA genome that undergoes reassortment.",
+        "whyCorrect": "Rotavirus (Reoviridae) has a segmented dsRNA genome of 10-12 segments, which permits genetic reassortment between strains. Like the caliciviruses and rubella virus, it is nonenveloped with an icosahedral capsid.",
         "whyWrongByChoice": {
-          "A": "Reoviruses store their genetic information as RNA, not as DNA.",
-          "B": "The genome is correct, but reoviruses are nonenveloped and the capsid is icosahedral, not helical.",
-          "D": "Reoviruses are not single-stranded RNA viruses and they carry no lipid envelope.",
-          "E": "Reoviruses are not single-stranded RNA viruses, and their capsid is icosahedral rather than helical."
+          "A": "Reoviridae are RNA viruses; a circular dsDNA genome is not a feature of any virus in this brick.",
+          "B": "Reoviridae genomes are double-stranded, and their segmentation is what allows reassortment.",
+          "C": "This describes Caliciviridae (norovirus, sapovirus) and Matonaviridae (rubella), not Reoviridae.",
+          "E": "None of the viruses covered here are DNA viruses; rotavirus carries dsRNA."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "Reoviridae",
-        "viral structure",
-        "rotavirus"
+        "rotavirus",
+        "virology"
       ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
       "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi41-002",
-      "stem": "Norovirus and rubella virus are assigned to different viral families, yet the two are discussed together because they share several basic features. Which of the following features is shared by members of Caliciviridae and Matonaviridae?",
+      "id": "mi82-002",
+      "stem": "A 61-year-old woman on a Caribbean cruise develops sudden nausea, vomiting, abdominal cramps, and watery, non-bloody diarrhea 30 hours after eating at the ship's buffet. Dozens of other passengers have similar illness. She recovers in 2 days with oral fluids. RT-PCR of stool identifies a nonenveloped (+)ssRNA virus. Which agent is most likely responsible?",
       "choices": [
         {
           "label": "A",
-          "text": "A double-stranded RNA genome inside an icosahedral capsid"
+          "text": "Clostridium perfringens"
         },
         {
           "label": "B",
-          "text": "A helical nucleocapsid surrounded by a host-derived lipid bilayer"
+          "text": "Enteric adenovirus"
         },
         {
           "label": "C",
-          "text": "A negative-sense single-stranded RNA genome with an envelope"
+          "text": "Enterotoxigenic E. coli"
         },
         {
           "label": "D",
-          "text": "A positive-sense single-stranded RNA genome with no envelope"
+          "text": "Measles virus"
         },
         {
           "label": "E",
-          "text": "A segmented genome that permits genetic reassortment"
+          "text": "Norovirus"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "E",
       "explanation": {
-        "summary": "Caliciviridae and Matonaviridae are both nonenveloped, icosahedral, positive-sense single-stranded RNA viruses.",
-        "whyCorrect": "These two families are presented together precisely because their characteristics overlap so closely. Both store their genetic information as (+)ssRNA, both are nonenveloped, and both have an icosahedral capsule. Reoviridae shares the nonenveloped icosahedral shape but differs in having a double-stranded, segmented genome.",
+        "summary": "Norovirus is the most common cause of acute gastroenteritis, including cruise ship outbreaks, with a 12-48 hour incubation.",
+        "whyCorrect": "Norovirus is the most common cause of acute viral gastroenteritis and of diarrhea on cruise ships. Its 12-48 hour incubation, acute vomiting and watery diarrhea, and self-limited course fit, and RT-PCR is the preferred detection method.",
         "whyWrongByChoice": {
-          "A": "A double-stranded RNA genome is the hallmark of Reoviridae; these two families carry single-stranded RNA.",
-          "B": "Both families have an icosahedral capsule and lack a lipid envelope entirely.",
-          "C": "Neither family is enveloped, and neither carries a negative-sense genome.",
-          "E": "A segmented genome and reassortment are features of Reoviridae, not of Caliciviridae or Matonaviridae."
+          "A": "C. perfringens is a bacterium (also a cause of gas gangrene); it would not be identified as a (+)ssRNA virus by RT-PCR.",
+          "B": "Enteric adenovirus can cause watery diarrhea but is a DNA virus, not a (+)ssRNA virus.",
+          "C": "ETEC is a bacterial cause of travelers' diarrhea producing LT and ST toxins, not an RNA virus.",
+          "D": "Measles virus causes rubeola, a febrile rash illness, not outbreaks of vomiting and diarrhea."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "norovirus",
+        "outbreak"
+      ],
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
+      "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi82-003",
+      "stem": "During a norovirus outbreak in a long-term care facility, staff have been relying on alcohol-based hand rub between residents, yet new cases continue. Which property of the virus best explains why this practice failed?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It forms dormant spores"
+        },
+        {
+          "label": "B",
+          "text": "It has a segmented genome"
+        },
+        {
+          "label": "C",
+          "text": "It has no lipid envelope"
+        },
+        {
+          "label": "D",
+          "text": "It replicates on the skin"
+        },
+        {
+          "label": "E",
+          "text": "It reverse-transcribes RNA"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Norovirus lacks a lipid envelope, so alcohol sanitizers fail; soap-and-water handwashing physically removes it.",
+        "whyCorrect": "Alcohol-based sanitizers inactivate viruses by disrupting the lipid envelope. Norovirus is nonenveloped, so it resists alcohol, common disinfectants, heat up to 145°F, and low-concentration bleach; the CDC recommends soap-and-water handwashing for physical removal.",
+        "whyWrongByChoice": {
+          "A": "Spore formation is a bacterial survival strategy; viruses do not form spores.",
+          "B": "Norovirus has a nonsegmented (+)ssRNA genome; segmentation (rotavirus) does not affect disinfectant resistance anyway.",
+          "D": "Norovirus infects the gastrointestinal tract; it survives on hands because it is nonenveloped, not because it replicates there.",
+          "E": "Norovirus does not use reverse transcription; RT-PCR is a laboratory method, not a viral replication step."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "norovirus",
+        "infection control"
+      ],
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
+      "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi82-004",
+      "stem": "A 34-year-old nurse has her third episode of acute vomiting and watery diarrhea in 5 years, each confirmed by RT-PCR to be the same calicivirus species that causes most foodborne illness in the U.S. She asks why her previous infections did not prevent this one. Which of the following best explains her repeated infections?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Her T cells fail to respond to viral proteins in the gut lumen"
+        },
+        {
+          "label": "B",
+          "text": "Immunity to one of its many strains does not cover the others"
+        },
+        {
+          "label": "C",
+          "text": "The virus establishes latency in enteric neurons and reactivates"
+        },
+        {
+          "label": "D",
+          "text": "The virus integrates into enterocyte DNA and is shed intermittently"
+        },
+        {
+          "label": "E",
+          "text": "Viral reassortment of its eleven dsRNA segments evades vaccine immunity"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Norovirus has many strains and infection with one does not confer immunity to others, so reinfection is common.",
+        "whyCorrect": "There are many different norovirus strains, and infection with one does not convey immunity to another, so repeated infections throughout life are possible.",
+        "whyWrongByChoice": {
+          "A": "Nothing in the lecture attributes reinfection to a defect in host T-cell responses; strain diversity explains it.",
+          "C": "Latency and reactivation are features of herpesviruses, not norovirus, which causes an acute self-limiting infection.",
+          "D": "Norovirus is an RNA virus that does not integrate; each episode was a new acute infection.",
+          "E": "Reassortment of dsRNA segments describes rotavirus; there is no norovirus vaccine."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "norovirus",
+        "immunity"
+      ],
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
+      "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
+      "tier": "core"
+    },
+    {
+      "id": "mi82-005",
+      "stem": "A county health department investigates a gastroenteritis outbreak after a catered event and wants to test vomitus from ill guests as well as leftover salad and the kitchen's water supply for norovirus. Which method is preferred?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bacterial culture on selective agar"
+        },
+        {
+          "label": "B",
+          "text": "Electron microscopy of food samples"
+        },
+        {
+          "label": "C",
+          "text": "Paired serum antibody titers in guests"
+        },
+        {
+          "label": "D",
+          "text": "Stool ova and parasite examination"
+        },
+        {
+          "label": "E",
+          "text": "Viral RNA detection by RT-PCR"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "RT-PCR for viral RNA is the preferred, highly sensitive test for norovirus in patient and environmental samples.",
+        "whyCorrect": "RT-PCR identifying viral RNA is the preferred method for norovirus. It is very sensitive (10-100 copies) and works on patient samples (vomit, stool) and on potential sources such as water, food, or the environment.",
+        "whyWrongByChoice": {
+          "A": "Culture identifies bacteria; norovirus is an RNA virus detected by RT-PCR.",
+          "B": "This is not the method the lecture names; RT-PCR is preferred and far more sensitive.",
+          "C": "Serology is used to assess rubella immunity, not to detect norovirus in food or water.",
+          "D": "Ova and parasite exams detect protozoa and helminths, not viruses."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "Caliciviridae",
-        "Matonaviridae",
-        "viral structure"
+        "diagnosis",
+        "rt-pcr"
       ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
       "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi41-003",
-      "stem": "Surveillance identifies a rotavirus strain whose genome carries pieces derived from two different parent strains that were circulating in the same community. Which feature of this virus best explains how the new strain arose?",
+      "id": "mi82-006",
+      "stem": "A 2-month-old boy is due for his first routine infant immunizations. He has been diagnosed with severe combined immunodeficiency and is awaiting a stem cell transplant. Which of the immunizations due at this visit should be withheld because of his condition?",
       "choices": [
         {
           "label": "A",
-          "text": "Its capsid proteins are acquired from the host cell membrane as the particle buds out"
+          "text": "Diphtheria-tetanus toxoid vaccine"
         },
         {
           "label": "B",
-          "text": "Its envelope glycoproteins accumulate point mutations gradually over successive seasons"
+          "text": "Hepatitis B recombinant vaccine"
         },
         {
           "label": "C",
-          "text": "Its genome is divided into separate dsRNA segments that can be exchanged during coinfection"
+          "text": "Inactivated poliovirus vaccine"
         },
         {
           "label": "D",
-          "text": "Its polymerase copies the genome through a DNA intermediate that integrates into the host"
+          "text": "Oral rotavirus vaccine"
         },
         {
           "label": "E",
-          "text": "Its positive-sense RNA is translated directly into one large polyprotein that is then cleaved"
+          "text": "Pneumococcal conjugate vaccine"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "D",
       "explanation": {
-        "summary": "Rotavirus has a segmented dsRNA genome, so coinfecting strains can swap segments and produce novel variants through reassortment.",
-        "whyCorrect": "The reovirus genome is broken into 10 to 12 different dsRNA pieces. When two strains infect the same cell, the virus can mix up pieces of its genome and produce novel variants, a process called genetic reassortment. This is why rotavirus shows high genetic diversity and why new strains continue to emerge.",
+        "summary": "Rotavirus vaccine is oral and live attenuated, so it is withheld in severely immunocompromised infants.",
+        "whyCorrect": "Both rotavirus vaccine formulations are oral live-attenuated vaccines. As with any attenuated vaccine, severely immunocompromised patients should not receive it.",
         "whyWrongByChoice": {
-          "A": "Rotavirus is nonenveloped and does not acquire host membrane during release.",
-          "B": "Rotavirus has no envelope, and gradual point mutation does not explain a genome built from two parents.",
-          "D": "Rotavirus is an RNA virus that does not use a DNA intermediate or integrate into host DNA.",
-          "E": "A single translated polyprotein does not create hybrid genomes drawn from two parent strains."
+          "A": "Toxoid vaccines contain no live organism and are not contraindicated for this reason.",
+          "B": "A recombinant subunit vaccine cannot replicate, so it poses no live-virus risk.",
+          "C": "This is an inactivated vaccine and does not replicate, so it is not withheld for immunodeficiency on that basis.",
+          "E": "Conjugate vaccines are nonliving; the live-attenuated rotavirus vaccine is the one to withhold."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
         "rotavirus",
-        "reassortment",
-        "segmented genome"
+        "vaccine"
       ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
+      "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
+      "tier": "core"
+    },
+    {
+      "id": "mi82-007",
+      "stem": "A 3-month-old girl develops episodes of inconsolable crying, vomiting, and abdominal distension one week after her routine immunizations. Imaging shows one segment of bowel telescoped into the adjacent segment, and she requires surgery. Which of the products she received is most associated with this rare complication?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Haemophilus influenzae type b vaccine"
+        },
+        {
+          "label": "B",
+          "text": "Hepatitis B recombinant vaccine"
+        },
+        {
+          "label": "C",
+          "text": "Measles-mumps-rubella vaccine"
+        },
+        {
+          "label": "D",
+          "text": "Oral rotavirus vaccine"
+        },
+        {
+          "label": "E",
+          "text": "Pneumococcal conjugate vaccine"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Rare intussusception (about 1 in 20,000-100,000 infants) is the classic adverse effect of rotavirus vaccine.",
+        "whyCorrect": "Intussusception, in which one bowel segment folds into another like a telescope, is a rare side effect of rotavirus vaccine, occurring in about 1 in 20,000-100,000 vaccinated infants; surgery is sometimes needed.",
+        "whyWrongByChoice": {
+          "A": "Hib vaccine is not associated with bowel telescoping.",
+          "B": "Intussusception is not a recognized effect of hepatitis B vaccine.",
+          "C": "MMR is not given at 2-3 months and is not linked to intussusception.",
+          "E": "This vaccine is not associated with intussusception."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "rotavirus",
+        "vaccine adverse effect"
+      ],
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
       "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi41-004",
-      "stem": "A student reviewing viral taxonomy notes that rubella virus was originally grouped with the togaviruses but was recently reclassified. Rubella virus is now the only medically significant member of which of the following families?",
+      "id": "mi82-008",
+      "stem": "A newborn is noted to have bilateral cloudy lenses, fails his hearing screen, and has a continuous machine-like murmur from a patent ductus arteriosus. His mother, who never received childhood vaccines, had a mild rash with swollen nodes behind her ears in the first trimester. Which infection acquired in utero is most likely?",
       "choices": [
         {
           "label": "A",
-          "text": "Adenoviridae"
+          "text": "Congenital cytomegalovirus"
         },
         {
           "label": "B",
-          "text": "Caliciviridae"
+          "text": "Congenital rubella syndrome"
         },
         {
           "label": "C",
-          "text": "Matonaviridae"
+          "text": "Congenital Zika virus"
         },
         {
           "label": "D",
-          "text": "Reoviridae"
+          "text": "Neonatal herpes simplex"
         },
         {
           "label": "E",
-          "text": "Togaviridae"
+          "text": "Perinatal HIV infection"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": {
-        "summary": "Rubella virus is the only medically significant member of Matonaviridae, having been recently moved out of Togaviridae.",
-        "whyCorrect": "Matonaviridae contains a single virus of clinical importance, rubella virus, the cause of rubella. Rubella was originally part of the Togaviridae family but was recently reclassified into Matonaviridae. Its structure, (+)ssRNA and nonenveloped with an icosahedral capsule, is why it is taught alongside Caliciviridae.",
+        "summary": "Congenital rubella syndrome: cataracts, deafness, and congenital heart defects.",
+        "whyCorrect": "The classic triad of congenital rubella syndrome is cataracts, deafness, and congenital heart defects. Rubella is a TORCH pathogen, and maternal infection in an unvaccinated mother with rash and posterior auricular lymphadenopathy fits.",
         "whyWrongByChoice": {
-          "A": "Adenoviridae includes enteric adenovirus, a separate cause of watery diarrhea.",
-          "B": "Caliciviridae contains norovirus and sapovirus, both causes of gastroenteritis.",
-          "D": "Reoviridae contains rotavirus and is defined by a segmented dsRNA genome.",
-          "E": "Togaviridae is the family rubella was moved out of, not its current assignment."
+          "A": "Congenital CMV causes chorioretinitis (not cataracts), microcephaly, and periventricular calcifications.",
+          "C": "Zika is known for microcephaly, not the cataract-deafness-heart defect triad.",
+          "D": "Neonatal HSV presents with meningoencephalitis and vesicular lesions.",
+          "E": "Perinatal HIV presents with recurrent infections and chronic diarrhea."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
         "rubella",
-        "Matonaviridae",
-        "taxonomy"
+        "congenital"
       ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
       "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi41-005",
-      "stem": "A 58-year-old woman develops abrupt nausea, vomiting, and watery nonbloody diarrhea on the fourth day of a cruise. Twenty-two other passengers and several crew members have reported the same illness within the past 36 hours, and most recover within 2 days. Which of the following is the most likely causative agent?",
+      "id": "mi82-009",
+      "stem": "A 1-week-old infant has hearing loss, seizures, microcephaly, and a purplish 'blueberry muffin' rash. Funduscopy shows chorioretinitis with cotton wool spots, and head imaging shows periventricular calcifications. The mother had a mononucleosis-like illness during pregnancy. Which pathogen is most likely?",
       "choices": [
         {
           "label": "A",
-          "text": "Enterotoxigenic Escherichia coli"
+          "text": "Cytomegalovirus"
         },
         {
           "label": "B",
-          "text": "Norovirus"
+          "text": "Herpes simplex virus"
         },
         {
           "label": "C",
-          "text": "Rotavirus"
+          "text": "Human immunodeficiency virus"
         },
         {
           "label": "D",
@@ -1388,361 +1569,171 @@
           "text": "Sapovirus"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": {
-        "summary": "Norovirus is the most common cause of diarrhea on cruise ships and the leading cause of acute viral gastroenteritis overall.",
-        "whyCorrect": "Explosive, rapidly spreading vomiting and watery diarrhea in a closed setting such as a cruise ship is the classic norovirus pattern. Norovirus is the most common cause of acute gastroenteritis and the most common cause of diarrhea on cruise ships, and illness is short-lived and self-limiting.",
+        "summary": "Chorioretinitis, microcephaly, and periventricular calcifications point to congenital CMV rather than congenital rubella.",
+        "whyCorrect": "Congenital CMV and rubella overlap (both cause deafness and a blueberry muffin rash), but CMV causes chorioretinitis, microcephaly, and periventricular calcifications, whereas rubella causes cataracts and heart defects. Maternal CMV is usually asymptomatic or mononucleosis-like.",
         "whyWrongByChoice": {
-          "A": "Enterotoxigenic E. coli causes travelers' diarrhea through heat-labile and heat-stable toxins, not this outbreak pattern.",
-          "C": "Rotavirus is primarily a disease of young children and is far less likely in an adult shipboard outbreak.",
-          "D": "Rubella causes a rash illness spread by respiratory droplets and does not cause watery diarrhea.",
-          "E": "Sapovirus causes an identical syndrome but the large majority of clinical cases occur in children under 5."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "norovirus",
-        "outbreak",
-        "gastroenteritis"
-      ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
-      "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi41-006",
-      "stem": "A public health officer is asked how much of the annual United States norovirus burden is actually attributable to cruise ships, since shipboard outbreaks dominate news coverage. Although norovirus is the most common cause of diarrhea on cruise ships, cruise ship outbreaks account for approximately what proportion of reported norovirus infections each year?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Less than 0.01%"
-        },
-        {
-          "label": "B",
-          "text": "About 1%"
-        },
-        {
-          "label": "C",
-          "text": "About 15%"
-        },
-        {
-          "label": "D",
-          "text": "About 35%"
-        },
-        {
-          "label": "E",
-          "text": "About 58%"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "Cruise ship outbreaks are highly visible but represent only about 1% of reported norovirus infections annually.",
-        "whyCorrect": "Most of the time a norovirus outbreak is reported in the media, it is on a cruise ship, which distorts perception of where transmission occurs. Norovirus is indeed the most common cause of diarrhea on cruise ships, but shipboard outbreaks account for only 1% of the total reported cases of norovirus infection annually.",
-        "whyWrongByChoice": {
-          "A": "This understates the shipboard contribution, which is on the order of 1%.",
-          "C": "Cruise ships account for a far smaller share than this; the great majority of cases are community acquired.",
-          "D": "No more than a small fraction of annual norovirus cases are linked to cruise ships.",
-          "E": "58% is the share of United States foodborne illness caused by norovirus, not the cruise ship share."
+          "B": "Neonatal HSV presents with meningoencephalitis and vesicular lesions, not periventricular calcifications with chorioretinitis.",
+          "C": "Perinatal HIV presents with recurrent infections and chronic diarrhea.",
+          "D": "Rubella shares deafness and blueberry muffin lesions but causes cataracts and heart defects rather than chorioretinitis and periventricular calcifications.",
+          "E": "Sapovirus is an enteric calicivirus causing gastroenteritis; it is not a TORCH pathogen."
         }
       },
       "difficulty": "hard",
       "imageRef": null,
       "tags": [
-        "norovirus",
-        "epidemiology",
-        "cruise ship"
+        "torch",
+        "cmv vs rubella"
       ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
       "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi41-007",
-      "stem": "An epidemiologist reviewing United States foodborne illness data notes that a single viral agent accounts for the majority of cases. Norovirus alone is responsible for approximately what percentage of foodborne illness in the United States?",
+      "id": "mi82-010",
+      "stem": "A 24-year-old unvaccinated woman returns from travel abroad with mild fever, malaise, aching knees and wrists, and tender swollen nodes behind her ears and at the base of her skull. A red, flat-and-raised rash began on her face and spread down her trunk over a day and fades within about 3 days. By which route did she most likely acquire this infection?",
       "choices": [
         {
           "label": "A",
-          "text": "1%"
+          "text": "Arthropod bite"
         },
         {
           "label": "B",
-          "text": "15%"
+          "text": "Fecal-oral ingestion"
         },
         {
           "label": "C",
-          "text": "30%"
+          "text": "Raw shellfish"
         },
         {
           "label": "D",
-          "text": "58%"
+          "text": "Respiratory droplets"
         },
         {
           "label": "E",
-          "text": "90%"
+          "text": "Sexual contact"
         }
       ],
       "correctAnswer": "D",
       "explanation": {
-        "summary": "Norovirus causes roughly 58% of foodborne illness in the United States.",
-        "whyCorrect": "Most cases of acute gastroenteritis are caused by viruses, and norovirus is the single most common cause. Noroviruses alone are responsible for 58% of foodborne illnesses in the United States, which is why food handling and hand hygiene are central to control.",
+        "summary": "Rubella (face-to-body maculopapular rash, posterior auricular/suboccipital nodes, arthralgia) spreads by respiratory droplets.",
+        "whyCorrect": "This is rubella: a maculopapular rash starting on the face and spreading to the body, posterior auricular and suboccipital lymphadenopathy, and arthralgia (more common in women). Rubella is spread by respiratory droplets.",
         "whyWrongByChoice": {
-          "A": "1% is the share of annual norovirus cases traced to cruise ship outbreaks.",
-          "B": "This substantially understates the norovirus share of foodborne illness.",
-          "C": "Norovirus accounts for well over a third of foodborne illness in the United States.",
-          "E": "No single agent accounts for nine-tenths of foodborne illness."
+          "A": "Rubella is not vector-borne.",
+          "B": "Fecal-oral spread characterizes norovirus, sapovirus, and rotavirus, not rubella.",
+          "C": "Raw or undercooked shellfish is a source of norovirus gastroenteritis.",
+          "E": "Rubella is not described as sexually transmitted; it spreads by respiratory droplets."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "norovirus",
-        "foodborne illness",
-        "epidemiology"
+        "rubella",
+        "transmission"
       ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
-      "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
-      "tier": "core"
-    },
-    {
-      "id": "mi41-008",
-      "stem": "A county health department is deciding when to increase staffing for viral gastroenteritis surveillance. Reported norovirus outbreaks in the United States, which number roughly 2,500 each year, reach their peak during which of the following months?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "April"
-        },
-        {
-          "label": "B",
-          "text": "August"
-        },
-        {
-          "label": "C",
-          "text": "January"
-        },
-        {
-          "label": "D",
-          "text": "June"
-        },
-        {
-          "label": "E",
-          "text": "October"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Norovirus outbreaks in the United States number about 2,500 per year and peak around January.",
-        "whyCorrect": "Surveillance data on average reported norovirus outbreaks by month show a pronounced winter peak, with cases peaking around January and falling to a trough in the summer months. Nonfoodborne transmission accounts for most of that winter surge.",
-        "whyWrongByChoice": {
-          "A": "April falls on the declining limb of the outbreak curve, well below the winter peak.",
-          "B": "August is near the annual minimum for reported outbreaks.",
-          "D": "Summer months represent the annual low point for reported norovirus outbreaks.",
-          "E": "October is on the rising limb but well below the January peak."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "norovirus",
-        "seasonality",
-        "epidemiology"
-      ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
-      "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
-      "tier": "core"
-    },
-    {
-      "id": "mi41-009",
-      "stem": "A 34-year-old man had laboratory-confirmed norovirus gastroenteritis 14 months ago and now presents with an identical illness after attending a catered event. Which of the following best explains why he was susceptible again?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Many strains circulate, and immunity to one does not protect against another"
-        },
-        {
-          "label": "B",
-          "text": "Prior mucosal immunity is erased by each subsequent gastrointestinal illness"
-        },
-        {
-          "label": "C",
-          "text": "The current illness is a relapse of the original inadequately treated infection"
-        },
-        {
-          "label": "D",
-          "text": "The viral genome integrates into host DNA and is re-expressed months later"
-        },
-        {
-          "label": "E",
-          "text": "The virus establishes lifelong latency and reactivates during periods of stress"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "summary": "There are many norovirus strains, and infection with one does not confer immunity to another, so repeat infections occur throughout life.",
-        "whyCorrect": "Norovirus exists as many different strains. Infection with one does not convey immunity to another, so repeated norovirus infections throughout a person's life are possible and expected. This is also why prevention depends on hand washing, avoiding raw or undercooked shellfish, and washing produce rather than on acquired immunity.",
-        "whyWrongByChoice": {
-          "B": "Unrelated gastrointestinal illness does not erase immunity to a previously encountered strain.",
-          "C": "Norovirus infection is self-limiting and has no specific treatment, so relapse of an untreated case is not the mechanism.",
-          "D": "Norovirus is an RNA virus and does not integrate into host DNA.",
-          "E": "Norovirus does not establish latency; each episode is a new infection."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "norovirus",
-        "immunity",
-        "reinfection"
-      ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
-      "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
-      "tier": "core"
-    },
-    {
-      "id": "mi41-010",
-      "stem": "During a norovirus outbreak in a long-term care facility, staff have been using an alcohol-based hand rub between residents, and transmission has continued unabated. Which property of norovirus best explains why this measure is inadequate?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "The virus forms environmentally resistant endospores on the skin surface"
-        },
-        {
-          "label": "B",
-          "text": "The virus has no lipid envelope, so the sanitizer has no membrane to disrupt"
-        },
-        {
-          "label": "C",
-          "text": "The virus is shed only in vomitus, to which hand rubs are not routinely applied"
-        },
-        {
-          "label": "D",
-          "text": "The virus replicates within host phagocytes, which shields it from topical antiseptics"
-        },
-        {
-          "label": "E",
-          "text": "The virus requires a contact time longer than 5 minutes with any agent"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "Alcohol sanitizers work by disrupting a lipid envelope, which norovirus lacks, making it notoriously resistant to them.",
-        "whyCorrect": "Enveloped viruses have a lipid membrane that alcohol-based sanitizers disrupt, inactivating the virus. Norovirus is nonenveloped, so there is no membrane to dissolve and the particle is far more resistant. This is why the CDC recommends hand washing with soap and water, which physically removes virus, rather than alcohol hand rubs.",
-        "whyWrongByChoice": {
-          "A": "Viruses do not form endospores; that is a bacterial survival structure.",
-          "C": "Norovirus is shed in stool as well as vomitus and spreads by the fecal-oral route.",
-          "D": "Norovirus infects the gastrointestinal tract rather than hiding inside phagocytes.",
-          "E": "The 5-minute contact time applies to bleach left on surfaces, not to a universal requirement of all agents."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "norovirus",
-        "nonenveloped",
-        "disinfection"
-      ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
       "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi41-011",
-      "stem": "After a norovirus outbreak in a school cafeteria, the environmental services team asks how to decontaminate the hard surfaces in the kitchen. Which of the following is the recommended approach?",
+      "id": "mi82-011",
+      "stem": "A 29-year-old woman who plans to become pregnant next year was adopted and has no record of her childhood immunizations. Which test is used to determine whether she is immune to the TORCH virus that causes 3-day measles?",
       "choices": [
         {
           "label": "A",
-          "text": "Apply a quaternary ammonium cleaner and rinse it off immediately afterward"
+          "text": "IgG titer against the virus"
         },
         {
           "label": "B",
-          "text": "Apply bleach and leave it on the surface for at least 5 minutes"
+          "text": "Nasopharyngeal swab RT-PCR"
         },
         {
           "label": "C",
-          "text": "Heat all surfaces and utensils to 145 degrees Fahrenheit for one minute"
+          "text": "Peripheral blood smear review"
         },
         {
           "label": "D",
-          "text": "Use a low-concentration bleach solution and wipe it away at once"
+          "text": "Stool sample RT-PCR panel"
         },
         {
           "label": "E",
-          "text": "Wipe surfaces with 70% isopropyl alcohol and allow them to air dry"
+          "text": "Tuberculin skin test reading"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": {
-        "summary": "Surface decontamination for norovirus requires bleach left in contact with the surface for at least 5 minutes.",
-        "whyCorrect": "Norovirus is highly resistant to many common disinfectants, to heat up to 145 degrees Fahrenheit, and even to low-concentration bleach solutions. The CDC recommendation is therefore to leave bleach on surfaces for at least 5 minutes, along with hand washing using soap and water, cooking shellfish thoroughly, and washing clothes in hot water.",
+        "summary": "Rubella immunity is assessed by IgG titers, especially in people of unknown vaccine status who may become pregnant.",
+        "whyCorrect": "Rubella immunity is assessed by measuring IgG titers against the virus, which is done for people without knowledge of vaccination status or who might become pregnant.",
         "whyWrongByChoice": {
-          "A": "Norovirus resists many common disinfectants, and immediate rinsing eliminates any contact time.",
-          "C": "Norovirus is resistant to heat up to 145 degrees Fahrenheit, so this temperature is not reliable.",
-          "D": "Norovirus resists low-concentration bleach, and wiping it away at once removes the needed contact time.",
-          "E": "Alcohol works on enveloped viruses; nonenveloped norovirus resists it."
+          "B": "RT-PCR of a nasopharyngeal swab detects active rubella infection; it does not assess immunity.",
+          "C": "A smear does not measure antiviral antibodies.",
+          "D": "Stool panels detect enteric viruses like norovirus and rotavirus, not rubella immunity.",
+          "E": "The tuberculin test evaluates TB exposure and has nothing to do with rubella immunity."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "norovirus",
-        "infection control",
-        "bleach"
+        "rubella",
+        "immunity testing"
       ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
       "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi41-012",
-      "stem": "Five members of a family become ill after a shared church potluck. Vomiting and watery diarrhea began in all five within a narrow window after the meal, and norovirus is later confirmed. Which of the following best represents the usual incubation period of this virus?",
+      "id": "mi82-012",
+      "stem": "Ten days after a mild febrile illness with a maculopapular rash that started on his face and tender suboccipital nodes, a 15-year-old unvaccinated boy develops gum bleeding, nosebleeds, and pinpoint red spots on his legs. Which complication of his infection is most likely?",
       "choices": [
         {
           "label": "A",
-          "text": "1 to 3 hours"
+          "text": "Encephalitis"
         },
         {
           "label": "B",
-          "text": "4 to 7 days"
+          "text": "Hemolytic anemia"
         },
         {
           "label": "C",
-          "text": "4 to 8 hours"
+          "text": "Hepatosplenomegaly with jaundice"
         },
         {
           "label": "D",
-          "text": "12 to 23 days"
+          "text": "Intussusception"
         },
         {
           "label": "E",
-          "text": "12 to 48 hours"
+          "text": "Thrombocytopenic purpura"
         }
       ],
       "correctAnswer": "E",
       "explanation": {
-        "summary": "Norovirus has a relatively short incubation period averaging 12 to 48 hours.",
-        "whyCorrect": "Once infected with norovirus, the incubation period is relatively short, on average 12 to 48 hours. The virus then infects the gastrointestinal tract and produces acute vomiting and watery diarrhea. This short interval is part of why point-source outbreaks appear so explosive.",
+        "summary": "Rubella can cause thrombocytopenic purpura (low platelets with bleeding), one of its two most common complications.",
+        "whyCorrect": "Thrombocytopenic purpura is one of the two most common complications of rubella: the infection decreases platelets, leading to bleeding. It is usually self-limiting but may need care, especially with a prior clotting deficiency.",
         "whyWrongByChoice": {
-          "A": "This is far shorter than the norovirus incubation period.",
-          "B": "This is longer than the usual norovirus incubation period; sapovirus runs 1 to 4 days.",
-          "C": "Norovirus symptoms typically begin later than this, on average 12 to 48 hours after exposure.",
-          "D": "12 to 23 days is the incubation period of rubella, not norovirus."
+          "A": "Rubella encephalitis (about 1 in 6,000 cases) causes headache, confusion, and seizures, not mucosal bleeding and petechiae.",
+          "B": "The lecture describes anemia as a feature of congenital rubella, not this postinfectious bleeding picture in a teenager.",
+          "C": "Enlarged liver and spleen is listed among congenital rubella findings and would not cause bleeding gums.",
+          "D": "Intussusception is a rare effect of rotavirus vaccine and causes bowel obstruction, not bleeding."
         }
       },
-      "difficulty": "medium",
+      "difficulty": "hard",
       "imageRef": null,
       "tags": [
-        "norovirus",
-        "incubation period"
+        "rubella",
+        "complications"
       ],
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
       "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
       "tier": "core"
     },
     {
       "id": "mipic-164",
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
       "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
       "stem": "A newborn has the eye findings shown, caused by a transplacentally acquired infection. Which two additional findings complete the classic triad of this infection?",
       "choices": [
@@ -1789,7 +1780,7 @@
     },
     {
       "id": "mipic-165",
-      "topicId": "caliciviridae-matonaviridae-and-reoviridae",
+      "topicId": "caliciviridae-matonaviridae-and-reoviridae-2026",
       "topicName": "Caliciviridae, Matonaviridae, and Reoviridae",
       "stem": "A neonate with a congenital viral infection has the skin findings shown. What underlying process most directly produces these lesions?",
       "choices": [
@@ -1835,68 +1826,20 @@
       "source": "micro-picqbank"
     },
     {
-      "id": "mi42-001",
-      "stem": "A 34-year-old woman develops fever, myalgia, and cough during influenza season. A rapid influenza test is positive, and she is started on oseltamivir. Which of the following is the mechanism of action of this drug?",
+      "id": "mi83-001",
+      "stem": "A 52-year-old woman with confirmed influenza A is started on oral oseltamivir. Which step of the viral life cycle does this drug directly block?",
       "choices": [
         {
           "label": "A",
-          "text": "Blockade of host receptor binding"
+          "text": "Cap-snatching from host messenger RNA"
         },
         {
           "label": "B",
-          "text": "Blockade of the M2 ion channel"
+          "text": "Guanine nucleotide synthesis in the host"
         },
         {
           "label": "C",
-          "text": "Inhibition of viral DNA polymerase"
-        },
-        {
-          "label": "D",
-          "text": "Inhibition of viral neuraminidase"
-        },
-        {
-          "label": "E",
-          "text": "Inhibition of viral RNA polymerase"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Oseltamivir and zanamivir treat influenza by inhibiting the viral enzyme neuraminidase.",
-        "whyCorrect": "Neuraminidase inhibitors are the mainstay of influenza treatment, and oseltamivir is the current drug of choice. Neuraminidase is a viral enzyme that releases budding viruses from the infected cell's outer membrane, so blocking it reduces the rate at which newly formed virions reach healthy cells and slows the progression of infection.",
-        "whyWrongByChoice": {
-          "A": "Neuraminidase inhibitors act at viral release, not at the receptor-binding step of entry.",
-          "B": "M2 ion channel blockade is the mechanism of amantadine and rimantadine, not oseltamivir.",
-          "C": "Inhibition of viral DNA polymerase describes guanosine analogs such as acyclovir and ganciclovir.",
-          "E": "Activity against viral RNA polymerase describes ribavirin, the agent used for RSV."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "influenza",
-        "neuraminidase inhibitors",
-        "mechanism of action"
-      ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
-      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi42-002",
-      "stem": "A 41-year-old man with influenza is treated with zanamivir. Which step of the viral life cycle is most directly interrupted by this drug?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Assembly of new virion particles"
-        },
-        {
-          "label": "B",
-          "text": "Attachment to the host cell receptor"
-        },
-        {
-          "label": "C",
-          "text": "Endocytosis of the virion into the cell"
+          "text": "Proton entry through the M2 ion channel"
         },
         {
           "label": "D",
@@ -1904,375 +1847,42 @@
         },
         {
           "label": "E",
-          "text": "Replication of the viral genome"
+          "text": "Viral attachment to host receptors"
         }
       ],
       "correctAnswer": "D",
       "explanation": {
-        "summary": "Neuraminidase inhibitors act at the release-of-progeny-virus step of the influenza life cycle.",
-        "whyCorrect": "Neuraminidase frees budding virions from the outer membrane of the infected cell. Oseltamivir and zanamivir block that enzyme, so newly formed virus stays tethered to the cell it came from and fewer particles travel on to healthy cells.",
+        "summary": "Neuraminidase inhibitors block cleavage of sialic acid, preventing release of new virions from infected cells.",
+        "whyCorrect": "Oseltamivir, zanamivir, and peramivir inhibit influenza neuraminidase, which cleaves terminal sialic acid residues to release newly formed virions from infected cells. Blocking it reduces viral release and spread to more respiratory epithelial cells.",
         "whyWrongByChoice": {
-          "A": "Virion assembly proceeds normally; only the final release of the particles is blocked.",
-          "B": "Receptor binding occurs before the drug's target step and is unaffected by neuraminidase inhibition.",
-          "C": "Endocytosis brings the virion into the cell and is not the step these drugs block.",
-          "E": "Genome replication is the target of nucleic acid synthesis inhibitors such as ribavirin."
+          "A": "Cap-snatching is blocked by baloxavir, a cap-dependent endonuclease inhibitor.",
+          "B": "Reducing guanine nucleotides via IMP dehydrogenase inhibition is a ribavirin mechanism.",
+          "C": "M2 ion channel blockers (amantadine, rimantadine) act here; oseltamivir does not.",
+          "E": "Neuraminidase inhibitors act at the end of the cycle, on release of virions, not on attachment."
         }
       },
-      "difficulty": "medium",
+      "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "influenza",
         "neuraminidase inhibitors",
-        "viral life cycle"
+        "mechanism"
       ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
-      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-      "tier": "core"
-    },
-    {
-      "id": "mi42-003",
-      "stem": "A 45-year-old man with laboratory-confirmed influenza and asthma is seen 1 day after symptom onset. Which of the following is the current drug of choice for treating his influenza?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Acyclovir"
-        },
-        {
-          "label": "B",
-          "text": "Amantadine"
-        },
-        {
-          "label": "C",
-          "text": "Ganciclovir"
-        },
-        {
-          "label": "D",
-          "text": "Oseltamivir"
-        },
-        {
-          "label": "E",
-          "text": "Ribavirin"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Oseltamivir is the current drug of choice for influenza.",
-        "whyCorrect": "Neuraminidase inhibitors are the mainstay of influenza management, and among them oseltamivir is the current drug of choice. Comorbid asthma also places this patient at increased risk of progressing to severe influenza, which supports treating him.",
-        "whyWrongByChoice": {
-          "A": "Acyclovir is a guanosine analog used for HSV and VZV infections.",
-          "B": "Amantadine is an M2 ion channel blocker formerly used for influenza but discontinued because of resistance.",
-          "C": "Ganciclovir is a guanosine analog used for cytomegalovirus infection.",
-          "E": "Ribavirin is the drug used for RSV and hepatitis C, not for influenza."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "influenza",
-        "oseltamivir",
-        "treatment"
-      ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
-      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-      "tier": "core"
-    },
-    {
-      "id": "mi42-004",
-      "stem": "A 38-year-old woman asks when influenza antiviral therapy must be started to be effective. Which of the following describes the window of maximum effectiveness?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "After the fever has resolved"
-        },
-        {
-          "label": "B",
-          "text": "At any point during the illness"
-        },
-        {
-          "label": "C",
-          "text": "Only once hypoxemia develops"
-        },
-        {
-          "label": "D",
-          "text": "Within 48 hours of symptom onset"
-        },
-        {
-          "label": "E",
-          "text": "Within 7 days of symptom onset"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Influenza antivirals have maximum effectiveness when started within 48 hours of symptom onset.",
-        "whyCorrect": "These drugs work best when given in the first 48 hours after symptoms begin. After that window, the drug does not provide any additional benefit, so the timing of the first dose is the single most important determinant of whether therapy helps.",
-        "whyWrongByChoice": {
-          "A": "Waiting for defervescence would push treatment past the window of benefit.",
-          "B": "Timing is crucial; the drugs are not equally useful at any point in the illness.",
-          "C": "Waiting for hypoxemia would delay therapy well beyond the effective window.",
-          "E": "Seven days is far outside the effective window; benefit is lost after 48 hours."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "influenza",
-        "treatment window",
-        "oseltamivir"
-      ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
       "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi42-005",
-      "stem": "A 52-year-old man with influenza presents 4 days after symptom onset and asks why oseltamivir is unlikely to help him now. Which of the following best explains the loss of benefit?",
+      "id": "mi83-002",
+      "stem": "A 35-year-old man with uncomplicated influenza is prescribed an oral agent that, unlike oseltamivir, does not target a surface glycoprotein. Instead it blocks the viral enzyme that clips capped fragments from host transcripts to prime viral mRNA synthesis. Which drug is this?",
       "choices": [
         {
           "label": "A",
-          "text": "Neutralizing antibody binds the drug and inactivates it after several days"
+          "text": "Baloxavir"
         },
         {
           "label": "B",
-          "text": "Resistance mutations arise in nearly every strain by the fourth day"
-        },
-        {
-          "label": "C",
-          "text": "The drug is cleared too rapidly to reach the airway this late in illness"
-        },
-        {
-          "label": "D",
-          "text": "The virus switches to cell-to-cell spread that the drug cannot block"
-        },
-        {
-          "label": "E",
-          "text": "Viral budding has slowed, so there is little neuraminidase activity left to block"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "After 48 hours the rate of new virion budding is very low, so a neuraminidase inhibitor has little left to do.",
-        "whyCorrect": "Oseltamivir works by keeping budding virions tethered to the infected cell's outer membrane. Past the 48-hour mark the rate of newly formed virus is very low, so blocking neuraminidase is essentially ineffective because the virus is no longer budding.",
-        "whyWrongByChoice": {
-          "A": "Antibody does not inactivate oseltamivir, and this is not the reason for the 48-hour rule.",
-          "B": "Resistance from mutations occurs in some strains, but most circulating strains remain susceptible.",
-          "C": "Drug clearance does not change with the day of illness; the problem is the absence of the target activity.",
-          "D": "The explanation for late failure is reduced budding, not a switch in the mode of viral spread."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "influenza",
-        "treatment window",
-        "mechanism of action"
-      ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
-      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-      "tier": "core"
-    },
-    {
-      "id": "mi42-006",
-      "stem": "A 27-year-old woman with influenza is prescribed an antiviral given as an inhaled aerosol powder. Which of the following adverse effects is most likely?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Acute kidney injury"
-        },
-        {
-          "label": "B",
-          "text": "Hemolytic anemia"
-        },
-        {
-          "label": "C",
-          "text": "Nasal and airway irritation"
-        },
-        {
-          "label": "D",
-          "text": "Peripheral neuropathy"
-        },
-        {
-          "label": "E",
-          "text": "Photosensitivity rash"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Zanamivir is inhaled, and its adverse effects reflect that route: airway and nasal irritation.",
-        "whyCorrect": "Neuraminidase inhibitors are generally well tolerated, and their side effects track with the route of administration. Zanamivir is an inhaled aerosol powder and primarily causes airway irritation, along with headache, sore throat, and myalgia.",
-        "whyWrongByChoice": {
-          "A": "Acute kidney injury is not a reported adverse effect of zanamivir.",
-          "B": "Hemolytic anemia is the black box adverse effect of ribavirin, not of an inhaled neuraminidase inhibitor.",
-          "D": "Peripheral neuropathy is not among the reported adverse effects of these drugs.",
-          "E": "Photosensitivity is not an adverse effect associated with neuraminidase inhibitors."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "zanamivir",
-        "adverse effects",
-        "influenza"
-      ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
-      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi42-007",
-      "stem": "A 33-year-old man takes an oral neuraminidase inhibitor for influenza and calls about a side effect. Which of the following is he most likely to report?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Airway irritation"
-        },
-        {
-          "label": "B",
-          "text": "Hearing loss"
-        },
-        {
-          "label": "C",
-          "text": "Hemolytic anemia"
-        },
-        {
-          "label": "D",
-          "text": "Nausea and vomiting"
-        },
-        {
-          "label": "E",
-          "text": "Neutropenic fever"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Oseltamivir is given orally and mainly causes headache and gastrointestinal upset.",
-        "whyCorrect": "Adverse effects of neuraminidase inhibitors follow their route of administration. Because oseltamivir is swallowed, it mainly produces gastrointestinal disturbance such as nausea and vomiting, along with headache.",
-        "whyWrongByChoice": {
-          "A": "Airway irritation is characteristic of inhaled zanamivir rather than oral oseltamivir.",
-          "B": "Hearing loss is not an adverse effect associated with these antiviral agents.",
-          "C": "Hemolytic anemia is an adverse effect of ribavirin, which is used for RSV and hepatitis C.",
-          "E": "Neutropenia is reported with ribavirin therapy, not with oral neuraminidase inhibitors."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "oseltamivir",
-        "adverse effects",
-        "influenza"
-      ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
-      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-      "tier": "core"
-    },
-    {
-      "id": "mi42-008",
-      "stem": "A 58-year-old lung transplant recipient with severe RSV infection is given ribavirin. Which of the following best describes how this drug works?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Blocks the M2 ion channel and prevents viral uncoating"
-        },
-        {
-          "label": "B",
-          "text": "Blocks viral attachment to host sialic acid receptors"
-        },
-        {
-          "label": "C",
-          "text": "Inhibits guanine nucleotide synthesis and halts strand elongation"
-        },
-        {
-          "label": "D",
-          "text": "Inhibits viral neuraminidase and blocks virion release"
-        },
-        {
-          "label": "E",
-          "text": "Inhibits viral protease and prevents polyprotein cleavage"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Ribavirin is a guanine nucleotide synthesis inhibitor that mimics purine structure and stops viral nucleic acid elongation.",
-        "whyCorrect": "Ribavirin is a broad-spectrum nucleoside antiviral that mimics purine structure. It competitively inhibits nucleic acid synthesis by being incorporated into the growing nucleic acid strand and halting elongation, which decreases viral replication.",
-        "whyWrongByChoice": {
-          "A": "M2 channel blockade describes amantadine and rimantadine, which are no longer used for influenza.",
-          "B": "Ribavirin acts inside the cell on nucleic acid synthesis, not at the attachment step.",
-          "D": "Neuraminidase inhibition describes oseltamivir and zanamivir, which are used for influenza.",
-          "E": "Protease inhibition is not the mechanism of ribavirin as described for RSV therapy."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "ribavirin",
-        "RSV",
-        "mechanism of action"
-      ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
-      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi42-009",
-      "stem": "Five patients with respiratory syncytial virus infection are evaluated. Which of the following patients is the most appropriate candidate for antiviral therapy with ribavirin?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "A 30-year-old with a mild RSV upper respiratory infection"
-        },
-        {
-          "label": "B",
-          "text": "A 70-year-old with treated hypertension and an RSV cough"
-        },
-        {
-          "label": "C",
-          "text": "A bone marrow transplant recipient with severe RSV pneumonia"
-        },
-        {
-          "label": "D",
-          "text": "A healthy 2-year-old with RSV bronchiolitis and a good appetite"
-        },
-        {
-          "label": "E",
-          "text": "A woman in the third trimester of pregnancy with RSV"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Ribavirin for RSV is reserved for severely immunocompromised patients, such as transplant recipients.",
-        "whyCorrect": "RSV is usually self-limiting and managed supportively. Antiviral therapy with ribavirin is only indicated in patients who are severely immunocompromised, such as transplant patients or those with certain cancers, and even then it must be considered carefully and individualized because of the drug's risks.",
-        "whyWrongByChoice": {
-          "A": "Mild RSV upper respiratory illness is self-limiting and requires no antiviral therapy.",
-          "B": "Well-controlled hypertension does not make a patient severely immunocompromised.",
-          "D": "A healthy toddler with bronchiolitis is managed with supportive care, not ribavirin.",
-          "E": "Ribavirin is an FDA category X drug and is contraindicated in pregnancy."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "ribavirin",
-        "RSV",
-        "indications"
-      ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
-      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi42-010",
-      "stem": "A previously healthy 9-month-old infant has rhinorrhea, cough, and low-grade fever from RSV. He is feeding well and has normal oxygen saturation. Which of the following is the preferred management?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Acyclovir"
-        },
-        {
-          "label": "B",
-          "text": "Oseltamivir"
+          "text": "Peramivir"
         },
         {
           "label": "C",
@@ -2280,127 +1890,500 @@
         },
         {
           "label": "D",
-          "text": "Supportive care alone"
+          "text": "Rimantadine"
         },
         {
           "label": "E",
           "text": "Zanamivir"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "A",
       "explanation": {
-        "summary": "The preferred treatment of RSV infection is no antiviral treatment, because the infection is self-limiting.",
-        "whyCorrect": "RSV is a self-limiting infection, so the preferred approach is supportive care: maintaining oxygenation, replenishing fluids, and managing symptoms. Antiviral therapy is reserved for severely immunocompromised patients.",
+        "summary": "Baloxavir blocks the cap-dependent endonuclease ('cap-snatching'), inhibiting influenza transcription.",
+        "whyCorrect": "Baloxavir inhibits the cap-dependent endonuclease influenza uses to obtain capped RNA fragments from host transcripts as primers for viral mRNA synthesis, blocking 'cap-snatching' and viral transcription. It is an oral option for uncomplicated outpatient influenza.",
         "whyWrongByChoice": {
-          "A": "Acyclovir is a guanosine analog used for HSV and VZV infections.",
-          "B": "Oseltamivir treats influenza and has no activity against RSV.",
-          "C": "Ribavirin is restricted to severely immunocompromised patients because of its risks.",
-          "E": "Zanamivir is a neuraminidase inhibitor for influenza, not an RSV drug."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "RSV",
-        "supportive care",
-        "treatment"
-      ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
-      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi42-011",
-      "stem": "A 3-year-old with known asthma has an RSV lower respiratory tract infection with cough and diffuse wheezing. Which of the following is most likely to relieve his symptoms?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Aerosolized ribavirin"
-        },
-        {
-          "label": "B",
-          "text": "Bronchodilators and steroids"
-        },
-        {
-          "label": "C",
-          "text": "Intravenous antibiotics"
-        },
-        {
-          "label": "D",
-          "text": "Oral amantadine"
-        },
-        {
-          "label": "E",
-          "text": "Oral oseltamivir"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "In RSV lower respiratory tract infection with cough and wheezing, bronchodilators and steroids may relieve symptoms, especially with underlying reactive airway disease.",
-        "whyCorrect": "Management of RSV is supportive. In patients with lower respiratory tract infection who present with cough and wheezing, bronchodilators and steroids may result in symptom relief, particularly when the patient has underlying reactive airway disease such as asthma or COPD.",
-        "whyWrongByChoice": {
-          "A": "Ribavirin is reserved for severely immunocompromised patients with RSV.",
-          "C": "Antibiotics do not treat a viral lower respiratory tract infection.",
-          "D": "Amantadine was an influenza drug and is no longer used because of resistance.",
-          "E": "Oseltamivir is an influenza drug and has no role in RSV infection."
+          "B": "Peramivir is an IV neuraminidase inhibitor that blocks virion release.",
+          "C": "Ribavirin is a guanosine nucleoside analog that interferes with viral RNA synthesis, mainly considered for RSV.",
+          "D": "Rimantadine is an M2 ion channel blocker, not an endonuclease inhibitor.",
+          "E": "Zanamivir is an inhaled neuraminidase inhibitor."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "RSV",
-        "reactive airway disease",
-        "supportive care"
+        "baloxavir",
+        "mechanism"
       ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
       "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi42-012",
-      "stem": "A 60-year-old woman is counseled before starting ribavirin. Which of the following adverse effects carries an FDA black box warning for this drug?",
+      "id": "mi83-003",
+      "stem": "A lung transplant recipient with severe RSV infection is started on a drug that is phosphorylated by host kinases and inhibits inosine monophosphate dehydrogenase. How does that enzyme inhibition contribute to its antiviral effect?",
       "choices": [
         {
           "label": "A",
-          "text": "Hemolytic anemia"
+          "text": "It blocks sialic acid cleavage at budding"
         },
         {
           "label": "B",
-          "text": "Hepatic failure"
+          "text": "It depletes cellular guanine nucleotides"
         },
         {
           "label": "C",
-          "text": "Nephrotoxicity"
+          "text": "It halts capped primer generation for mRNA"
         },
         {
           "label": "D",
-          "text": "Stevens-Johnson syndrome"
+          "text": "It inhibits fusion of the viral envelope"
         },
         {
           "label": "E",
-          "text": "Torsades de pointes"
+          "text": "It prevents viral uncoating in endosomes"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": {
-        "summary": "Hemolytic anemia is the black box warning issued by the FDA for ribavirin.",
-        "whyCorrect": "Ribavirin is associated with anemia, hemolytic anemia, and neutropenia. The hemolytic anemia is serious enough that it carries an FDA black box warning, because the resulting anemia can worsen preexisting cardiac disease.",
+        "summary": "Ribavirin's IMP dehydrogenase inhibition lowers intracellular guanine nucleotides needed for viral RNA synthesis.",
+        "whyCorrect": "Ribavirin is a guanosine nucleoside analog. Inhibition of IMP dehydrogenase reduces the intracellular supply of guanine nucleotides needed for viral RNA synthesis; its precise mechanism against RSV is incompletely understood.",
         "whyWrongByChoice": {
-          "B": "Hepatic failure is not the black box warning attached to ribavirin.",
-          "C": "Nephrotoxicity is not the warned-about toxicity for this drug.",
-          "D": "Stevens-Johnson syndrome is not a described ribavirin adverse effect.",
-          "E": "Torsades de pointes is not among ribavirin's reported adverse effects."
+          "A": "Blocking sialic acid cleavage is the action of neuraminidase inhibitors.",
+          "C": "Blocking cap-snatching is baloxavir's mechanism.",
+          "D": "IMP dehydrogenase inhibition acts on nucleotide supply, not fusion.",
+          "E": "Ribavirin does not act on uncoating."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
         "ribavirin",
-        "adverse effects",
-        "black box warning"
+        "mechanism"
       ],
-      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
+      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi83-004",
+      "stem": "An immunocompromised 58-year-old with influenza A(H1N1) worsens despite oseltamivir. Sequencing shows a histidine-to-tyrosine substitution at position 275 of the viral neuraminidase. Which agent is most likely to retain activity against this strain?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amantadine"
+        },
+        {
+          "label": "B",
+          "text": "Oseltamivir at higher dose"
+        },
+        {
+          "label": "C",
+          "text": "Peramivir"
+        },
+        {
+          "label": "D",
+          "text": "Ribavirin"
+        },
+        {
+          "label": "E",
+          "text": "Zanamivir"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "H275Y gives oseltamivir resistance and reduces peramivir susceptibility, but zanamivir susceptibility may be retained.",
+        "whyCorrect": "The H275Y substitution in A(H1N1) neuraminidase can confer resistance to oseltamivir and reduce susceptibility to peramivir, while susceptibility to zanamivir may be retained.",
+        "whyWrongByChoice": {
+          "A": "Amantadine is an M2 blocker formerly used for influenza, discontinued because of high resistance rates; it is not the agent the lecture names for H275Y strains.",
+          "B": "H275Y directly confers oseltamivir resistance; that is why the patient worsened.",
+          "C": "H275Y also reduces susceptibility to peramivir.",
+          "D": "Ribavirin is used for selected severe RSV, not for neuraminidase-resistant influenza."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "resistance",
+        "h275y"
+      ],
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
+      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi83-005",
+      "stem": "A 33-year-old woman at 28 weeks' gestation has had fever, myalgia, and cough for 4 days and is admitted with worsening shortness of breath. A respiratory sample for influenza has been sent. What is the most appropriate antiviral management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Give supportive care alone"
+        },
+        {
+          "label": "B",
+          "text": "Start aerosolized ribavirin"
+        },
+        {
+          "label": "C",
+          "text": "Start oral oseltamivir now"
+        },
+        {
+          "label": "D",
+          "text": "Wait for the test to return"
+        },
+        {
+          "label": "E",
+          "text": "Withhold, as 48 hours passed"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Treat hospitalized or high-risk influenza promptly with oseltamivir, even after 48 hours and before test results.",
+        "whyCorrect": "Suspected or confirmed influenza should be treated promptly in hospitalized, severely ill, or high-risk patients (pregnant patients are high risk) without waiting for confirmation. Although benefit is greatest within 48 hours, these patients may still benefit when treatment starts later. Oral or enteric oseltamivir is recommended for hospitalized patients.",
+        "whyWrongByChoice": {
+          "A": "Hospitalized, high-risk patients should receive antiviral treatment, not supportive care alone.",
+          "B": "Ribavirin is considered for selected severe RSV and is contraindicated in pregnancy.",
+          "D": "Treatment should begin without waiting for test confirmation.",
+          "E": "The 48-hour threshold applies to uncomplicated illness in healthy outpatients; hospitalized and high-risk patients still benefit later."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "influenza",
+        "indications"
+      ],
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
+      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi83-006",
+      "stem": "A 44-year-old man begins a 5-day course of oral oseltamivir for influenza. Which adverse effects should he be counseled to expect most commonly?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bronchospasm and acute wheezing"
+        },
+        {
+          "label": "B",
+          "text": "Fetal toxicity in partners"
+        },
+        {
+          "label": "C",
+          "text": "Headache, nausea, and vomiting"
+        },
+        {
+          "label": "D",
+          "text": "Hemolytic anemia and jaundice"
+        },
+        {
+          "label": "E",
+          "text": "Reduced warfarin response"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Oral oseltamivir mainly causes headache and GI upset (nausea, vomiting).",
+        "whyCorrect": "Neuraminidase inhibitor adverse effects relate to route. Oral oseltamivir mainly causes headache and gastrointestinal upset (nausea, vomiting).",
+        "whyWrongByChoice": {
+          "A": "Bronchospasm is associated with inhaled zanamivir (and aerosolized ribavirin).",
+          "B": "Embryo-fetal toxicity, with precautions extending to male patients' partners, is a ribavirin concern.",
+          "D": "Dose-limiting hemolytic anemia is caused by systemic ribavirin.",
+          "E": "A reduced anticoagulant response to warfarin has been reported with ribavirin-containing therapy."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "oseltamivir",
+        "adverse effects"
+      ],
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
+      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi83-007",
+      "stem": "A 26-year-old woman with moderate persistent asthma has influenza diagnosed within 24 hours of symptom onset. Her physician wants a neuraminidase inhibitor. Which agent should be avoided in her, and why?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Baloxavir, because it causes hemolysis"
+        },
+        {
+          "label": "B",
+          "text": "Oseltamivir, because it causes wheezing"
+        },
+        {
+          "label": "C",
+          "text": "Peramivir, because it is given inhaled"
+        },
+        {
+          "label": "D",
+          "text": "Ribavirin, because it is a neuraminidase blocker"
+        },
+        {
+          "label": "E",
+          "text": "Zanamivir, because it can provoke bronchospasm"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Inhaled zanamivir can cause bronchospasm; avoid it in asthma or COPD.",
+        "whyCorrect": "Zanamivir is administered as an inhaled dry powder and can cause bronchospasm, so it should be avoided in patients with underlying airway disease such as asthma or COPD.",
+        "whyWrongByChoice": {
+          "A": "Baloxavir is not a neuraminidase inhibitor and hemolysis is a ribavirin effect.",
+          "B": "Oseltamivir is oral and mainly causes headache and GI upset, not bronchospasm.",
+          "C": "Peramivir is given IV, not inhaled.",
+          "D": "Ribavirin is a guanosine nucleoside analog, not a neuraminidase inhibitor."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "zanamivir",
+        "adverse effects"
+      ],
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
+      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi83-008",
+      "stem": "A 61-year-old hematopoietic cell transplant recipient with coronary artery disease receives systemic ribavirin for severe RSV. After a week he has fatigue, exertional chest pain, scleral icterus, and an elevated LDH and indirect bilirubin. Which drug toxicity is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bronchospasm"
+        },
+        {
+          "label": "B",
+          "text": "Drug-induced hepatitis"
+        },
+        {
+          "label": "C",
+          "text": "Gastrointestinal upset"
+        },
+        {
+          "label": "D",
+          "text": "Hemolytic anemia"
+        },
+        {
+          "label": "E",
+          "text": "Thrombocytopenia"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Systemic ribavirin causes dose-limiting hemolytic anemia that can worsen cardiac disease; monitor hemoglobin.",
+        "whyCorrect": "Systemic ribavirin can cause dose-limiting hemolytic anemia (a black box warning), which may worsen preexisting cardiac disease. Hemoglobin should be monitored during treatment.",
+        "whyWrongByChoice": {
+          "A": "Bronchospasm is a risk of aerosolized ribavirin and inhaled zanamivir, not the cause of icterus and anemia.",
+          "B": "Indirect hyperbilirubinemia with high LDH points to hemolysis, the classic ribavirin toxicity.",
+          "C": "GI upset is the typical oseltamivir effect and would not explain these labs.",
+          "E": "Ribavirin's dose-limiting toxicity is hemolytic anemia, which explains the icterus and angina."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "ribavirin",
+        "adverse effects"
+      ],
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
+      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi83-009",
+      "stem": "A 30-year-old man who is a lung transplant recipient is to begin systemic ribavirin for severe RSV. His wife is trying to conceive. What counseling about ribavirin is most appropriate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Follow pregnancy and contraception precautions"
+        },
+        {
+          "label": "B",
+          "text": "Monitor his INR more closely during therapy"
+        },
+        {
+          "label": "C",
+          "text": "No precautions apply because he is male"
+        },
+        {
+          "label": "D",
+          "text": "Separate it from inactivated influenza vaccines"
+        },
+        {
+          "label": "E",
+          "text": "Teratogenicity is shown only in humans"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Ribavirin is teratogenic; pregnancy testing and contraception rules apply, including to men with partners who could conceive.",
+        "whyCorrect": "Ribavirin is contraindicated in pregnancy because of embryo-fetal toxicity and teratogenic effects seen in animal studies. Product-specific pregnancy testing and contraception requirements apply, including precautions for male patients whose partners could become pregnant.",
+        "whyWrongByChoice": {
+          "B": "INR monitoring applies to patients taking warfarin, which he is not.",
+          "C": "Precautions explicitly include male patients whose partners could become pregnant.",
+          "D": "Inactivated and recombinant influenza vaccines can be given during antiviral treatment.",
+          "E": "The teratogenic effects were demonstrated in animal studies."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "ribavirin",
+        "pregnancy"
+      ],
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
+      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi83-010",
+      "stem": "A 4-month-old girl has 3 days of rhinorrhea, cough, and wheezing with mild hypoxemia; RSV testing is positive and she is diagnosed with typical bronchiolitis. Which management is most appropriate?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Aerosolized ribavirin for 5 days"
+        },
+        {
+          "label": "B",
+          "text": "Inhaled bronchodilator therapy"
+        },
+        {
+          "label": "C",
+          "text": "Nasal suctioning, fluids, and oxygen"
+        },
+        {
+          "label": "D",
+          "text": "Oral oseltamivir for 5 days"
+        },
+        {
+          "label": "E",
+          "text": "Systemic corticosteroid course for 5 days"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Typical RSV bronchiolitis is managed supportively; no routine bronchodilators, steroids, or ribavirin.",
+        "whyCorrect": "Most RSV infections are managed with supportive care: hydration, nasal suctioning when appropriate, and supplemental oxygen for hypoxemia. Routine bronchodilators, corticosteroids, and ribavirin are not recommended for typical infant bronchiolitis.",
+        "whyWrongByChoice": {
+          "A": "Ribavirin is not routinely used for uncomplicated RSV or typical bronchiolitis.",
+          "B": "Routine bronchodilators are not recommended for typical infant bronchiolitis.",
+          "D": "Oseltamivir is an influenza neuraminidase inhibitor with no role in RSV.",
+          "E": "Routine corticosteroids are not recommended for typical infant bronchiolitis."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "rsv",
+        "bronchiolitis"
+      ],
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
+      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+      "tier": "core"
+    },
+    {
+      "id": "mi83-011",
+      "stem": "Specialists are deciding whether to give ribavirin for RSV infection. In which patient is it most appropriately considered?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Healthy 30-year-old with an RSV upper respiratory infection"
+        },
+        {
+          "label": "B",
+          "text": "Lung transplant recipient with lower tract RSV"
+        },
+        {
+          "label": "C",
+          "text": "Pregnant 27-year-old woman with RSV and mild hypoxemia"
+        },
+        {
+          "label": "D",
+          "text": "Previously healthy 3-month-old with typical bronchiolitis"
+        },
+        {
+          "label": "E",
+          "text": "Teenager with mild asthma flare triggered by RSV"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Ribavirin for RSV is reserved for selected severely immunocompromised patients, such as HCT or lung transplant recipients.",
+        "whyCorrect": "Ribavirin is not routine for uncomplicated RSV or typical bronchiolitis; specialists may consider it for selected patients with severe immunocompromise, especially hematopoietic cell or lung transplant recipients. Its use is limited by uncertain benefit, toxicity, and administration requirements.",
+        "whyWrongByChoice": {
+          "A": "Uncomplicated RSV in a healthy adult is managed supportively.",
+          "C": "Ribavirin is contraindicated in pregnancy because of embryo-fetal toxicity.",
+          "D": "Ribavirin is not routinely used for typical bronchiolitis.",
+          "E": "An RSV-triggered asthma flare is treated as an exacerbation, not with ribavirin."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "ribavirin",
+        "rsv"
+      ],
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
+      "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi83-012",
+      "stem": "A 23-year-old woman is on day 2 of oseltamivir for influenza. She asks for her annual flu immunization as a nasal spray (live attenuated). What is the best response?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Double the oseltamivir dose"
+        },
+        {
+          "label": "B",
+          "text": "Give an inactivated or recombinant vaccine"
+        },
+        {
+          "label": "C",
+          "text": "Give the nasal spray vaccine today as planned"
+        },
+        {
+          "label": "D",
+          "text": "Stop oseltamivir and give the nasal spray"
+        },
+        {
+          "label": "E",
+          "text": "Switch her to baloxavir first"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Antivirals blunt live attenuated influenza vaccine; inactivated or recombinant vaccines can be given during treatment.",
+        "whyCorrect": "Influenza antivirals can inhibit replication of the live attenuated vaccine virus and reduce the immune response. Inactivated and recombinant influenza vaccines can be administered during antiviral treatment.",
+        "whyWrongByChoice": {
+          "A": "Raising the dose does not address the interaction and is not indicated.",
+          "C": "The antiviral would inhibit replication of the live attenuated vaccine virus and blunt the response.",
+          "D": "Stopping treatment is unnecessary; a nonlive vaccine can be given now.",
+          "E": "Baloxavir also interferes with live attenuated vaccine virus, with an even longer interval."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "influenza vaccine",
+        "interactions"
+      ],
+      "topicId": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
       "topicName": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
       "tier": "core",
       "hy": true

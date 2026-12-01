@@ -3,425 +3,8 @@
   "categoryName": "Session 2",
   "questions": [
     {
-      "id": "mi47-001",
-      "stem": "A 30-year-old man has an intensely itchy, scaly, ring-shaped patch on his forearm. A scraping grows a filamentous fungus that grows readily on dead, keratinized tissue. Which nutrient does this group of fungi prefer, and which secreted enzyme do they use to obtain it?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Chitin, broken down by secreted chitinase"
-        },
-        {
-          "label": "B",
-          "text": "Collagen, broken down by secreted collagenase"
-        },
-        {
-          "label": "C",
-          "text": "Glycogen, broken down by secreted amylase"
-        },
-        {
-          "label": "D",
-          "text": "Keratin, broken down by secreted keratinase"
-        },
-        {
-          "label": "E",
-          "text": "Sebum lipids, broken down by secreted lipase"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Dermatophytes feed on keratin using secreted keratinase.",
-        "whyCorrect": "Dermatophytes colonize keratinized tissues (skin, hair, and nails). Keratin is a structural protein of those tissues, and dermatophytes secrete keratinase to degrade keratin and use it as an energy source. This is why they stay confined to keratinized structures rather than invading deeper.",
-        "whyWrongByChoice": {
-          "A": "Chitin is a component of the fungal cell wall itself, the target of calcofluor white stain, not a host nutrient.",
-          "B": "Collagen is a dermal protein; dermatophytes do not penetrate into the dermis and do not feed on collagen.",
-          "C": "Glycogen is the fungal cell-wall carbohydrate that PAS stain binds; it is not the nutrient dermatophytes harvest from the host.",
-          "E": "Lipids are the preferred energy source of Malassezia spp., which is precisely why Malassezia is not classified as a dermatophyte."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "dermatophytes",
-        "keratinase"
-      ],
-      "topicId": "fungal-skin-infections",
-      "topicName": "Fungal Skin Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi47-002",
-      "stem": "A 26-year-old woman has an itchy, scaly annular rash on her trunk. There is no pus, no fluctuance, and no deep swelling. The infection is confined to the layer of dead, keratinized cells that shields the living epidermis from the environment. Which layer is involved?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Papillary dermis"
-        },
-        {
-          "label": "B",
-          "text": "Reticular dermis"
-        },
-        {
-          "label": "C",
-          "text": "Stratum basale"
-        },
-        {
-          "label": "D",
-          "text": "Stratum corneum"
-        },
-        {
-          "label": "E",
-          "text": "Stratum spinosum"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Dermatophyte infections are limited to the stratum corneum, the outermost keratinized layer.",
-        "whyCorrect": "The stratum corneum is made of dead, keratinized cells and protects healthy cells from the external environment. Dermatophytes impact only this outermost layer, which is why their infections are itchy and scaly rather than purulent or swollen the way deeper bacterial infections are.",
-        "whyWrongByChoice": {
-          "A": "Dermatophytes do not penetrate into the dermis; dermal involvement would suggest a different organism such as S. schenckii.",
-          "B": "The reticular dermis is deeper still and is unaffected in superficial dermatophyte infection.",
-          "C": "The stratum basale is the deepest, actively dividing epidermal layer and is not colonized by dermatophytes.",
-          "E": "The stratum spinosum lies deep to the granulosum and lucidum and contains living, non-keratinized cells."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "dermatophytes",
-        "skin anatomy"
-      ],
-      "topicId": "fungal-skin-infections",
-      "topicName": "Fungal Skin Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi47-003",
-      "stem": "A dermatologist wants to name the one dermatophyte genus that routinely causes disease in all three keratinized sites: skin, hair, and nails. Which genus fits that description?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Epidermophyton spp."
-        },
-        {
-          "label": "B",
-          "text": "Malassezia spp."
-        },
-        {
-          "label": "C",
-          "text": "Microsporum spp."
-        },
-        {
-          "label": "D",
-          "text": "Sporothrix schenckii"
-        },
-        {
-          "label": "E",
-          "text": "Trichophyton spp."
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Trichophyton spp. cause skin, hair, and nail infections.",
-        "whyCorrect": "Of the three dermatophyte genera, Trichophyton spp. are the ones described as causing skin, hair, and nail infections. This broad tissue range is why Trichophyton species appear as common causes of tinea corporis, cruris, pedis, barbae, capitis, and unguium.",
-        "whyWrongByChoice": {
-          "A": "Epidermophyton spp. cause skin and nail infections but not hair infections.",
-          "B": "Malassezia spp. are not dermatophytes at all; they use lipids and cause pityriasis versicolor.",
-          "C": "Microsporum spp. cause skin and hair infections and only rarely cause nail infections.",
-          "D": "Sporothrix schenckii is a dimorphic fungus causing subcutaneous, lymphocutaneous disease, not a dermatophyte."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "dermatophytes",
-        "taxonomy"
-      ],
-      "topicId": "fungal-skin-infections",
-      "topicName": "Fungal Skin Infections",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi47-004",
-      "stem": "A 42-year-old man has had recurrent tinea cruris and thickened, discolored toenails for years, but has never had scalp or beard involvement. Which dermatophyte genus characteristically infects skin and nails while sparing hair?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Epidermophyton spp."
-        },
-        {
-          "label": "B",
-          "text": "Malassezia spp."
-        },
-        {
-          "label": "C",
-          "text": "Microsporum spp."
-        },
-        {
-          "label": "D",
-          "text": "Sporothrix schenckii"
-        },
-        {
-          "label": "E",
-          "text": "Trichophyton spp."
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "summary": "Epidermophyton spp. infect skin and nails, not hair.",
-        "whyCorrect": "Epidermophyton spp. are listed as causing skin and nail infections only. Epidermophyton floccosum is among the most common causes of tinea cruris, tinea pedis, tinea corporis, and tinea unguium, but it does not figure among causes of the hair-bearing tineas.",
-        "whyWrongByChoice": {
-          "B": "Malassezia spp. are lipid-dependent yeasts causing pityriasis versicolor, not nail disease.",
-          "C": "Microsporum spp. infect skin and hair and only rarely nails, the opposite of this pattern.",
-          "D": "Sporothrix schenckii causes ulcerating nodules along lymphatics after skin puncture, not tinea.",
-          "E": "Trichophyton spp. infect skin, hair, and nails, so hair-bearing sites would not be spared."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Epidermophyton",
-        "taxonomy"
-      ],
-      "topicId": "fungal-skin-infections",
-      "topicName": "Fungal Skin Infections",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi47-005",
-      "stem": "A microbiology instructor asks which dermatophyte genus is described as causing skin and hair infections while only rarely infecting nails. Which of the following is correct?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Epidermophyton spp., which infect skin and nails"
-        },
-        {
-          "label": "B",
-          "text": "Malassezia spp., which infect sebum-rich skin"
-        },
-        {
-          "label": "C",
-          "text": "Microsporum spp., which infect skin and hair"
-        },
-        {
-          "label": "D",
-          "text": "Sporothrix schenckii, which infects lymphatics"
-        },
-        {
-          "label": "E",
-          "text": "Trichophyton spp., which infect skin, hair, nails"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Microsporum spp. cause skin and hair infections and rarely nail infections.",
-        "whyCorrect": "Microsporum spp. are described as causing skin and hair infections, rarely causing nail infections. This matches their clinical profile: Microsporum canis is a frequent cause of tinea capitis and of tinea corporis among pet owners, but it is not on the list of common onychomycosis pathogens.",
-        "whyWrongByChoice": {
-          "A": "Epidermophyton spp. spare hair entirely, so they do not match a skin-and-hair pattern.",
-          "B": "Malassezia spp. are not dermatophytes and cause pityriasis versicolor on sebum-rich skin.",
-          "D": "Sporothrix schenckii is not a dermatophyte and spreads along lymphatic channels after inoculation.",
-          "E": "Trichophyton spp. routinely infect nails as well, so nail infection is not rare for them."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Microsporum",
-        "taxonomy"
-      ],
-      "topicId": "fungal-skin-infections",
-      "topicName": "Fungal Skin Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi47-006",
-      "stem": "A 19-year-old has an expanding lesion on the shoulder with an inflamed, red, scaly advancing border and skin in the center that looks nearly normal. Which mechanism best explains this ring-shaped appearance?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Keratinase is secreted only at the leading edge and never within the older central skin"
-        },
-        {
-          "label": "B",
-          "text": "Neutrophilic pus accumulates centrally and lifts the infected scale off the skin surface"
-        },
-        {
-          "label": "C",
-          "text": "Scratching mechanically strips the infected stratum corneum away from the lesion center"
-        },
-        {
-          "label": "D",
-          "text": "The fungus exhausts available keratin centrally and then migrates outward to fresh tissue"
-        },
-        {
-          "label": "E",
-          "text": "The immune response partially clears the center while the fungus keeps spreading outward"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Central clearing results from the immune system clearing the center while the infection spreads peripherally.",
-        "whyCorrect": "As a tinea lesion spreads, the immune system fights the infection and partially clears it in the center while the infection continues to spread outward. The result is centralized clearing with an inflamed, red, scaly advancing border, which is what gives tinea lesions their ring appearance.",
-        "whyWrongByChoice": {
-          "A": "Keratinase secretion is how dermatophytes feed throughout the lesion; it is not restricted to the border.",
-          "B": "Dermatophyte infections are characteristically non-purulent; pus suggests bacterial co-infection instead.",
-          "C": "Scratching causes breaks in the skin that admit bacteria; it does not create the ring morphology.",
-          "D": "Keratin is not depleted; the stratum corneum is continuously renewed and there is no described nutrient-exhaustion mechanism."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "tinea corporis",
-        "central clearing"
-      ],
-      "topicId": "fungal-skin-infections",
-      "topicName": "Fungal Skin Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi47-007",
-      "stem": "A 21-year-old collegiate wrestler has an itchy, red, scaly eruption with an advancing border involving the groin, inner thighs, and scrotum. Which tinea infection does this describe?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Tinea barbae"
-        },
-        {
-          "label": "B",
-          "text": "Tinea corporis"
-        },
-        {
-          "label": "C",
-          "text": "Tinea cruris"
-        },
-        {
-          "label": "D",
-          "text": "Tinea manuum"
-        },
-        {
-          "label": "E",
-          "text": "Tinea pedis"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Tinea cruris is jock itch, the dermatophyte infection of the groin.",
-        "whyCorrect": "Tinea cruris (jock itch) affects the groin and surrounding regions and can involve the thighs, buttocks, and scrotum. It is common in athletes because the thighs rub together during exercise and cause skin damage, increasing the likelihood of infection; tight-fitting clothing contributes for the same reason.",
-        "whyWrongByChoice": {
-          "A": "Tinea barbae affects the beard area of the face.",
-          "B": "Tinea corporis is ringworm of the body; it can occur near folds but is not the groin-specific name.",
-          "D": "Tinea manuum is infection of the hands.",
-          "E": "Tinea pedis is athlete's foot, affecting the feet, typically starting between the toes."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "tinea cruris",
-        "nomenclature"
-      ],
-      "topicId": "fungal-skin-infections",
-      "topicName": "Fungal Skin Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi47-008",
-      "stem": "A 60-year-old woman has thick, discolored, brittle toenails, and the junction between the nail and the surrounding skin has become disconnected. This infection is also known as onychomycosis. What is the corresponding tinea name?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Tinea barbae"
-        },
-        {
-          "label": "B",
-          "text": "Tinea capitis"
-        },
-        {
-          "label": "C",
-          "text": "Tinea corporis"
-        },
-        {
-          "label": "D",
-          "text": "Tinea manuum"
-        },
-        {
-          "label": "E",
-          "text": "Tinea unguium"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Tinea unguium is nail infection, also called onychomycosis.",
-        "whyCorrect": "Tinea unguium is the dermatophyte infection of the nails, also called onychomycosis. It is characterized by thick, discolored nails that may become brittle and break off, and the intersection between the nail and surrounding skin may become disconnected.",
-        "whyWrongByChoice": {
-          "A": "Tinea barbae affects the beard area.",
-          "B": "Tinea capitis is scalp infection, most common in children.",
-          "C": "Tinea corporis is ringworm of the body.",
-          "D": "Tinea manuum is infection of the hands, not of the nail plate itself."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "tinea unguium",
-        "onychomycosis"
-      ],
-      "topicId": "fungal-skin-infections",
-      "topicName": "Fungal Skin Infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi47-009",
-      "stem": "A 6-year-old boy has an inflamed, scaly scalp patch with irregular, patchy hair loss. On close inspection the hairs in the affected area are short and stubby and appear as black dots at the scalp surface. Which mechanism explains this finding?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Comedones form as excess sebum plugs the openings of the hair follicles"
-        },
-        {
-          "label": "B",
-          "text": "Hemorrhage into the hair follicles is caused by vigorous, repeated scratching"
-        },
-        {
-          "label": "C",
-          "text": "Melanin granules are deposited into the follicular openings by the fungus"
-        },
-        {
-          "label": "D",
-          "text": "Pigmented fungal colonies grow outward on the surface of the scalp skin"
-        },
-        {
-          "label": "E",
-          "text": "The fungus infects the hair, making it brittle so it breaks before growing out"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Black dots in tinea capitis are hairs made brittle by fungal invasion that break off at the scalp.",
-        "whyCorrect": "In tinea capitis, the fungus infects the hair itself, making it brittle so that it breaks off before it can grow out. The residual short, stubby hairs appear as black dots. The associated hair loss is irregular and patchy and is temporary with prompt treatment.",
-        "whyWrongByChoice": {
-          "A": "Sebum plugging produces comedones, which is a feature of acne rather than dermatophyte infection.",
-          "B": "Scratching can break the skin and admit bacteria but does not produce the black-dot hair pattern.",
-          "C": "There is no described fungal deposition of melanin into follicles in tinea capitis.",
-          "D": "The appearance comes from broken hair shafts, not surface colonies of pigmented fungus."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "tinea capitis",
-        "black dots"
-      ],
-      "topicId": "fungal-skin-infections",
-      "topicName": "Fungal Skin Infections",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi47-010",
-      "stem": "A 4-year-old boy has scaly scalp patches with central clearing, an advancing red border, and broken-off hairs. He sleeps with the family dog. A Wood's lamp examination is positive, and a KOH preparation with stain shows microconidia and rough-walled, spindle-shaped macroconidia. Which organism is most likely responsible?",
+      "id": "mi88-001",
+      "stem": "A 6-year-old girl has had an itchy scalp for 2 weeks. Her family adopted a kitten last month. Examination shows several round, scaly patches with an inflamed border and short, broken hairs. Under ultraviolet illumination the affected hairs glow. Which of the following is the most likely cause?",
       "choices": [
         {
           "label": "A",
@@ -437,7 +20,7 @@
         },
         {
           "label": "D",
-          "text": "Trichophyton rubrum"
+          "text": "Sporothrix schenckii"
         },
         {
           "label": "E",
@@ -446,30 +29,313 @@
       ],
       "correctAnswer": "C",
       "explanation": {
-        "summary": "A pet-associated, Wood's-lamp-positive tinea capitis with spindle-shaped macroconidia is Microsporum canis.",
-        "whyCorrect": "Microsporum canis is the dermatophyte that commonly comes from pets, it fluoresces under a Wood's lamp, and Microsporum spp. show rough-walled, spindle-shaped macroconidia with microconidia present. Scalp infections are most frequently caused by Trichophyton and Microsporum species, and tinea capitis is most common in children.",
+        "summary": "Tinea capitis in a child with a new pet and Wood's lamp fluorescence points to Microsporum canis.",
+        "whyCorrect": "Tinea capitis is most often caused by Trichophyton and Microsporum species, and Microsporum canis is the dermatophyte that commonly comes from pets. M. canis fluoresces under a Wood's lamp, which fits the glowing hairs here.",
         "whyWrongByChoice": {
-          "A": "Epidermophyton produces smooth, club-shaped macroconidia with no microconidia, and it does not infect hair.",
-          "B": "Malassezia globosa causes pityriasis versicolor and shows yeast with short hyphae, not macroconidia.",
-          "D": "Trichophyton spp. show cigar-shaped macroconidia with spiraled hyphae, not spindle-shaped macroconidia.",
-          "E": "Trichophyton verrucosum is acquired from livestock and is the usual cause of tinea barbae in farmers."
+          "A": "Epidermophyton causes skin and nail infections, not hair infections, and is not the dermatophyte linked to pets.",
+          "B": "Malassezia causes pityriasis versicolor, hypo- or hyperpigmented scaly patches on the trunk, not patchy hair loss.",
+          "D": "Sporothrix is inoculated through puncture wounds from decaying plant material and spreads along lymphatics.",
+          "E": "T. verrucosum comes from livestock and is the usual cause of tinea barbae in farmers."
         }
       },
-      "difficulty": "medium",
+      "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "Microsporum canis",
-        "Wood's lamp",
-        "tinea capitis"
+        "dermatophytes",
+        "tinea capitis",
+        "woods lamp"
       ],
-      "topicId": "fungal-skin-infections",
+      "topicId": "fungal-skin-infections-2026",
       "topicName": "Fungal Skin Infections",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi47-011",
-      "stem": "A 45-year-old dairy farmer has itchy, red, crusted lesions in his beard area with patchy loss of beard hair. He handles cattle daily and has no rodent exposure. Which organism is the most likely cause?",
+      "id": "mi88-002",
+      "stem": "Dermatophytes colonize the stratum corneum, hair and nails but do not penetrate deeper tissue. They secrete an enzyme that degrades the main structural protein of these tissues and use the breakdown products as an energy source. Which enzyme is this?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Collagenase"
+        },
+        {
+          "label": "B",
+          "text": "Hyaluronidase"
+        },
+        {
+          "label": "C",
+          "text": "Keratinase"
+        },
+        {
+          "label": "D",
+          "text": "Lipase"
+        },
+        {
+          "label": "E",
+          "text": "Phospholipase"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Dermatophytes feed on keratin by secreting keratinase.",
+        "whyCorrect": "Dermatophytes secrete keratinase to degrade keratin, the structural protein of skin, hair and nails, and use it as an energy source. This restricts them to keratinized tissue.",
+        "whyWrongByChoice": {
+          "A": "Collagen is a dermal protein; dermatophytes stay in the outermost keratinized layer and use keratin, not collagen.",
+          "B": "Hyaluronidase degrades ground substance; it is not the enzyme the lecture assigns to dermatophytes.",
+          "D": "Lipid use is the hallmark of Malassezia spp., which is why they are not classified as dermatophytes.",
+          "E": "Phospholipase is not the enzyme dermatophytes use to feed on skin, hair and nails."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "dermatophytes",
+        "keratinase"
+      ],
+      "topicId": "fungal-skin-infections-2026",
+      "topicName": "Fungal Skin Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi88-003",
+      "stem": "A 24-year-old woman notices mildly itchy, finely scaly patches over her upper back and shoulders a week after a beach vacation where she got a deep tan. Some patches are lighter and some darker than the surrounding skin. A skin scraping is treated with potassium hydroxide and stained. Which of the following is most likely seen on microscopy?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cigar-shaped macroconidia with spiral hyphae"
+        },
+        {
+          "label": "B",
+          "text": "Cigar-shaped yeast cells within giant cells"
+        },
+        {
+          "label": "C",
+          "text": "Rough-walled spindle-shaped macroconidia"
+        },
+        {
+          "label": "D",
+          "text": "Round yeast cells mixed with short hyphae"
+        },
+        {
+          "label": "E",
+          "text": "Smooth club-shaped macroconidia in clusters"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Pityriasis versicolor (Malassezia) shows yeast plus short hyphae: spaghetti and meatballs.",
+        "whyCorrect": "Sun damage plus heat-driven sebum production after tanning promotes Malassezia growth and pityriasis versicolor. KOH with stain shows clustered yeast cells and short hyphae, the classic spaghetti and meatballs appearance.",
+        "whyWrongByChoice": {
+          "A": "These are Trichophyton features; dermatophytes do not cause hypo- and hyperpigmented patches.",
+          "B": "Cigar-shaped yeast in granulomas is Sporothrix schenckii, which causes nodular lymphocutaneous disease after a puncture.",
+          "C": "These are Microsporum features; Microsporum causes skin and hair tinea, not pityriasis versicolor.",
+          "E": "These are Epidermophyton features; Epidermophyton is a dermatophyte that does not cause pityriasis versicolor."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "malassezia",
+        "pityriasis versicolor",
+        "microscopy"
+      ],
+      "topicId": "fungal-skin-infections-2026",
+      "topicName": "Fungal Skin Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi88-004",
+      "stem": "A 52-year-old landscaper pricked his finger on a thorn while spreading mulch. Weeks later a red papule at the site has become an ulcerated nodule, and a line of firm nodules extends up his forearm. The causative organism is grown from a biopsy at 25°C and at 37°C. Which pair of growth forms is expected?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Mold at 25°C and yeast at 37°C"
+        },
+        {
+          "label": "B",
+          "text": "Mold at both 25°C and 37°C"
+        },
+        {
+          "label": "C",
+          "text": "Spherule at 25°C and mold at 37°C"
+        },
+        {
+          "label": "D",
+          "text": "Yeast at 25°C and mold at 37°C"
+        },
+        {
+          "label": "E",
+          "text": "Yeast at both 25°C and 37°C"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Sporothrix schenckii: mold in the cold, yeast in the heat.",
+        "whyCorrect": "Sporothrix schenckii is thermally dimorphic: a mold in the cold (25°C, environment) and a yeast in the heat (37°C, patient samples). In tissue it appears as cigar-shaped yeast.",
+        "whyWrongByChoice": {
+          "B": "A mold-only life form describes the dermatophytes, which are not dimorphic; this organism is thermally dimorphic.",
+          "C": "This organism is a mold in the cold and a yeast in the heat; spherules are not part of its description.",
+          "D": "This reverses the dimorphism: the organism is a mold in the cold environment and a yeast at body temperature.",
+          "E": "Malassezia lives on skin as a commensal yeast; this organism forms a mold at environmental temperature."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "sporothrix",
+        "dimorphism"
+      ],
+      "topicId": "fungal-skin-infections-2026",
+      "topicName": "Fungal Skin Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi88-005",
+      "stem": "A culture from a 30-year-old man's groin rash grows a mold with smooth, club-shaped macroconidia arranged in clusters of 2-3 and no microconidia. Infection of which of the following sites is NOT typical for this genus?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Groin skin"
+        },
+        {
+          "label": "B",
+          "text": "Hair"
+        },
+        {
+          "label": "C",
+          "text": "Interdigital toe web"
+        },
+        {
+          "label": "D",
+          "text": "Toenails"
+        },
+        {
+          "label": "E",
+          "text": "Trunk skin"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Epidermophyton: smooth club-shaped macroconidia, no microconidia; skin and nails, not hair.",
+        "whyCorrect": "Smooth, club-shaped (beaver-tail) macroconidia with no microconidia identify Epidermophyton. Epidermophyton causes skin and nail infections; it is Trichophyton and Microsporum that infect hair.",
+        "whyWrongByChoice": {
+          "A": "This genus (Epidermophyton) causes skin infections, including tinea cruris, so groin involvement is typical.",
+          "C": "Epidermophyton floccosum is a common cause of tinea pedis, which starts between the toes.",
+          "D": "Epidermophyton causes nail infections and is a common cause of tinea unguium.",
+          "E": "Epidermophyton floccosum is a common cause of tinea corporis on the body."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "epidermophyton",
+        "conidia",
+        "dermatophytes"
+      ],
+      "topicId": "fungal-skin-infections-2026",
+      "topicName": "Fungal Skin Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi88-006",
+      "stem": "A scraping from a scaly toenail is placed on a slide with potassium hydroxide before microscopy. What does this reagent contribute to the examination?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It binds chitin and fluoresces under UV light"
+        },
+        {
+          "label": "B",
+          "text": "It forms a black precipitate on cell walls"
+        },
+        {
+          "label": "C",
+          "text": "It inhibits bacteria by lowering the pH"
+        },
+        {
+          "label": "D",
+          "text": "It removes host debris without adding color"
+        },
+        {
+          "label": "E",
+          "text": "It turns fungal cell walls a magenta color"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "KOH dissolves keratin and cell debris but adds no color, so a stain usually follows.",
+        "whyCorrect": "KOH is not a stain: it dissolves keratin and cellular material so fungal elements are easier to see. Because it adds no color, it is usually followed by a stain such as PAS, GMS or calcofluor white.",
+        "whyWrongByChoice": {
+          "A": "Binding chitin and fluorescing under UV light describes calcofluor white, a stain applied after KOH.",
+          "B": "A black precipitate from silver reduction describes Gomori methenamine silver stain.",
+          "C": "Low pH inhibiting bacteria is the selective principle of Sabouraud agar, not KOH.",
+          "E": "Magenta fungal walls describe periodic acid-Schiff stain, which is applied after KOH."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "koh prep",
+        "lab diagnosis"
+      ],
+      "topicId": "fungal-skin-infections-2026",
+      "topicName": "Fungal Skin Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi88-007",
+      "stem": "A nail scraping is inoculated onto Sabouraud dextrose agar to identify a dermatophyte before months of oral therapy. Which property of this medium allows fungi to grow while suppressing contaminating bacteria?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A high sodium chloride content"
+        },
+        {
+          "label": "B",
+          "text": "Added bile salts and crystal violet"
+        },
+        {
+          "label": "C",
+          "text": "An acidic pH near 5.6"
+        },
+        {
+          "label": "D",
+          "text": "An alkaline pH near 8.5"
+        },
+        {
+          "label": "E",
+          "text": "Incubation without any oxygen"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Sabouraud agar selects for fungi with an acidic pH (about 5.6).",
+        "whyCorrect": "Sabouraud dextrose agar is the most commonly used fungal medium. It is selective because of its low pH, around 5.6, and this acidic environment inhibits bacterial growth.",
+        "whyWrongByChoice": {
+          "A": "High salt is not the selective feature the lecture gives for Sabouraud agar; its acidity is.",
+          "B": "Bile salts and crystal violet are not the selective principle of Sabouraud agar.",
+          "D": "Sabouraud agar is acidic, not alkaline; its low pH inhibits bacteria.",
+          "E": "Anaerobic incubation is not how Sabouraud agar selects for fungi."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "sabouraud agar",
+        "culture"
+      ],
+      "topicId": "fungal-skin-infections-2026",
+      "topicName": "Fungal Skin Infections",
+      "tier": "core"
+    },
+    {
+      "id": "mi88-008",
+      "stem": "A 45-year-old dairy farmer develops itchy, crusted red lesions with patchy hair loss in his beard area. Several calves on his farm have similar scaly patches. Which of the following is the most likely cause?",
       "choices": [
         {
           "label": "A",
@@ -494,75 +360,218 @@
       ],
       "correctAnswer": "E",
       "explanation": {
-        "summary": "Trichophyton verrucosum causes livestock-associated tinea barbae.",
-        "whyCorrect": "Trichophyton verrucosum causes infections in livestock, and in farmers and others who work with livestock it is the most common cause of tinea barbae. Tinea barbae presents with itchy, red, crusted lesions of the beard area and, like tinea capitis, can cause hair loss in the affected area.",
+        "summary": "Tinea barbae in a farmer with infected cattle: Trichophyton verrucosum.",
+        "whyCorrect": "Tinea barbae is most commonly caused by T. verrucosum, T. rubrum and T. mentagrophytes, usually after contact with infected animals. T. verrucosum infects livestock and is the most common cause in farmers.",
         "whyWrongByChoice": {
-          "A": "Epidermophyton floccosum does not infect hair and so is not a cause of tinea barbae.",
-          "B": "Malassezia furfur is a lipid-dependent yeast causing pityriasis versicolor, not beard infection.",
-          "C": "Microsporum canis is the pet-associated dermatophyte, typically from dogs and cats rather than cattle.",
-          "D": "Trichophyton mentagrophytes is shed by rodents and is more common in urban environments."
+          "A": "Epidermophyton does not infect hair and is not the livestock-associated cause of tinea barbae.",
+          "B": "Malassezia causes pityriasis versicolor with pigment change, not crusted lesions with hair loss in the beard.",
+          "C": "M. canis is the dermatophyte that commonly comes from pets such as cats and dogs, not livestock.",
+          "D": "T. mentagrophytes is shed by rodents and is the more common cause of tinea barbae in urban settings."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
         "tinea barbae",
-        "Trichophyton verrucosum",
+        "trichophyton",
         "zoonotic"
       ],
-      "topicId": "fungal-skin-infections",
+      "topicId": "fungal-skin-infections-2026",
       "topicName": "Fungal Skin Infections",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi47-012",
-      "stem": "A 25-year-old man has itchy, macerated, scaly skin between his fourth and fifth toes. Which clinical form of tinea pedis is this, and how common is it relative to the others?",
+      "id": "mi88-009",
+      "stem": "A 70-year-old man has thick, discolored, brittle toenails that have not improved after several months of a topical antifungal cream. Which statement best guides management?",
       "choices": [
         {
           "label": "A",
-          "text": "Interdigital (toe web) form, the least common form"
+          "text": "Nail infection often needs prolonged oral therapy"
         },
         {
           "label": "B",
-          "text": "Interdigital (toe web) form, the most common form"
+          "text": "Nail infection reflects a deep bacterial abscess"
         },
         {
           "label": "C",
-          "text": "Moccasin (chronic hyperkeratotic) form, the most common form"
+          "text": "Nail infection resolves once the shoes are changed"
         },
         {
           "label": "D",
-          "text": "Ulcerative form, the most common form"
+          "text": "Nail infection responds best to a longer topical course"
         },
         {
           "label": "E",
-          "text": "Vesiculobullous form, the most common form"
+          "text": "Nail infection usually clears without any treatment"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "A",
       "explanation": {
-        "summary": "The interdigital (toe web) form is the most common presentation of tinea pedis.",
-        "whyCorrect": "Tinea pedis typically starts between the toes and extends outward. The interdigital, or toe web, form is listed as the most common presentation, predominantly involving the skin between the toes.",
+        "summary": "Onychomycosis resists topical therapy and may need prolonged oral antifungals.",
+        "whyCorrect": "Tinea unguium is resistant to topical treatment and may require prolonged oral antifungal therapy, which carries more severe side effects. This is why stopping tinea pedis before it reaches the nails is preferred.",
         "whyWrongByChoice": {
-          "A": "The site is correctly identified but the frequency is wrong; the interdigital form is the most common.",
-          "C": "The moccasin form is a recognized presentation but is not the most common one.",
-          "D": "Ulceration is a rare complication of tinea pedis, mostly in immunocompromised and diabetic patients.",
-          "E": "The vesiculobullous form produces painful, itchy blisters and is not the most common form."
+          "B": "Thick, discolored nails reflect tinea unguium, a dermatophyte infection, not a bacterial abscess.",
+          "C": "Hygiene helps prevent spread, but established nail infection usually needs prolonged oral antifungals.",
+          "D": "Nail infections are resistant to topical treatment, so extending the cream is unlikely to help.",
+          "E": "Untreated tinea infections spread; prompt treatment is emphasized to stop spread."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "tinea pedis",
-        "interdigital"
+        "tinea unguium",
+        "treatment"
       ],
-      "topicId": "fungal-skin-infections",
+      "topicId": "fungal-skin-infections-2026",
+      "topicName": "Fungal Skin Infections",
+      "tier": "core"
+    },
+    {
+      "id": "mi88-010",
+      "stem": "A 35-year-old woman has an itchy, ring-shaped, scaly plaque with central clearing on her forearm. Her cat has patchy fur loss. Ultraviolet examination of her lesion shows no fluorescence. Which is the best interpretation of this result?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It does not exclude a dermatophyte infection"
+        },
+        {
+          "label": "B",
+          "text": "It excludes Microsporum canis as a cause"
+        },
+        {
+          "label": "C",
+          "text": "It indicates a Malassezia infection instead"
+        },
+        {
+          "label": "D",
+          "text": "It indicates the cat is not the source"
+        },
+        {
+          "label": "E",
+          "text": "It rules out any fungal infection of the skin"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "A negative Wood's lamp cannot rule out dermatophyte infection.",
+        "whyCorrect": "Fluorescence under a Wood's lamp can support a suspected fungal infection, but not all dermatophytes fluoresce. A negative test therefore cannot rule out a dermatophyte infection.",
+        "whyWrongByChoice": {
+          "B": "Not every dermatophyte fluoresces, and the lecture states that a negative Wood's lamp test cannot rule out fungal infection.",
+          "C": "A negative lamp result does not point to Malassezia; the ring-shaped plaque with central clearing is tinea corporis.",
+          "D": "A negative lamp result on the patient says nothing definitive about the pet as a source.",
+          "E": "Some dermatophytes do not fluoresce under UV light, so a negative test cannot rule out fungal infection."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "woods lamp",
+        "tinea corporis",
+        "lab diagnosis"
+      ],
+      "topicId": "fungal-skin-infections-2026",
+      "topicName": "Fungal Skin Infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi88-011",
+      "stem": "A 58-year-old man with diabetes has had itchy, scaly skin between his toes for months. Over 3 days the foot has become swollen, warm and tender, with purulent drainage from a fissure between the toes. Which of the following best explains the new findings?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Conversion of the dermatophyte to a yeast form"
+        },
+        {
+          "label": "B",
+          "text": "Dermatophyte invasion of muscle and bone"
+        },
+        {
+          "label": "C",
+          "text": "Lymphatic spread of Sporothrix schenckii"
+        },
+        {
+          "label": "D",
+          "text": "Progression to the moccasin form of tinea pedis"
+        },
+        {
+          "label": "E",
+          "text": "Secondary infection with Staphylococcus aureus"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Pus and deep swelling on top of tinea suggest bacterial co-infection (S. aureus or S. pyogenes).",
+        "whyCorrect": "Dermatophyte infections rarely produce pus or deep swelling. When these occur, a bacterial co-infection such as S. aureus or S. pyogenes is likely, entering through breaks from the fungus and scratching; diabetic and immunocompromised patients are most at risk.",
+        "whyWrongByChoice": {
+          "A": "Dermatophytes are not dimorphic; they exist only as molds and do not convert to yeast.",
+          "B": "Dermatophytes stay in keratinized tissue; pus and deep swelling suggest a bacterial co-infection.",
+          "C": "Sporothrix follows a puncture with plant material and produces a chain of nodules, not interdigital pus.",
+          "D": "The moccasin form is thick, dry, scaly skin, not pus with deep swelling."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "tinea pedis",
+        "secondary infection",
+        "diabetes"
+      ],
+      "topicId": "fungal-skin-infections-2026",
+      "topicName": "Fungal Skin Infections",
+      "tier": "core"
+    },
+    {
+      "id": "mi88-012",
+      "stem": "A 39-year-old man with advanced HIV/AIDS presents with cough and fever followed by lesions in multiple organs. Biopsy shows granulomas with cigar-shaped yeast, some surrounded by star-shaped material. He has no skin wounds. How did he most likely acquire this infection?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Autoinoculation from a nail infection"
+        },
+        {
+          "label": "B",
+          "text": "Contact with a pet shedding fur and skin"
+        },
+        {
+          "label": "C",
+          "text": "Inhaling spores from the environment"
+        },
+        {
+          "label": "D",
+          "text": "Overgrowth of commensal skin yeast"
+        },
+        {
+          "label": "E",
+          "text": "Sharing combs, brushes and hats"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Pulmonary and disseminated sporotrichosis follows spore inhalation, mainly in advanced immunodeficiency.",
+        "whyCorrect": "Cigar-shaped yeast with asteroid bodies in granulomas indicate sporotrichosis. Without a puncture wound, the rare pulmonary and disseminated form follows inhalation of spores, particularly in advanced immunodeficiency such as HIV/AIDS.",
+        "whyWrongByChoice": {
+          "A": "Autoinoculation spreads dermatophytes between body sites; this organism is a thermally dimorphic fungus, not a dermatophyte.",
+          "B": "Pet contact transmits dermatophytes such as Microsporum canis, not Sporothrix.",
+          "D": "Commensal yeast overgrowth describes Malassezia, which causes superficial pityriasis versicolor.",
+          "E": "Shared grooming items spread tinea capitis, not disseminated sporotrichosis."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "sporothrix",
+        "hiv",
+        "dissemination"
+      ],
+      "topicId": "fungal-skin-infections-2026",
       "topicName": "Fungal Skin Infections",
       "tier": "core"
     },
     {
       "id": "mipic-169",
-      "topicId": "fungal-skin-infections",
+      "topicId": "fungal-skin-infections-2026",
       "topicName": "Fungal Skin Infections",
       "stem": "A 9-year-old has the itchy skin lesion shown on her arm, which has slowly enlarged over 3 weeks. Which condition is it most consistent with?",
       "choices": [
@@ -609,7 +618,7 @@
     },
     {
       "id": "mipic-178",
-      "topicId": "fungal-skin-infections",
+      "topicId": "fungal-skin-infections-2026",
       "topicName": "Fungal Skin Infections",
       "stem": "A 62-year-old has had the toenail changes shown for several years. Which condition is most consistent with these findings?",
       "choices": [
@@ -656,7 +665,7 @@
     },
     {
       "id": "mipic-180",
-      "topicId": "fungal-skin-infections",
+      "topicId": "fungal-skin-infections-2026",
       "topicName": "Fungal Skin Infections",
       "stem": "A 20-year-old notices the skin changes shown on his back after a summer outdoors. What is the diagnosis?",
       "choices": [
@@ -703,7 +712,7 @@
     },
     {
       "id": "mipic-181",
-      "topicId": "fungal-skin-infections",
+      "topicId": "fungal-skin-infections-2026",
       "topicName": "Fungal Skin Infections",
       "stem": "A gardener develops the lesions shown on her arm over several weeks, starting at the hand. Which infection produces this pattern?",
       "choices": [
@@ -749,20 +758,20 @@
       "source": "micro-picqbank"
     },
     {
-      "id": "mi48-001",
-      "stem": "A 32-year-old man has a 1-week history of diarrhea, bloating, and excessive gas. He describes his stools as very foul-smelling, greasy, and floating. The week before symptoms began he went on a camping trip, slept outside, and drank unfiltered stream water. He is otherwise healthy. Microscopic examination of the stool shows rapidly motile single-celled organisms that have two nuclei and flagella. Which of the following is the most likely causal organism?",
+      "id": "mi89-001",
+      "stem": "A 3-year-old boy who attends a busy daycare has had 10 days of bloating, gas and loose, foul-smelling, greasy stools that float. Several classmates are ill. Stool microscopy shows rapidly moving single-celled organisms with two nuclei and flagella. Which organism is most likely?",
       "choices": [
         {
           "label": "A",
-          "text": "Balantidium coli"
+          "text": "Ascaris spp."
         },
         {
           "label": "B",
-          "text": "Giardia lamblia"
+          "text": "Balantidium coli"
         },
         {
           "label": "C",
-          "text": "Leishmania spp."
+          "text": "Giardia lamblia"
         },
         {
           "label": "D",
@@ -770,112 +779,160 @@
         },
         {
           "label": "E",
-          "text": "Trypanosome spp."
+          "text": "Toxoplasma gondii"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": {
-        "summary": "Greasy, foul-smelling stools after drinking untreated surface water, with binucleate flagellated protozoa in stool, indicate giardiasis.",
-        "whyCorrect": "Giardia lamblia is a flagellate protozoan whose organisms show two nuclei and flagella, exactly as described on stool microscopy. G. lamblia survives in the environment for months, so campers and people who drink unfiltered outdoor water are at risk in addition to person-to-person fecal-oral spread. Beyond generic gastrointestinal symptoms, giardiasis characteristically produces smelly, greasy, fatty stools.",
+        "summary": "Binucleate flagellate plus greasy, foul-smelling stools = Giardia lamblia.",
+        "whyCorrect": "Giardia lamblia is a flagellate with two nuclei that causes smelly, greasy, fatty stools. It spreads person-to-person by the fecal-oral route and moves rapidly through densely populated settings such as daycares.",
         "whyWrongByChoice": {
-          "A": "Balantidium coli is a ciliate whose surface is covered by cilia rather than a few flagella, and it has no binucleate appearance.",
-          "C": "Leishmania spp. are flagellates, but they are not acquired by drinking contaminated water and do not produce fatty stools.",
-          "D": "Naegleria fowleri is an amoeba that moves by pseudopods and causes a brain infection, not watery greasy diarrhea.",
-          "E": "Trypanosome spp. are flagellates that are not transmitted in stream water and are not diagnosed by stool microscopy."
+          "A": "Ascaris is a multicellular roundworm, not a single-celled organism with two nuclei.",
+          "B": "B. coli moves with cilia, giving a fuzzy edge, not flagella.",
+          "D": "N. fowleri is an amoeba from warm freshwater that causes meningoencephalitis, not greasy diarrhea.",
+          "E": "T. gondii is a sporozoan with a complicated life cycle, not a binucleate flagellate."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "protozoa",
+        "giardia",
         "flagellates",
-        "Giardia lamblia"
+        "diarrhea"
       ],
-      "topicId": "introduction-to-parasitology",
+      "topicId": "introduction-to-parasitology-2026",
       "topicName": "Introduction to Parasitology",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi48-002",
-      "stem": "In everyday usage, a parasite is any organism that lives on or inside a host and takes nutrients from it. In medicine, however, the word is applied much more narrowly. Which of the following descriptions matches the medical definition of a parasite?",
+      "id": "mi89-002",
+      "stem": "In general biology a parasite is any organism that lives on or in a host and takes nutrients from it, which would include most bacteria and viruses. Which criterion defines a parasite in the narrower medical sense?",
       "choices": [
         {
           "label": "A",
-          "text": "A eukaryotic fungus that invades and damages host tissue"
+          "text": "Agent unable to replicate outside cells"
         },
         {
           "label": "B",
-          "text": "A eukaryotic organism that infects humans and is not a fungus"
+          "text": "Multicellular organism living in the gut"
         },
         {
           "label": "C",
-          "text": "A prokaryotic organism that colonizes the host intestine"
+          "text": "Non-fungal eukaryotic organism"
         },
         {
           "label": "D",
-          "text": "An agent that is neither prokaryotic nor eukaryotic in structure"
+          "text": "Organism spread by an insect vector"
         },
         {
           "label": "E",
-          "text": "Any organism that takes nutrients from the host it lives on"
+          "text": "Prokaryote lacking a cell wall"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": {
-        "summary": "Medically, a parasite is a eukaryotic organism that infects humans but is not a fungus.",
-        "whyCorrect": "The medical definition deliberately excludes bacteria, viruses, and fungi. Bacteria are prokaryotic and therefore not classified as parasites, and viruses are neither prokaryotic nor eukaryotic, so they also fall outside the category. What remains are eukaryotic, non-fungal organisms such as protozoa and helminths.",
+        "summary": "Medical parasites are non-fungal eukaryotes that infect humans.",
+        "whyCorrect": "Medically, a parasite is a eukaryotic organism that infects humans but is not a fungus. This excludes bacteria (prokaryotes), viruses (neither prokaryotic nor eukaryotic) and fungi.",
         "whyWrongByChoice": {
-          "A": "Fungi are eukaryotic but are specifically excluded by the medical definition of a parasite.",
-          "C": "Bacteria are prokaryotic, so they are excluded from the medical definition even though they take nutrients from the host.",
-          "D": "This describes viruses, which are neither prokaryotic nor eukaryotic and therefore fall outside the medical category.",
-          "E": "This is the broad, general definition, under which most pathogens would qualify as parasites."
+          "A": "Viruses are neither prokaryotic nor eukaryotic and fall outside the definition.",
+          "B": "Single-celled protozoa are also medical parasites, and many parasites live outside the gut.",
+          "D": "Many medical parasites, such as Giardia, spread fecal-orally, and insects spread bacteria and viruses too.",
+          "E": "Prokaryotes (bacteria) are excluded from the medical definition of parasite."
         }
       },
-      "difficulty": "easy",
+      "difficulty": "medium",
       "imageRef": null,
       "tags": [
         "definitions",
         "classification"
       ],
-      "topicId": "introduction-to-parasitology",
+      "topicId": "introduction-to-parasitology-2026",
       "topicName": "Introduction to Parasitology",
       "tier": "core"
     },
     {
-      "id": "mi48-003",
-      "stem": "Parasites are broken down into two broad categories, ectoparasites and endoparasites. Which of the following features defines an ectoparasite?",
+      "id": "mi89-003",
+      "stem": "An 81-year-old nursing home resident and two staff members develop intensely itchy rashes that are worse at night. There are small papules, excoriations and thin wavy lines between the fingers and along the waistline. What is the main cause of the itching?",
       "choices": [
         {
           "label": "A",
-          "text": "It interacts only superficially and does not invade deeper tissues"
+          "text": "Bacterial superinfection of skin burrows"
         },
         {
           "label": "B",
-          "text": "It is always multicellular, whereas endoparasites are single-celled"
+          "text": "Hypersensitivity to mite antigens, eggs and feces"
         },
         {
           "label": "C",
-          "text": "It is prokaryotic, whereas endoparasites are eukaryotic organisms"
+          "text": "Larvae migrating through dermal lymphatics"
         },
         {
           "label": "D",
-          "text": "It provides a nutritional benefit to the host it colonizes"
+          "text": "Mite invasion of sensory nerves deep in the dermis"
         },
         {
           "label": "E",
-          "text": "It requires an arthropod vector, whereas endoparasites are ingested"
+          "text": "Toxin from mosquito saliva in the bite"
         }
       ],
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "explanation": {
-        "summary": "An ectoparasite interacts only superficially with its host and does not invade deeper tissues.",
-        "whyCorrect": "Ectoparasites such as mosquitoes, ticks, fleas, lice, bedbugs, and mites live on the surface of the host. Endoparasites, by contrast, infect beyond the skin and advance into the organ systems. The superficial versus deep distinction, not size or cell type, is what separates the two groups.",
+        "summary": "Scabies itch is a hypersensitivity reaction to mite products, eggs and feces.",
+        "whyCorrect": "Sarcoptes scabiei burrows into the stratum corneum and releases soluble antigens via saliva, eggs, feces and other secretions. The characteristic pruritic rash develops as a hypersensitivity response to the mites and their eggs and fecal material.",
         "whyWrongByChoice": {
-          "B": "Both groups contain multicellular members; helminths are multicellular endoparasites, so this does not separate them.",
-          "C": "Neither group is prokaryotic; parasites by the medical definition are eukaryotic organisms.",
-          "D": "Parasitism is a one-sided relationship in which the host receives no benefit.",
-          "E": "Ectoparasites can be vectors themselves rather than requiring one, and endoparasites are acquired by many routes."
+          "A": "Excoriations can occur, but the characteristic pruritic rash is an immune response to the mite.",
+          "C": "Lymphatic migration describes Wuchereria bancrofti, a mosquito-borne nematode.",
+          "D": "The scabies mite burrows into the stratum corneum and does not invade deeper tissue.",
+          "E": "Mosquito bites are not the source; this is a mite that burrows into the skin."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "scabies",
+        "ectoparasites",
+        "pathogenesis"
+      ],
+      "topicId": "introduction-to-parasitology-2026",
+      "topicName": "Introduction to Parasitology",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi89-004",
+      "stem": "Mosquitoes, ticks, fleas, lice and bedbugs feed on humans but interact with the host only superficially. Which category of parasite are these?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cestodes"
+        },
+        {
+          "label": "B",
+          "text": "Ectoparasites"
+        },
+        {
+          "label": "C",
+          "text": "Helminths (worms)"
+        },
+        {
+          "label": "D",
+          "text": "Protozoa"
+        },
+        {
+          "label": "E",
+          "text": "Trematodes"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Superficial parasites such as mosquitoes, ticks, fleas, lice, bedbugs and mites are ectoparasites.",
+        "whyCorrect": "Ectoparasites interact with the host only superficially and do not invade deeper tissues. Examples include mosquitoes, ticks, fleas, lice, bedbugs and mites; their danger lies largely in spreading other pathogens.",
+        "whyWrongByChoice": {
+          "A": "Cestodes are tapeworms, multicellular endoparasites with flat, segmented bodies.",
+          "C": "Helminths are multicellular worms, a category of endoparasite.",
+          "D": "Protozoa are single-celled endoparasites.",
+          "E": "Trematodes are flukes, flat leaf-shaped endoparasitic worms."
         }
       },
       "difficulty": "easy",
@@ -884,438 +941,394 @@
         "ectoparasites",
         "classification"
       ],
-      "topicId": "introduction-to-parasitology",
+      "topicId": "introduction-to-parasitology-2026",
       "topicName": "Introduction to Parasitology",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi48-004",
-      "stem": "A 28-year-old man presents with an intensely itchy rash on his hands, feet, and waistline that is worst at night and disturbs his sleep. Physical examination shows small erythematous papules and burrow-like tracks between the fingers. He has been staying in a crowded shelter since losing his home to a natural disaster. Which of the following is the most likely etiologic agent?",
+      "id": "mi89-005",
+      "stem": "A 14-year-old boy develops severe headache, fever and neck stiffness 5 days after diving repeatedly into a warm freshwater lake in August. He is treated for bacterial meningitis but deteriorates. CSF shows motile amoebae. By what route did the organism reach his brain?",
       "choices": [
         {
           "label": "A",
-          "text": "Diphyllobothrium latum"
+          "text": "Across the gut wall and then into the mesenteric veins"
         },
         {
           "label": "B",
-          "text": "Necator spp."
+          "text": "Along the olfactory nerves through the cribriform plate"
         },
         {
           "label": "C",
-          "text": "Plasmodium vivax"
+          "text": "By the bite of an infected Anopheles mosquito at dusk"
         },
         {
           "label": "D",
-          "text": "Sarcoptes scabiei"
+          "text": "Through broken skin, then spread via lymphatics"
+        },
+        {
+          "label": "E",
+          "text": "Through swallowed water, then the bloodstream to the brain"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Naegleria fowleri enters via the nose and follows the olfactory nerves through the cribriform plate.",
+        "whyCorrect": "Naegleria fowleri, found in warm freshwater, causes primary amebic meningoencephalitis. It enters through the nasal mucosa and migrates along the olfactory nerves through the cribriform plate into the brain, and it is often first misdiagnosed as bacterial meningitis.",
+        "whyWrongByChoice": {
+          "A": "Migration into mesenteric veins describes Schistosoma, not this amoeba.",
+          "C": "Anopheles mosquitoes transmit Plasmodium, the cause of malaria.",
+          "D": "Lymphatic spread fits Wuchereria bancrofti; this amoeba enters through the nose.",
+          "E": "This amoeba does not enter by swallowing; it enters through the nasal mucosa."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "naegleria",
+        "amoebas",
+        "cns infection"
+      ],
+      "topicId": "introduction-to-parasitology-2026",
+      "topicName": "Introduction to Parasitology",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi89-006",
+      "stem": "Plasmodium spp. and Toxoplasma gondii are motile in some stages of their complicated life cycles and non-motile in others. Into which category of protozoa do they fall?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Amoebas"
+        },
+        {
+          "label": "B",
+          "text": "Cestodes"
+        },
+        {
+          "label": "C",
+          "text": "Ciliates"
+        },
+        {
+          "label": "D",
+          "text": "Flagellates"
+        },
+        {
+          "label": "E",
+          "text": "Sporozoans"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Plasmodium and Toxoplasma are sporozoans: complex life cycles with motile and non-motile phases.",
+        "whyCorrect": "Sporozoans have extremely complicated life cycles and may be motile or non-motile depending on the stage. Plasmodium spp. and Toxoplasma gondii are examples.",
+        "whyWrongByChoice": {
+          "A": "Amoebas move by pseudopods, as Naegleria fowleri does.",
+          "B": "Cestodes are multicellular tapeworms, not protozoa.",
+          "C": "Ciliates move by cilia; Balantidium coli is the only one known to infect humans.",
+          "D": "Flagellates such as Giardia, Leishmania and Trypanosoma move by flagella."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "protozoa",
+        "sporozoans",
+        "classification"
+      ],
+      "topicId": "introduction-to-parasitology-2026",
+      "topicName": "Introduction to Parasitology",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi89-007",
+      "stem": "A worm passed in a child's stool has a round, non-segmented body resembling an earthworm. Dissection shows a mouth at one end and an anus at the other, and the worms in the sample are clearly either male or female. Which group does it belong to?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Cestodes"
+        },
+        {
+          "label": "B",
+          "text": "Ciliates"
+        },
+        {
+          "label": "C",
+          "text": "Flagellates"
+        },
+        {
+          "label": "D",
+          "text": "Nematodes"
+        },
+        {
+          "label": "E",
+          "text": "Trematodes"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Round, unsegmented, complete gut, separate sexes: nematode.",
+        "whyCorrect": "Nematodes (roundworms) have round, non-segmented bodies similar to earthworms, a complete digestive system with a mouth and anus, and separate sexes.",
+        "whyWrongByChoice": {
+          "A": "Cestodes are flat and segmented, lack a complete digestive tract and are hermaphroditic.",
+          "B": "Ciliates are single-celled protozoa, not visible worms.",
+          "C": "Flagellates are single-celled protozoa that move by flagella.",
+          "E": "Trematodes are flat, leaf-shaped flukes, mostly hermaphroditic."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "nematodes",
+        "helminths"
+      ],
+      "topicId": "introduction-to-parasitology-2026",
+      "topicName": "Introduction to Parasitology",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi89-008",
+      "stem": "A 37-year-old woman notices flat, white segments in her stool, sometimes passed in a chain. The responsible worm has a head with attachment structures, an unsegmented neck and a long segmented body. How does this worm obtain nutrients from its host?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "By engulfing food with pseudopods"
+        },
+        {
+          "label": "B",
+          "text": "By feeding on blood in the mesenteric veins"
+        },
+        {
+          "label": "C",
+          "text": "By sucking lymph from lymphatic vessels"
+        },
+        {
+          "label": "D",
+          "text": "Through a mouth and complete digestive tract"
+        },
+        {
+          "label": "E",
+          "text": "Through its outer surface, by absorption"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Tapeworms have no digestive tract and absorb nutrients through their body surface.",
+        "whyCorrect": "Cestodes (tapeworms) have a scolex, an unsegmented neck and a segmented body of proglottids. Unlike nematodes, they lack a complete digestive tract and absorb nutrients from the host through their body surface.",
+        "whyWrongByChoice": {
+          "A": "Pseudopods are used by amoebas, single-celled protozoa.",
+          "B": "Blood flukes (Schistosoma) live in veins; tapeworms live in the gut lumen.",
+          "C": "Lymphatic dwelling describes Wuchereria bancrofti, a nematode.",
+          "D": "A complete digestive tract with mouth and anus is a feature of nematodes, not cestodes."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "cestodes",
+        "helminths"
+      ],
+      "topicId": "introduction-to-parasitology-2026",
+      "topicName": "Introduction to Parasitology",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi89-009",
+      "stem": "A 26-year-old volunteer returns from working in the tropics, where she waded in freshwater ponds. Months later she has blood in her urine. In the causative fluke, one adult worm carries a body groove (gynaecophoral canal) in which its partner lies during mating. Which feature sets this organism apart from most other trematodes?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It has a complete gut with mouth and anus"
+        },
+        {
+          "label": "B",
+          "text": "It has a flat body divided into proglottids"
+        },
+        {
+          "label": "C",
+          "text": "It has separate male and female worms"
+        },
+        {
+          "label": "D",
+          "text": "It is a single-celled organism with flagella"
+        },
+        {
+          "label": "E",
+          "text": "It is hermaphroditic with both organ sets"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Schistosoma is the exception among flukes: it has separate sexes.",
+        "whyCorrect": "Trematodes are mostly hermaphroditic, but Schistosoma spp. (blood flukes) are a notable exception with separate sexes. The adult male has a gynaecophoral canal in which the female sits during mating.",
+        "whyWrongByChoice": {
+          "A": "A complete digestive tract is a nematode feature, not the distinction asked about here.",
+          "B": "Proglottids belong to cestodes; flukes are unsegmented.",
+          "D": "Flagellates are protozoa; this is a multicellular fluke.",
+          "E": "Most flukes are hermaphroditic; this genus is the notable exception."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "schistosoma",
+        "trematodes"
+      ],
+      "topicId": "introduction-to-parasitology-2026",
+      "topicName": "Introduction to Parasitology",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi89-010",
+      "stem": "A 60-year-old man who regularly eats home-cured raw fish is found to have a very long, flat, segmented worm during a routine colonoscopy. He has fatigue and a low vitamin B12 level. Which organism is most likely?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ascaris spp."
+        },
+        {
+          "label": "B",
+          "text": "Diphyllobothrium latum"
+        },
+        {
+          "label": "C",
+          "text": "Schistosoma mansoni"
+        },
+        {
+          "label": "D",
+          "text": "Taenia solium"
         },
         {
           "label": "E",
           "text": "Wuchereria bancrofti"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "B",
       "explanation": {
-        "summary": "An intensely itchy papular rash with burrows between the fingers, acquired in crowded living conditions, is scabies.",
-        "whyCorrect": "Sarcoptes scabiei is a microscopic mite that burrows into the skin and is transmitted through close personal contact or shared fomites, which makes crowded settings such as shelters, jails, childcare facilities, and nursing homes high risk. The lesions are small papules, burrows, and excoriations that favor the finger webs, skin folds, waistline, genitals, nipples, and buttocks. Itching is characteristically worse at night.",
+        "summary": "Fish tapeworm (D. latum) from undercooked fish can cause vitamin B12 deficiency.",
+        "whyCorrect": "Diphyllobothrium latum, the fish tapeworm, is contracted by eating undercooked fish and can exceed 30 feet. Most cases are asymptomatic, but abdominal discomfort, weight loss or vitamin B12 deficiency can occur, and many are found incidentally at colonoscopy.",
         "whyWrongByChoice": {
-          "A": "Diphyllobothrium latum is the fish tapeworm and causes gastrointestinal symptoms after eating undercooked fish.",
-          "B": "Necator spp. are nematodes that penetrate the skin of bare feet and then infect the gastrointestinal tract.",
-          "C": "Plasmodium vivax causes malaria with cyclic fever and chills and is spread by the Anopheles mosquito.",
-          "E": "Wuchereria bancrofti is transmitted by mosquito bites and causes lymphatic filariasis with massive limb swelling, not burrows."
+          "A": "Ascaris is a round, non-segmented nematode spread fecal-orally.",
+          "C": "S. mansoni is an unsegmented blood fluke acquired through skin contact with freshwater.",
+          "D": "T. solium is the pork tapeworm, not the tapeworm acquired from fish.",
+          "E": "W. bancrofti is a mosquito-borne nematode that lives in lymphatics."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "ectoparasites",
-        "Sarcoptes scabiei",
-        "scabies"
+        "cestodes",
+        "fish tapeworm",
+        "b12"
       ],
-      "topicId": "introduction-to-parasitology",
+      "topicId": "introduction-to-parasitology-2026",
       "topicName": "Introduction to Parasitology",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi48-005",
-      "stem": "A 30-year-old woman has a scabies infestation with an intensely pruritic papular rash. The mites in her skin release soluble antigens in their saliva, eggs, feces, and other secretions. Which of the following best describes the immune reaction these antigens provoke and the cell chiefly responsible for the resulting tissue injury?",
+      "id": "mi89-011",
+      "stem": "A 45-year-old man from a region where lymphatic filariasis is endemic has massive, progressive swelling of both legs. A Giemsa-stained thick blood smear shows the causative worm. What is the main mechanism of the swelling?",
       "choices": [
         {
           "label": "A",
-          "text": "Direct complement activation, with the alternative pathway lysing host epidermal cells"
+          "text": "Eggs trapped in the bladder wall and the liver tissue"
         },
         {
           "label": "B",
-          "text": "Type I hypersensitivity, begun by IgE and mast cells and then dominated by eosinophils"
+          "text": "Hypersensitivity to mite eggs and feces"
         },
         {
           "label": "C",
-          "text": "Type II hypersensitivity, with IgG binding antigens on host keratinocyte surfaces"
+          "text": "Inflammation by adult worms blocking lymph flow"
         },
         {
           "label": "D",
-          "text": "Type III hypersensitivity, with immune complexes depositing in dermal blood vessels"
+          "text": "Protein loss from fatty, greasy diarrhea"
         },
         {
           "label": "E",
-          "text": "Type IV hypersensitivity, with sensitized T cells recruiting and activating macrophages"
+          "text": "Vitamin B12 loss to an intestinal worm"
         }
       ],
-      "correctAnswer": "B",
+      "correctAnswer": "C",
       "explanation": {
-        "summary": "Scabies antigens trigger a Type I hypersensitivity reaction that is quickly taken over by eosinophils, which cause the tissue damage.",
-        "whyCorrect": "Soluble mite antigens produce a Type I hypersensitivity reaction initiated by IgE and mast cells. That initial reaction is rapidly dominated by eosinophils, which release the factors ultimately responsible for tissue injury. This mechanism explains why the rash is so intensely itchy and inflamed relative to the small number of mites present.",
+        "summary": "Elephantiasis results from adult-worm inflammation destroying lymphatic drainage.",
+        "whyCorrect": "Wuchereria bancrofti is transmitted by mosquito bites and migrates to the lymphatic system. Inflammation from the adult worms damages the lymphatics so fluid cannot drain from the extremities, leading in severe cases to massive fluid accumulation, usually in the legs (elephantiasis).",
         "whyWrongByChoice": {
-          "A": "Complement-mediated lysis of host epidermal cells is not the pathway described for scabies.",
-          "C": "Antibody directed against antigens fixed on host cell surfaces is not how the mite antigens act here.",
-          "D": "Immune complex deposition in vessel walls is not the described mechanism of scabies skin injury.",
-          "E": "The reaction is not a delayed, T cell and macrophage driven process; it begins with IgE and mast cells."
+          "A": "Eggs trapped in tissue describe Schistosoma infection.",
+          "B": "Hypersensitivity to mite products causes the itchy rash of scabies.",
+          "D": "Fatty stools describe giardiasis, which does not cause massive leg swelling.",
+          "E": "B12 deficiency is a complication of the fish tapeworm."
         }
       },
       "difficulty": "hard",
       "imageRef": null,
       "tags": [
-        "Sarcoptes scabiei",
-        "hypersensitivity",
-        "eosinophils"
+        "wuchereria",
+        "nematodes",
+        "filariasis"
       ],
-      "topicId": "introduction-to-parasitology",
+      "topicId": "introduction-to-parasitology-2026",
       "topicName": "Introduction to Parasitology",
-      "tier": "core"
+      "tier": "core",
+      "hy": true
     },
     {
-      "id": "mi48-006",
-      "stem": "A 74-year-old nursing home resident has an itchy papular rash with excoriations over the trunk and hands, and the physician suspects scabies. Which of the following is the most appropriate test to confirm the diagnosis?",
+      "id": "mi89-012",
+      "stem": "A 34-year-old man has had greasy, foul-smelling diarrhea for 3 months despite a course of therapy; flagellates with two nuclei are seen repeatedly in his stool. Laboratory testing reveals an underlying condition. Which condition would best explain the severe, persistent course?",
       "choices": [
         {
           "label": "A",
-          "text": "Colonoscopy with inspection of the bowel for attached worms"
+          "text": "Hemochromatosis"
         },
         {
           "label": "B",
-          "text": "Giemsa-stained thick blood smear examined for larval worms"
+          "text": "IgA deficiency"
         },
         {
           "label": "C",
-          "text": "Lumbar puncture with microscopic examination of spinal fluid"
+          "text": "Lactose intolerance"
         },
         {
           "label": "D",
-          "text": "Skin scraping examined microscopically for mites, eggs, or feces"
+          "text": "Sickle cell trait"
         },
         {
           "label": "E",
-          "text": "Stool examination for cysts and flagellated organisms"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Scabies is confirmed by scraping the skin and identifying the mite, its eggs, or its feces under the microscope.",
-        "whyCorrect": "Because Sarcoptes scabiei lives in burrows within the superficial skin, scraping the involved skin samples the organism directly. The scraping is examined under the microscope for the mite itself, its eggs, or its feces. No blood, stool, or spinal fluid testing is needed for this superficial ectoparasite.",
-        "whyWrongByChoice": {
-          "A": "Colonoscopy detects intestinal helminths and would not sample a mite living in the skin.",
-          "B": "A Giemsa-stained thick blood smear is used to look for bloodborne worm larvae, such as in lymphatic filariasis.",
-          "C": "Spinal fluid examination is used when a brain infection such as primary amebic meningoencephalitis is suspected.",
-          "E": "Stool examination for cysts and flagellated organisms is how giardiasis is diagnosed."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Sarcoptes scabiei",
-        "lab identification"
-      ],
-      "topicId": "introduction-to-parasitology",
-      "topicName": "Introduction to Parasitology",
-      "tier": "core"
-    },
-    {
-      "id": "mi48-007",
-      "stem": "A 4-month-old infant is brought to clinic with an intensely itchy rash, and skin scraping confirms Sarcoptes scabiei. Compared with the usual pattern in healthy adults, which of the following distributions is most characteristic of scabies in infants and immunocompromised patients?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Finger webs, wrists, and waistline only"
-        },
-        {
-          "label": "B",
-          "text": "Genitals, nipples, and buttocks only"
-        },
-        {
-          "label": "C",
-          "text": "Groin and axillae, with sparing of the hands"
-        },
-        {
-          "label": "D",
-          "text": "Head, face, neck, palms, and soles"
-        },
-        {
-          "label": "E",
-          "text": "Lower legs at the site of larval entry"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Infants and immunocompromised patients with scabies may develop rash on the head, face, neck, palms, and soles.",
-        "whyCorrect": "Scabies lesions can appear anywhere on the body, but in healthy adults they are most commonly found between the fingers, in skin folds, along the waistline, and on the genitals, nipples, or buttocks. Infants and immunocompromised patients extend beyond that adult pattern and may have rash on the head, face, neck, palms, and soles. Recognizing this broader distribution prevents a missed diagnosis in these groups.",
-        "whyWrongByChoice": {
-          "A": "Finger webs, wrists, and waistline describe the classic adult pattern, which is the comparison group in this question.",
-          "B": "Genitals, nipples, and buttocks are also typical adult sites rather than the distinguishing infant pattern.",
-          "C": "Scabies characteristically involves the hands, so a pattern sparing them does not fit this infestation.",
-          "E": "Lesions at a larval entry site on the legs describe skin-penetrating nematodes, not a burrowing mite."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Sarcoptes scabiei",
-        "scabies",
-        "rash distribution"
-      ],
-      "topicId": "introduction-to-parasitology",
-      "topicName": "Introduction to Parasitology",
-      "tier": "core"
-    },
-    {
-      "id": "mi48-008",
-      "stem": "A patient with an intensely itchy rash that is worse at night has thin, winding, snake-like lines in the skin of the finger webs in addition to small papules and excoriations. Which of the following best explains these linear lesions?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Excoriations created entirely by the patient's own scratching"
-        },
-        {
-          "label": "B",
-          "text": "Linear pustules that follow the course of cutaneous nerves"
-        },
-        {
-          "label": "C",
-          "text": "Serpiginous burrows made as the mite tunnels through the skin"
-        },
-        {
-          "label": "D",
-          "text": "Vesicles formed by mast cell degranulation around dermal vessels"
-        },
-        {
-          "label": "E",
-          "text": "Wheals caused by adult worms moving through subcutaneous fat"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "The snake-like lines of scabies are burrows tunneled by the mite and are described as a serpiginous rash.",
-        "whyCorrect": "Scabies mites burrow into the skin, and the resulting tunnels can be seen on the surface as lines that look like snakes. These are called serpiginous rashes and are a hallmark of the infestation. They occur alongside the small papules and excoriations, and the associated itching is characteristically worse at night.",
-        "whyWrongByChoice": {
-          "A": "Scratching produces excoriations, but the winding tracks are made by the mite itself as it burrows.",
-          "B": "The burrows follow the mite's path through the skin, not the distribution of cutaneous nerves.",
-          "D": "Although mast cells participate in the hypersensitivity response, the visible lines are tunnels, not vesicles around vessels.",
-          "E": "No adult worm migrates through subcutaneous fat in scabies; the organism is a microscopic mite in the skin."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "Sarcoptes scabiei",
-        "serpiginous rash"
-      ],
-      "topicId": "introduction-to-parasitology",
-      "topicName": "Introduction to Parasitology",
-      "tier": "core"
-    },
-    {
-      "id": "mi48-009",
-      "stem": "Over 6 weeks, several residents of a nursing home develop intensely itchy rashes with burrows, and two staff members become affected as well. Which of the following best explains how the responsible organism spread through this facility?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Bites from mosquitoes breeding in standing water nearby"
-        },
-        {
-          "label": "B",
-          "text": "Close personal contact and sharing of contaminated fomites"
-        },
-        {
-          "label": "C",
-          "text": "Drinking tap water that contains environmental cyst forms"
-        },
-        {
-          "label": "D",
-          "text": "Ingestion of food contaminated with parasite eggs and feces"
-        },
-        {
-          "label": "E",
-          "text": "Walking barefoot on soil that contains infective larvae"
+          "text": "Vitamin B12 deficiency"
         }
       ],
       "correctAnswer": "B",
       "explanation": {
-        "summary": "Scabies spreads by close personal contact and shared fomites, which is why outbreaks cluster in crowded institutions.",
-        "whyCorrect": "Transmission of Sarcoptes scabiei occurs through close personal contact or shared fomites such as bedding and clothing. That is why outbreaks are common in childcare facilities, jails, and nursing homes, where people are in sustained close contact and share items. Staff who handle residents and their linens are exposed by the same route.",
+        "summary": "IgA deficiency, CVID and HIV predispose to severe or persistent giardiasis.",
+        "whyCorrect": "Giardiasis can be more severe or persistent in immunodeficiency, particularly IgA deficiency, common variable immunodeficiency (CVID) and HIV.",
         "whyWrongByChoice": {
-          "A": "Mosquito bites transmit organisms such as Plasmodium spp. and Wuchereria bancrofti, not a skin-burrowing mite.",
-          "C": "Contaminated drinking water transmits protozoa such as Giardia lamblia rather than an ectoparasitic mite.",
-          "D": "Fecal-oral ingestion transmits organisms such as Giardia lamblia and Ascaris spp., not scabies.",
-          "E": "Soil contact with bare feet transmits skin-penetrating nematodes such as Strongyloides, Ancylostoma, and Necator spp."
+          "A": "Iron overload is not among the conditions linked to severe or persistent giardiasis.",
+          "C": "Lactose intolerance is not an immunodeficiency that makes giardiasis more severe.",
+          "D": "Sickle cell trait is not linked to severe or persistent giardiasis.",
+          "E": "B12 deficiency is a complication of the fish tapeworm, not a risk factor for giardiasis."
         }
       },
-      "difficulty": "medium",
+      "difficulty": "hard",
       "imageRef": null,
       "tags": [
-        "Sarcoptes scabiei",
-        "transmission",
-        "outbreaks"
+        "giardia",
+        "immunodeficiency"
       ],
-      "topicId": "introduction-to-parasitology",
-      "topicName": "Introduction to Parasitology",
-      "tier": "core"
-    },
-    {
-      "id": "mi48-010",
-      "stem": "A lecturer states that, after humans, mosquitoes are the most lethal animal on earth, even though an individual mosquito bite causes only a small local reaction. Which of the following best explains this statement?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Mosquito bites cause fatal anaphylaxis in most exposed people"
-        },
-        {
-          "label": "B",
-          "text": "Mosquito saliva contains a toxin that is lethal in large doses"
-        },
-        {
-          "label": "C",
-          "text": "Mosquitoes act as vectors for parasites, bacteria, and viruses"
-        },
-        {
-          "label": "D",
-          "text": "Mosquitoes invade deep tissue and destroy the lymphatic system"
-        },
-        {
-          "label": "E",
-          "text": "Mosquitoes reproduce within human skin and cause chronic rashes"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": {
-        "summary": "Ectoparasites such as mosquitoes are dangerous mainly because they transmit other pathogens, not because of the bite itself.",
-        "whyCorrect": "Ectoparasites in and of themselves are largely an inconvenience, but their role as vectors for other parasites and microorganisms is deadly. Mosquitoes carry parasites, bacteria, and viruses, and the infections they spread cause millions of deaths worldwide every year. Malaria alone, transmitted by the Anopheles mosquito, is the most lethal parasitic infection on earth.",
-        "whyWrongByChoice": {
-          "A": "Most bites cause only a minor local reaction rather than fatal systemic allergy.",
-          "B": "The danger comes from organisms the mosquito carries, not from a toxin in its saliva.",
-          "D": "The mosquito is a superficial ectoparasite; it is the worm it can transmit that damages the lymphatic system.",
-          "E": "Mosquitoes do not reproduce inside human skin; that behavior belongs to mites such as Sarcoptes scabiei."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "ectoparasites",
-        "vectors",
-        "mosquitoes"
-      ],
-      "topicId": "introduction-to-parasitology",
+      "topicId": "introduction-to-parasitology-2026",
       "topicName": "Introduction to Parasitology",
       "tier": "core",
       "hy": true
-    },
-    {
-      "id": "mi48-011",
-      "stem": "Endoparasites are further broken down into two subcategories. Which of the following correctly distinguishes those two groups?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Protozoa are always motile, whereas helminths are never motile"
-        },
-        {
-          "label": "B",
-          "text": "Protozoa are multicellular, whereas helminths are single-celled"
-        },
-        {
-          "label": "C",
-          "text": "Protozoa are prokaryotic, whereas helminths are eukaryotic"
-        },
-        {
-          "label": "D",
-          "text": "Protozoa are single-celled, whereas helminths are multicellular"
-        },
-        {
-          "label": "E",
-          "text": "Protozoa infect only skin, whereas helminths infect organ systems"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Endoparasites are subdivided by cellularity: protozoa are single-celled and helminths are multicellular worms.",
-        "whyCorrect": "Both groups are endoparasites, meaning they infect beyond the skin and advance into the organ systems. Protozoa are single-celled endoparasites, while helminths, the worms, are multicellular endoparasites. This size difference is practical as well: protozoa require a microscope, whereas helminths can be enormous, with the fish tapeworm reaching over 30 feet.",
-        "whyWrongByChoice": {
-          "A": "Motility does not separate the groups; some protozoa are non-motile in parts of their life cycle.",
-          "B": "This reverses the definitions; protozoa are the single-celled group.",
-          "C": "Neither group is prokaryotic, since parasites by the medical definition are eukaryotes.",
-          "E": "Infection limited to the skin surface describes ectoparasites, not either subcategory of endoparasite."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "endoparasites",
-        "protozoa",
-        "helminths"
-      ],
-      "topicId": "introduction-to-parasitology",
-      "topicName": "Introduction to Parasitology",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi48-012",
-      "stem": "A 40-year-old man has several days of diarrhea with blood and mucus after fecal-oral exposure on a farm. Stool microscopy shows a large single-celled organism whose entire outer edge appears fuzzy because it is covered with thousands of tiny hair-like projections. Which of the following is the most likely organism?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Balantidium coli"
-        },
-        {
-          "label": "B",
-          "text": "Giardia lamblia"
-        },
-        {
-          "label": "C",
-          "text": "Naegleria fowleri"
-        },
-        {
-          "label": "D",
-          "text": "Plasmodium vivax"
-        },
-        {
-          "label": "E",
-          "text": "Trypanosome spp."
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": {
-        "summary": "Balantidium coli is the only ciliate known to infect humans and can cause gastroenteritis with diarrhea or dysentery.",
-        "whyCorrect": "Parasites that move by cilia are rare causes of human disease, and B. coli is the only known ciliate that infects humans. Its fuzzy outer edge on microscopy is created by thousands of tiny cilia. B. coli is transmitted fecal-orally and usually causes asymptomatic infection, but in rare cases it produces gastroenteritis with accompanying diarrhea or dysentery.",
-        "whyWrongByChoice": {
-          "B": "Giardia lamblia is a flagellate with two nuclei and a few whip-like flagella, not a surface covered in cilia.",
-          "C": "Naegleria fowleri is an amoeba that moves by pseudopods and causes a brain infection rather than dysentery.",
-          "D": "Plasmodium vivax is a sporozoan transmitted by mosquitoes and causes malaria, not bloody diarrhea.",
-          "E": "Trypanosome spp. are flagellates and are not identified in stool as large ciliated organisms."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "protozoa",
-        "ciliates",
-        "Balantidium coli"
-      ],
-      "topicId": "introduction-to-parasitology",
-      "topicName": "Introduction to Parasitology",
-      "tier": "core"
     },
     {
       "id": "mipic-088",
-      "topicId": "introduction-to-parasitology",
+      "topicId": "introduction-to-parasitology-2026",
       "topicName": "Introduction to Parasitology",
       "stem": "A skin scraping viewed under the microscope reveals this organism along with surrounding eggs. What is the diagnostic finding?",
       "choices": [
@@ -1362,7 +1375,7 @@
     },
     {
       "id": "mipic-089",
-      "topicId": "introduction-to-parasitology",
+      "topicId": "introduction-to-parasitology-2026",
       "topicName": "Introduction to Parasitology",
       "stem": "A trichrome-stained stool sample from a patient with chronic diarrhea shows the organism seen here. Which organism is this?",
       "choices": [
@@ -2115,8 +2128,8 @@
       "source": "micro-picqbank"
     },
     {
-      "id": "mi50-001",
-      "stem": "A 28-year-old man returns from a mountain camping trip with 8 days of nausea, cramping, and bloating. His stools smell terrible, he has excessive gas, and he feels plain tired. He recalls drinking untreated water from a stream. His abdomen is mildly tender and distended, with no rebound and no organomegaly. Which of the following is the most appropriate treatment?",
+      "id": "mi91-001",
+      "stem": "A 34-year-old man returns from a camping trip in the mountains, where he drank water from a stream frequented by beavers. He has nausea, cramps, bloating, foul-smelling stools, excessive gas and fatigue. His abdomen is mildly tender and distended without rebound or organomegaly. After shared decision-making, he and his physician choose to treat without first waiting for stool studies. Which of the following is the most appropriate drug?",
       "choices": [
         {
           "label": "A",
@@ -2141,297 +2154,108 @@
       ],
       "correctAnswer": "C",
       "explanation": {
-        "summary": "Metronidazole is the drug of choice for giardiasis.",
-        "whyCorrect": "Ingesting untreated mountain stream water followed by bloating, foul-smelling stools, flatulence, and fatigue is the classic picture of Giardia, a parasite that beavers notoriously carry into such streams. Metronidazole is the drug of choice for giardiasis. It is absorbed in the intestinal tract and partially excreted in bile, so it acts both in tissue and in the intestinal lumen. With a history this straightforward, empiric treatment is reasonable, since stool testing delays therapy and adds cost without changing management.",
+        "summary": "Symptomatic giardiasis is treated with metronidazole (or tinidazole); a classic history can justify empiric treatment.",
+        "whyCorrect": "The history (mountain stream, beavers, foul-smelling stools, bloating, gas) points to Giardia. Metronidazole and tinidazole are effective for symptomatic giardiasis, and with a straightforward history, testing first adds delay and cost without changing management.",
         "whyWrongByChoice": {
-          "A": "Albendazole is a benzimidazole for helminths such as ascariasis, neurocysticercosis, and hookworm, not for protozoa.",
-          "B": "Ivermectin is the drug of choice for strongyloidiasis and onchocerciasis, both helminth infections.",
-          "D": "Praziquantel is used for schistosomiasis and intestinal tapeworms, which are helminth infections.",
-          "E": "Pyrimethamine is the agent commonly used for toxoplasmosis, a different protozoal infection."
+          "A": "A benzimidazole for ascariasis, hookworm and pinworm; Giardia is a protozoan, not a helminth.",
+          "B": "Preferred for strongyloidiasis and onchocerciasis; it acts on invertebrate glutamate-gated chloride channels and is not used for giardiasis.",
+          "D": "Treats intestinal taeniasis and schistosomiasis, not protozoal diarrhea.",
+          "E": "A dihydrofolate reductase inhibitor used (with sulfadiazine and leucovorin) for toxoplasmic encephalitis."
         }
       },
       "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "protozoa",
         "giardiasis",
         "metronidazole"
       ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
       "topicName": "Agents treating Helminthic and Protozoal infections",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi50-002",
-      "stem": "In a laboratory model, metronidazole enters Trichomonas and anaerobic bacteria as an inactive compound and becomes cytotoxic only after an intracellular event. Which of the following is required to activate the drug inside the organism?",
+      "id": "mi91-002",
+      "stem": "A 26-year-old woman is diagnosed with urogenital Trichomonas vaginalis infection and is prescribed an oral drug that enters the organism by diffusion. Which of the following best describes how this drug kills the organism?",
       "choices": [
         {
           "label": "A",
-          "text": "Acetylation by a parasite N-acetyltransferase"
+          "text": "It binds beta-tubulin and blocks microtubule formation"
         },
         {
           "label": "B",
-          "text": "Hydrolysis by esterases in the worm cuticle"
+          "text": "It increases calcium permeability, causing sustained contraction"
         },
         {
           "label": "C",
-          "text": "Oxidation by host hepatic cytochrome P450"
+          "text": "It inhibits dihydrofolate reductase, blocking tetrahydrofolate"
         },
         {
           "label": "D",
-          "text": "Phosphorylation by a parasite thymidine kinase"
+          "text": "It opens glutamate-gated chloride channels in nerve and muscle"
         },
         {
           "label": "E",
-          "text": "Reduction by ferredoxin and related electron transport proteins"
+          "text": "Its nitro group is reduced to intermediates that damage DNA"
         }
       ],
       "correctAnswer": "E",
       "explanation": {
-        "summary": "Metronidazole must be reduced intracellularly by electron transport proteins such as ferredoxin before it can kill.",
-        "whyCorrect": "Metronidazole is active only when it is reduced intracellularly by electron transport proteins such as ferredoxin. The reduced drug and the free radicals it generates interfere with DNA synthesis and can result in DNA degradation. Only organisms that carry the necessary electron transport machinery, such as anaerobic bacteria and susceptible protozoa, perform this reduction, which is the basis of the drug's selectivity.",
+        "summary": "Metronidazole's nitro group is reduced inside anaerobes/protozoa to reactive intermediates that damage DNA.",
+        "whyCorrect": "Metronidazole diffuses into susceptible anaerobes and protozoa, where electron-transfer proteins such as ferredoxin reduce its nitro group, generating reactive intermediates that damage DNA.",
         "whyWrongByChoice": {
-          "A": "Acetylation is not part of metronidazole activation; the brick describes reduction, not acetyl transfer.",
-          "B": "Metronidazole is an antiprotozoal and antianaerobic agent and does not depend on worm cuticle enzymes.",
-          "C": "Host P450 oxidation would occur in the liver, not inside the organism, and does not generate the active species.",
-          "D": "No kinase step is involved; metronidazole is not a nucleoside analogue requiring phosphorylation."
+          "A": "This is the benzimidazole (albendazole/mebendazole) mechanism in helminths.",
+          "B": "This is praziquantel's action on susceptible worms.",
+          "C": "This is pyrimethamine's mechanism, used for toxoplasmic encephalitis.",
+          "D": "This is ivermectin's mechanism in invertebrates."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
         "metronidazole",
-        "mechanism of action",
-        "anaerobes"
+        "mechanism",
+        "trichomoniasis"
       ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
       "topicName": "Agents treating Helminthic and Protozoal infections",
       "tier": "core",
       "hy": true
     },
     {
-      "id": "mi50-003",
-      "stem": "A 30-year-old woman is prescribed metronidazole for trichomoniasis. She asks whether she may drink wine at a wedding this weekend. Which of the following is she at risk for if she drinks alcohol?",
+      "id": "mi91-003",
+      "stem": "A 29-year-old woman is starting an oral course for trichomoniasis with the drug most commonly used for this infection. Which of the following counseling points is most important to give her?",
       "choices": [
         {
           "label": "A",
-          "text": "Acute dystonia with torticollis"
+          "text": "Avoid alcohol during therapy and for 3 days after finishing"
         },
         {
           "label": "B",
-          "text": "Disulfiram-like reaction with flushing"
+          "text": "Expect fever, urticaria and hypotension as the worms die"
         },
         {
           "label": "C",
-          "text": "Hemolytic anemia with jaundice"
+          "text": "Follow the course with a luminal, poorly absorbed aminoglycoside"
         },
         {
           "label": "D",
-          "text": "Optic neuritis with visual loss"
+          "text": "Repeat the full course in two weeks to clear remaining eggs"
         },
         {
           "label": "E",
-          "text": "Photosensitivity rash with blistering"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": {
-        "summary": "Alcohol combined with metronidazole can precipitate a disulfiram-like reaction.",
-        "whyCorrect": "Metronidazole can cause a disulfiram-like reaction when combined with alcohol, producing flushing, tachycardia, and nausea. Alcohol should therefore be avoided during therapy and for 3 days after the last dose. This interaction is one of the counseling points that accompanies every prescription for the drug.",
-        "whyWrongByChoice": {
-          "A": "Acute dystonic reactions are not described with metronidazole use.",
-          "C": "Hemolysis with jaundice is not a reaction attributed to metronidazole and alcohol.",
-          "D": "Optic neuritis is not a reported consequence of combining metronidazole with alcohol.",
-          "E": "A blistering photosensitivity rash is not among the described adverse effects of metronidazole."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "metronidazole",
-        "adverse effects",
-        "drug interaction"
-      ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
-      "topicName": "Agents treating Helminthic and Protozoal infections",
-      "tier": "core",
-      "hy": true
-    },
-    {
-      "id": "mi50-004",
-      "stem": "The reaction that occurs when alcohol is taken with metronidazole is described as disulfiram-like. Disulfiram itself deters drinking by which of the following actions?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Activation of hepatic aldehyde reductase"
-        },
-        {
-          "label": "B",
-          "text": "Blockade of central GABA-A receptors"
-        },
-        {
-          "label": "C",
-          "text": "Induction of hepatic cytochrome P450"
-        },
-        {
-          "label": "D",
-          "text": "Inhibition of acetaldehyde dehydrogenase"
-        },
-        {
-          "label": "E",
-          "text": "Inhibition of alcohol dehydrogenase"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Disulfiram inhibits acetaldehyde dehydrogenase, so acetaldehyde accumulates after a drink.",
-        "whyCorrect": "Disulfiram was used in the past to treat alcohol dependence. It increases sensitivity to alcohol by inhibiting acetaldehyde dehydrogenase, so acetaldehyde accumulates and produces nausea, vomiting, and headache as a deterrent to drinking. Drugs said to cause a disulfiram-like reaction either inhibit this same enzyme or act in other ways to slow alcohol metabolism.",
-        "whyWrongByChoice": {
-          "A": "Activating aldehyde reductase would help clear the aldehyde rather than cause its buildup.",
-          "B": "GABA-A blockade is not the mechanism by which disulfiram discourages drinking.",
-          "C": "Inducing P450 would accelerate alcohol clearance and would not produce the deterrent symptoms.",
-          "E": "Blocking alcohol dehydrogenase would reduce acetaldehyde formation rather than let it accumulate."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "disulfiram",
-        "alcohol metabolism",
-        "clinical correlation"
-      ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
-      "topicName": "Agents treating Helminthic and Protozoal infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi50-005",
-      "stem": "A 23-year-old woman at 8 weeks' gestation is diagnosed with trichomoniasis. Which of the following statements about metronidazole applies to her?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "It is contraindicated in the first trimester"
-        },
-        {
-          "label": "B",
-          "text": "It is contraindicated in the third trimester only"
-        },
-        {
-          "label": "C",
-          "text": "It is contraindicated only during breastfeeding"
-        },
-        {
-          "label": "D",
-          "text": "It is safe at any dose throughout pregnancy"
-        },
-        {
-          "label": "E",
-          "text": "It must be given intravenously during pregnancy"
+          "text": "Take folinic acid with each dose to protect the bone marrow"
         }
       ],
       "correctAnswer": "A",
       "explanation": {
-        "summary": "Metronidazole is contraindicated in the first trimester of pregnancy.",
-        "whyCorrect": "Metronidazole is generally well tolerated, but it is contraindicated in the first trimester of pregnancy. At 8 weeks' gestation this patient is still in the first trimester, so metronidazole should not be used and an alternative approach is required. The other standard cautions with the drug are headache, nausea, metallic taste, and the disulfiram-like reaction with alcohol.",
+        "summary": "Avoid alcohol during metronidazole therapy and for 3 days afterward because of a disulfiram-like reaction.",
+        "whyCorrect": "Metronidazole can cause a disulfiram-like reaction (flushing, tachycardia, nausea) with alcohol, so alcohol should be avoided during use and for 3 days after.",
         "whyWrongByChoice": {
-          "B": "The contraindication applies to the first trimester, not the third.",
-          "C": "Breastfeeding is not the restriction described for this drug.",
-          "D": "The drug is not considered safe at any point in pregnancy; the first trimester is an explicit contraindication.",
-          "E": "Route of administration does not remove the first-trimester contraindication."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "metronidazole",
-        "pregnancy",
-        "contraindication"
-      ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
-      "topicName": "Agents treating Helminthic and Protozoal infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi50-006",
-      "stem": "A 45-year-old man taking metronidazole for amebiasis complains of a persistent unpleasant taste in his mouth, along with headache and nausea. Which of the following is he most likely describing?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Blue-green discoloration of the urine"
-        },
-        {
-          "label": "B",
-          "text": "Gingival hypertrophy"
-        },
-        {
-          "label": "C",
-          "text": "Loss of high-frequency hearing"
-        },
-        {
-          "label": "D",
-          "text": "Metallic taste"
-        },
-        {
-          "label": "E",
-          "text": "Orange discoloration of the sclerae"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Headache, nausea, and a metallic taste are the most common adverse effects of metronidazole.",
-        "whyCorrect": "Metronidazole is generally well tolerated, and its most common adverse effects are headache, nausea, and metallic taste. This patient has all three. These effects are nuisance reactions rather than reasons to stop the drug in most cases.",
-        "whyWrongByChoice": {
-          "A": "Discolored urine is not among the common adverse effects attributed to metronidazole.",
-          "B": "Gum overgrowth is not a listed adverse effect of this agent.",
-          "C": "Ototoxicity is not described as a reaction to metronidazole.",
-          "E": "Scleral discoloration is not a reported metronidazole reaction."
-        }
-      },
-      "difficulty": "easy",
-      "imageRef": null,
-      "tags": [
-        "metronidazole",
-        "adverse effects"
-      ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
-      "topicName": "Agents treating Helminthic and Protozoal infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi50-007",
-      "stem": "A patient takes the final dose of her metronidazole course today and asks how much longer she must keep avoiding alcohol. Which of the following is the most appropriate answer?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Alcohol may be resumed immediately"
-        },
-        {
-          "label": "B",
-          "text": "Avoid alcohol for 1 more month"
-        },
-        {
-          "label": "C",
-          "text": "Avoid alcohol for 12 more hours"
-        },
-        {
-          "label": "D",
-          "text": "Avoid alcohol for 2 more weeks"
-        },
-        {
-          "label": "E",
-          "text": "Avoid alcohol for 3 more days"
-        }
-      ],
-      "correctAnswer": "E",
-      "explanation": {
-        "summary": "Alcohol should be avoided during metronidazole therapy and for 3 days after the last dose.",
-        "whyCorrect": "Alcohol should be avoided during metronidazole use and for 3 days after the course is finished. Drinking within that window risks a disulfiram-like reaction with flushing, tachycardia, and nausea. Counseling patients on the specific 3-day interval is more useful than a vague instruction to avoid alcohol.",
-        "whyWrongByChoice": {
-          "A": "Resuming alcohol immediately leaves the patient exposed to the disulfiram-like reaction.",
-          "B": "A month of abstinence is not required after metronidazole.",
-          "C": "A 12-hour interval is shorter than the recommended wait.",
-          "D": "Two weeks is longer than the interval described for this drug."
+          "B": "Describes the Mazzotti reaction seen with ivermectin during onchocerciasis treatment.",
+          "C": "Paromomycin follows tissue therapy in invasive amebiasis, not trichomoniasis.",
+          "D": "Repeat dosing applies to benzimidazoles for helminths, which kill worms but not eggs.",
+          "E": "Leucovorin is given with pyrimethamine to offset host folate deficiency."
         }
       },
       "difficulty": "medium",
@@ -2441,201 +2265,345 @@
         "alcohol",
         "counseling"
       ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
       "topicName": "Agents treating Helminthic and Protozoal infections",
       "tier": "core"
     },
     {
-      "id": "mi50-008",
-      "stem": "Which of the following best describes the way metronidazole crosses membranes to be absorbed after an oral dose?",
+      "id": "mi91-004",
+      "stem": "A 41-year-old man has fever, right upper quadrant pain and a liver abscess attributed to Entamoeba histolytica. He improves on an oral nitroimidazole that is well absorbed and reaches the infected tissue. Which of the following drugs should be given next to eradicate organisms remaining in the intestine?",
       "choices": [
         {
           "label": "A",
-          "text": "Active uptake by an organic anion transporter"
+          "text": "Albendazole"
         },
         {
           "label": "B",
-          "text": "Facilitated diffusion through a nucleoside carrier"
+          "text": "Leucovorin"
         },
         {
           "label": "C",
-          "text": "Paracellular movement through tight junctions"
+          "text": "Paromomycin"
         },
         {
           "label": "D",
-          "text": "Passive diffusion in its unionized form"
-        },
-        {
-          "label": "E",
-          "text": "Receptor-mediated endocytosis by enterocytes"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Metronidazole is absorbed by passive diffusion in its unionized form.",
-        "whyCorrect": "Metronidazole is absorbed by passive diffusion in its unionized form, which is why it distributes so widely and can reach tissues beyond the gut. Only after it is inside the organism and reduced by electron transport proteins does it become an active cytotoxic species. Good absorption plus intracellular activation is what gives the drug its broad usefulness.",
-        "whyWrongByChoice": {
-          "A": "No carrier-mediated active transport step is involved in metronidazole absorption.",
-          "B": "Metronidazole is not a nucleoside and does not use a nucleoside carrier.",
-          "C": "Absorption is transcellular by diffusion, not through tight junctions.",
-          "E": "Endocytosis is not how this small, lipid-permeable molecule enters cells."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "metronidazole",
-        "pharmacokinetics",
-        "absorption"
-      ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
-      "topicName": "Agents treating Helminthic and Protozoal infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi50-009",
-      "stem": "Metronidazole is effective against organisms that have invaded tissue and also against organisms that remain in the intestinal lumen. Which of the following properties best explains its luminal activity?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "It is concentrated in red cells and released into the gut"
-        },
-        {
-          "label": "B",
-          "text": "It is eliminated unchanged by glomerular filtration"
-        },
-        {
-          "label": "C",
-          "text": "It is not absorbed from the intestinal tract at all"
-        },
-        {
-          "label": "D",
-          "text": "It is partially excreted in bile and returns to the intestinal tract"
-        },
-        {
-          "label": "E",
-          "text": "It is secreted into saliva and continuously swallowed"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Biliary excretion returns metronidazole to the intestinal lumen, so it works in tissue and lumen alike.",
-        "whyCorrect": "Metronidazole is mostly absorbed in the intestinal tract and is partially excreted through bile. Because bile carries drug back into the gut, the agent acts not only in the tissues but also in the intestinal lumen. This dual exposure is part of why it works well for luminal protozoa such as Giardia as well as for infection that has spread past the GI tract.",
-        "whyWrongByChoice": {
-          "A": "Erythrocyte sequestration is not a described feature of metronidazole disposition.",
-          "B": "Renal elimination would not return drug to the intestinal lumen.",
-          "C": "The drug is in fact mostly absorbed from the intestinal tract, not left unabsorbed.",
-          "E": "Salivary secretion is not the route described for its luminal presence."
-        }
-      },
-      "difficulty": "hard",
-      "imageRef": null,
-      "tags": [
-        "metronidazole",
-        "pharmacokinetics",
-        "biliary excretion"
-      ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
-      "topicName": "Agents treating Helminthic and Protozoal infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi50-010",
-      "stem": "Metronidazole reliably kills anaerobic bacteria but has essentially no useful activity against strictly aerobic organisms. Which feature of anaerobes best explains this difference?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "They carry efflux pumps that fail without oxygen"
-        },
-        {
-          "label": "B",
-          "text": "They concentrate the drug through aerobic glycolysis"
-        },
-        {
-          "label": "C",
-          "text": "They have a thicker outer membrane that traps the drug"
-        },
-        {
-          "label": "D",
-          "text": "They have the electron transport proteins that reduce the drug"
-        },
-        {
-          "label": "E",
-          "text": "They lack a cell wall and therefore take up more drug"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": {
-        "summary": "Anaerobic bacteria possess the electron transport needed to reduce metronidazole to its active form.",
-        "whyCorrect": "Anaerobic bacteria have the electron transport necessary for reduction of metronidazole. The drug is reduced by these organisms, and the reduced metronidazole with its free radicals interferes with DNA synthesis and degrades DNA. Because the reducing machinery is what turns the drug on, organisms lacking it are spared, and this is why metronidazole provides coverage for anaerobic infections.",
-        "whyWrongByChoice": {
-          "A": "Efflux pump activity is not the mechanism described for this drug's selectivity.",
-          "B": "Anaerobes do not rely on aerobic glycolysis, and drug concentration is not the explanation.",
-          "C": "Membrane thickness is not the basis of metronidazole selectivity.",
-          "E": "Anaerobes are not defined by an absent cell wall, and wall status is not what activates the drug."
-        }
-      },
-      "difficulty": "medium",
-      "imageRef": null,
-      "tags": [
-        "metronidazole",
-        "anaerobes",
-        "selective toxicity"
-      ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
-      "topicName": "Agents treating Helminthic and Protozoal infections",
-      "tier": "core"
-    },
-    {
-      "id": "mi50-011",
-      "stem": "A 26-year-old woman with vaginal trichomoniasis had intolerable nausea the last time she took metronidazole. Which of the following agents has activity against amebiasis, giardiasis, and vaginal trichomoniasis and may be better tolerated?",
-      "choices": [
-        {
-          "label": "A",
-          "text": "Mebendazole"
-        },
-        {
-          "label": "B",
-          "text": "Pentamidine"
-        },
-        {
-          "label": "C",
           "text": "Praziquantel"
-        },
-        {
-          "label": "D",
-          "text": "Pyrimethamine"
         },
         {
           "label": "E",
           "text": "Tinidazole"
         }
       ],
-      "correctAnswer": "E",
+      "correctAnswer": "C",
       "explanation": {
-        "summary": "Tinidazole covers amebiasis, giardiasis, and vaginal trichomoniasis and may be better tolerated than metronidazole.",
-        "whyCorrect": "Tinidazole has activity against amebiasis, giardiasis, and vaginal trichomoniasis, and it may be better tolerated than metronidazole. It shares the nitroimidazole mechanism of free-radical formation and inhibition of DNA synthesis, and it carries the same disulfiram reaction with alcohol. For a patient who could not tolerate metronidazole, it is the logical substitute for the same spectrum.",
+        "summary": "Invasive amebiasis: metronidazole or tinidazole for tissue disease, then a luminal agent such as paromomycin.",
+        "whyCorrect": "Metronidazole/tinidazole treat tissue infection but do not reliably clear the intestinal lumen. Paromomycin, a poorly absorbed oral aminoglycoside, stays in the lumen and clears the remaining organisms.",
         "whyWrongByChoice": {
-          "A": "Mebendazole is a benzimidazole for helminth infections, not for protozoa.",
-          "B": "Pentamidine is used for Trichomonas but does not cover amebiasis and giardiasis as described.",
-          "C": "Praziquantel treats schistosomiasis and intestinal tapeworms, which are helminths.",
-          "D": "Pyrimethamine is used for toxoplasmosis and does not cover this spectrum."
+          "A": "A benzimidazole for helminths (ascariasis, hookworm, pinworm), not a luminal amebicide.",
+          "B": "A reduced folate given to limit pyrimethamine marrow toxicity; it has no antiparasitic action.",
+          "D": "Treats taeniasis and schistosomiasis, not amebiasis.",
+          "E": "Like metronidazole, it is a tissue agent for invasive amebiasis; it does not substitute for the luminal step."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "amebiasis",
+        "paromomycin",
+        "luminal agent"
+      ],
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
+      "topicName": "Agents treating Helminthic and Protozoal infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi91-005",
+      "stem": "A patient with toxoplasmic encephalitis is started on pyrimethamine, sulfadiazine and leucovorin. What is the purpose of the third agent in this regimen?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "To block an earlier step in parasite folate synthesis"
+        },
+        {
+          "label": "B",
+          "text": "To clear organisms that persist in the gut lumen"
+        },
+        {
+          "label": "C",
+          "text": "To increase uptake of pyrimethamine by the parasite"
+        },
+        {
+          "label": "D",
+          "text": "To limit host bone marrow suppression"
+        },
+        {
+          "label": "E",
+          "text": "To prevent a disulfiram-like reaction with alcohol"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Leucovorin (reduced folate) protects the host bone marrow from pyrimethamine-induced folate deficiency.",
+        "whyCorrect": "Pyrimethamine can suppress host bone marrow through folate deficiency; leucovorin, a reduced form of folate, is given to reduce this toxicity.",
+        "whyWrongByChoice": {
+          "A": "That is the role of sulfadiazine.",
+          "B": "That is the role of a luminal agent such as paromomycin in amebiasis.",
+          "C": "Leucovorin does not enhance antiparasitic activity; it protects host cells.",
+          "E": "That reaction is a metronidazole issue and is prevented by avoiding alcohol."
         }
       },
       "difficulty": "medium",
       "imageRef": null,
       "tags": [
-        "tinidazole",
-        "protozoa",
-        "trichomoniasis"
+        "toxoplasmosis",
+        "leucovorin",
+        "pyrimethamine"
       ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
+      "topicName": "Agents treating Helminthic and Protozoal infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi91-006",
+      "stem": "A 45-year-old man who recently returned from international travel has episodic abdominal pain and a recurrent cough. Stool testing shows larvae consistent with Strongyloides. Which of the following drugs is preferred?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ivermectin"
+        },
+        {
+          "label": "B",
+          "text": "Metronidazole"
+        },
+        {
+          "label": "C",
+          "text": "Pentamidine"
+        },
+        {
+          "label": "D",
+          "text": "Praziquantel"
+        },
+        {
+          "label": "E",
+          "text": "Pyrimethamine"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Ivermectin is the preferred treatment for strongyloidiasis (and onchocerciasis).",
+        "whyCorrect": "Ivermectin is the preferred treatment for strongyloidiasis; it opens glutamate-gated chloride channels, hyperpolarizing and paralyzing the worm.",
+        "whyWrongByChoice": {
+          "B": "Treats anaerobes and protozoa (Giardia, Trichomonas, Entamoeba), not nematodes.",
+          "C": "An option for selected first-stage T. brucei gambiense infection.",
+          "D": "Preferred for intestinal taeniasis and used for schistosomiasis, not strongyloidiasis.",
+          "E": "A dihydrofolate reductase inhibitor used for toxoplasmic encephalitis."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "strongyloidiasis",
+        "ivermectin"
+      ],
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
+      "topicName": "Agents treating Helminthic and Protozoal infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi91-007",
+      "stem": "The preferred drug for onchocerciasis harms the parasite far more than the human host. Which drug target best explains this selectivity?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Beta-tubulin subunits of the worm's cytoplasmic microtubules"
+        },
+        {
+          "label": "B",
+          "text": "Calcium permeability of worm muscle membranes"
+        },
+        {
+          "label": "C",
+          "text": "Dihydrofolate reductase, an enzyme also active in host cells"
+        },
+        {
+          "label": "D",
+          "text": "Ferredoxin-type electron-transfer proteins of anaerobes"
+        },
+        {
+          "label": "E",
+          "text": "Glutamate-gated chloride channels of invertebrate nerve and muscle"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Ivermectin targets glutamate-gated chloride channels of invertebrate nerve and muscle, an example of selective toxicity.",
+        "whyCorrect": "Selective toxicity means a drug affects the parasite more than the host. Ivermectin acts on glutamate-gated chloride channels in invertebrate nerve and muscle cells.",
+        "whyWrongByChoice": {
+          "A": "This is the benzimidazole target; benzimidazoles are not used for onchocerciasis.",
+          "B": "Praziquantel increases calcium permeability; it treats taeniasis and schistosomiasis.",
+          "C": "Pyrimethamine's target; it is cited as an agent that also affects host cells, causing marrow toxicity.",
+          "D": "These reduce and activate metronidazole in anaerobes and protozoa."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "ivermectin",
+        "selective toxicity"
+      ],
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
       "topicName": "Agents treating Helminthic and Protozoal infections",
       "tier": "core"
     },
     {
-      "id": "mi50-012",
-      "stem": "A 35-year-old man has trichomoniasis that has extended beyond the genitourinary tract into adjacent tissue. Which of the following agents is the drug of choice for both intestinal and extraintestinal trichomoniasis?",
+      "id": "mi91-008",
+      "stem": "A child with intestinal pinworm infection is treated with mebendazole. Which of the following is the mechanism of action of this drug?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Binding beta-tubulin to inhibit microtubule formation"
+        },
+        {
+          "label": "B",
+          "text": "Increasing calcium permeability to cause spastic paralysis"
+        },
+        {
+          "label": "C",
+          "text": "Inhibiting dihydrofolate reductase in the parasite"
+        },
+        {
+          "label": "D",
+          "text": "Opening chloride channels to hyperpolarize worm muscle"
+        },
+        {
+          "label": "E",
+          "text": "Reducing a nitro group to radicals that damage DNA"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "Benzimidazoles bind parasite beta-tubulin and inhibit microtubule formation.",
+        "whyCorrect": "Albendazole and mebendazole (benzimidazoles, suffix -bendazole) bind parasite beta-tubulin and inhibit microtubule formation, impairing glucose uptake and depleting energy stores.",
+        "whyWrongByChoice": {
+          "B": "Praziquantel's mechanism.",
+          "C": "Pyrimethamine's mechanism.",
+          "D": "Ivermectin's mechanism.",
+          "E": "Metronidazole's mechanism in anaerobes and protozoa."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "benzimidazoles",
+        "mechanism"
+      ],
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
+      "topicName": "Agents treating Helminthic and Protozoal infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi91-009",
+      "stem": "A 7-year-old girl with confirmed pinworm infection receives albendazole. Her physician schedules a second course two weeks later. Which of the following is the rationale for the second course?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Paralyzed adult worms regain their motility after the dose"
+        },
+        {
+          "label": "B",
+          "text": "Resistance reliably develops after a single short course"
+        },
+        {
+          "label": "C",
+          "text": "The drug kills worms but does not reliably eliminate eggs"
+        },
+        {
+          "label": "D",
+          "text": "The first course is cut short by rising transaminases"
+        },
+        {
+          "label": "E",
+          "text": "The oral drug is poorly absorbed and stays in the lumen"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Benzimidazoles kill worms but do not reliably eliminate eggs, so repeat treatment is often needed after two weeks.",
+        "whyCorrect": "Benzimidazoles kill worms but do not reliably eliminate eggs, so repeat treatment after two weeks is often needed.",
+        "whyWrongByChoice": {
+          "A": "Benzimidazoles kill worms via microtubule inhibition and energy depletion; the repeat dose targets newly hatched worms.",
+          "B": "Resistance is not the stated reason for repeat dosing.",
+          "D": "Transaminase elevations are generally transient and usually do not require stopping the drug.",
+          "E": "Poor absorption with luminal action describes paromomycin, and it is not the reason for repeating albendazole."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "benzimidazoles",
+        "pinworm",
+        "repeat dosing"
+      ],
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
+      "topicName": "Agents treating Helminthic and Protozoal infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi91-010",
+      "stem": "A 30-year-old man is diagnosed with schistosomiasis and treated with the same drug that is preferred for intestinal taeniasis. Which of the following best describes this drug's action on the worm?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Beta-tubulin binding with depletion of energy stores"
+        },
+        {
+          "label": "B",
+          "text": "Chloride influx with hyperpolarization and flaccid paralysis"
+        },
+        {
+          "label": "C",
+          "text": "Dihydrofolate reductase inhibition with folate depletion"
+        },
+        {
+          "label": "D",
+          "text": "Increased calcium permeability with sustained contraction"
+        },
+        {
+          "label": "E",
+          "text": "Reactive intermediates generated from a reduced nitro group"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "Praziquantel increases calcium permeability, producing sustained contraction and paralysis; it treats taeniasis and schistosomiasis.",
+        "whyCorrect": "Praziquantel, preferred for intestinal taeniasis and also used for schistosomiasis, increases calcium permeability in susceptible worms, causing sustained contraction and paralysis.",
+        "whyWrongByChoice": {
+          "A": "Benzimidazole action (ascariasis, hookworm, pinworm).",
+          "B": "Ivermectin action (strongyloidiasis, onchocerciasis).",
+          "C": "Pyrimethamine action (toxoplasmic encephalitis).",
+          "E": "Metronidazole action (anaerobes and protozoa)."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "praziquantel",
+        "schistosomiasis",
+        "mechanism"
+      ],
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
+      "topicName": "Agents treating Helminthic and Protozoal infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi91-011",
+      "stem": "During treatment of onchocerciasis, a 38-year-old man develops fever, lymphadenitis, urticaria, arthralgia, edema and hypotension. This reaction is characteristic of which drug?",
       "choices": [
         {
           "label": "A",
@@ -2658,25 +2626,72 @@
           "text": "Pyrimethamine"
         }
       ],
-      "correctAnswer": "C",
+      "correctAnswer": "B",
       "explanation": {
-        "summary": "Metronidazole is the drug of choice for giardiasis and for intestinal or extraintestinal trichomoniasis.",
-        "whyCorrect": "Metronidazole can be used to treat infection that has spread past the GI tract to other parts of the body, and it is the drug of choice for giardiasis and for intestinal or extraintestinal trichomoniasis. Because it is well absorbed and also partially excreted in bile, it reaches both tissue sites and the intestinal lumen. That combination of distribution is what makes it useful when the infection is no longer confined to the gut.",
+        "summary": "The Mazzotti reaction can occur with ivermectin during onchocerciasis treatment.",
+        "whyCorrect": "Ivermectin is preferred for onchocerciasis; a notable adverse effect during that treatment is the Mazzotti reaction (fever, lymphadenitis, urticaria, arthralgia, edema, hypotension).",
         "whyWrongByChoice": {
-          "A": "Albendazole is a benzimidazole used for helminths such as ascariasis and neurocysticercosis.",
-          "B": "Ivermectin treats strongyloidiasis and onchocerciasis, not protozoal disease.",
-          "D": "Praziquantel is reserved for schistosomiasis and intestinal tapeworms.",
-          "E": "Pyrimethamine is the antiprotozoal commonly used for toxoplasmosis, not trichomoniasis."
+          "A": "Adverse effects are abdominal pain, nausea, vomiting and transient transaminase elevation.",
+          "C": "Common adverse effects are headache, nausea and metallic taste, plus a disulfiram-like reaction with alcohol.",
+          "D": "Adverse effects are itching, headache and dizziness.",
+          "E": "Its key toxicity is host bone marrow suppression from folate deficiency."
         }
       },
-      "difficulty": "medium",
+      "difficulty": "easy",
       "imageRef": null,
       "tags": [
-        "metronidazole",
-        "trichomoniasis",
-        "indications"
+        "ivermectin",
+        "mazzotti reaction",
+        "onchocerciasis"
       ],
-      "topicId": "agents-treating-helminthic-and-protozoal-infections",
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
+      "topicName": "Agents treating Helminthic and Protozoal infections",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi91-012",
+      "stem": "A 27-year-old woman at 22 weeks' gestation has symptomatic urogenital Trichomonas vaginalis infection. Which of the following is the most appropriate management?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Defer treatment until after delivery"
+        },
+        {
+          "label": "B",
+          "text": "Treat now with oral metronidazole"
+        },
+        {
+          "label": "C",
+          "text": "Treat now with oral paromomycin"
+        },
+        {
+          "label": "D",
+          "text": "Treat now with oral tinidazole"
+        },
+        {
+          "label": "E",
+          "text": "Treat only if her partner tests positive"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "CDC recommends testing and treating symptomatic pregnant patients with trichomoniasis at any stage; metronidazole has low fetal risk, while tinidazole should be avoided.",
+        "whyCorrect": "The CDC recommends testing and treating symptomatic pregnant patients at any stage of pregnancy. Available human data indicate low fetal risk with metronidazole.",
+        "whyWrongByChoice": {
+          "A": "Treatment is recommended at any stage of pregnancy, not deferred.",
+          "C": "Paromomycin is a luminal agent for intestinal amebiasis, not urogenital trichomoniasis.",
+          "D": "Tinidazole is an alternative only for nonpregnant patients and should be avoided in pregnancy.",
+          "E": "Symptomatic patients are treated; partners are also treated presumptively, regardless of symptoms."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "trichomoniasis",
+        "pregnancy"
+      ],
+      "topicId": "agents-treating-helminthic-and-protozoal-infections-2026",
       "topicName": "Agents treating Helminthic and Protozoal infections",
       "tier": "core"
     }

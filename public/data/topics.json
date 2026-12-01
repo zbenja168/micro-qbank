@@ -260,34 +260,34 @@
           "hyCoreCount": 6
         },
         {
-          "id": "herpesviridae-part-1-of-2",
+          "id": "herpesviridae-part-1-of-2-2026",
           "name": "Herpesviridae (Part 1 of 2)",
-          "sourceFile": "Micro Brick 32",
+          "sourceFile": "Micro Brick 74",
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 9
+          "hyCount": 16,
+          "hyCoreCount": 14
         },
         {
-          "id": "herpesviridae-2-of-2",
+          "id": "herpesviridae-2-of-2-2026",
           "name": "Herpesviridae (2 of 2)",
-          "sourceFile": "Micro Brick 33",
+          "sourceFile": "Micro Brick 75",
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
           "hyCount": 15,
-          "hyCoreCount": 7
+          "hyCoreCount": 14
         },
         {
-          "id": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections",
+          "id": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
           "name": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
-          "sourceFile": "Micro Brick 34",
+          "sourceFile": "Micro Brick 76",
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
           "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCoreCount": 10
         }
       ],
       "week": 3,
@@ -299,34 +299,34 @@
       "name": "Session 2",
       "topics": [
         {
-          "id": "retroviridae-part-1-of-2",
+          "id": "retroviridae-part-1-of-2-2026",
           "name": "Retroviridae (Part 1 of 2)",
-          "sourceFile": "Micro Brick 35",
+          "sourceFile": "Micro Brick 77",
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
           "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCoreCount": 11
         },
         {
-          "id": "retroviridae-part-2-of-2",
+          "id": "retroviridae-part-2-of-2-2026",
           "name": "Retroviridae (Part 2 of 2)",
-          "sourceFile": "Micro Brick 36",
+          "sourceFile": "Micro Brick 78",
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
           "hyCount": 13,
-          "hyCoreCount": 6
+          "hyCoreCount": 12
         },
         {
-          "id": "antiretrovirals-drugs-to-treat-and-prevent-hiv-infection",
+          "id": "antiretrovirals-drugs-to-treat-and-prevent-hiv-infection-2026",
           "name": "Antiretrovirals: Drugs to Treat and Prevent HIV Infection",
-          "sourceFile": "Micro Brick 38",
+          "sourceFile": "Micro Brick 79",
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
           "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCoreCount": 9
         }
       ],
       "week": 3,
@@ -348,34 +348,34 @@
           "hyCoreCount": 4
         },
         {
-          "id": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2",
+          "id": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
           "name": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
-          "sourceFile": "Micro Brick 40",
+          "sourceFile": "Micro Brick 81",
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
           "hyCount": 13,
-          "hyCoreCount": 5
+          "hyCoreCount": 10
         },
         {
-          "id": "caliciviridae-matonaviridae-and-reoviridae",
+          "id": "caliciviridae-matonaviridae-and-reoviridae-2026",
           "name": "Caliciviridae, Matonaviridae, and Reoviridae",
-          "sourceFile": "Micro Brick 41",
+          "sourceFile": "Micro Brick 82",
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 6
+          "hyCount": 15,
+          "hyCoreCount": 11
         },
         {
-          "id": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection",
+          "id": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
           "name": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
-          "sourceFile": "Micro Brick 42",
+          "sourceFile": "Micro Brick 83",
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
           "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCoreCount": 11
         }
       ],
       "week": 3,
@@ -387,24 +387,24 @@
       "name": "Session 1",
       "topics": [
         {
-          "id": "mycology-an-introduction",
+          "id": "mycology-an-introduction-2026",
           "name": "Mycology: An Introduction",
-          "sourceFile": "Micro Brick 43",
+          "sourceFile": "Micro Brick 84",
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
           "hyCount": 12,
-          "hyCoreCount": 4
+          "hyCoreCount": 10
         },
         {
-          "id": "candida-and-aspergillus-spp",
+          "id": "candida-and-aspergillus-spp-2026",
           "name": "Candida and Aspergillus spp.",
-          "sourceFile": "Micro Brick 44",
+          "sourceFile": "Micro Brick 85",
           "coreCount": 13,
-          "extraCount": 23,
-          "questionCount": 36,
+          "extraCount": 24,
+          "questionCount": 37,
           "hyCount": 13,
-          "hyCoreCount": 3
+          "hyCoreCount": 12
         },
         {
           "id": "geographically-defined-mycoses",
@@ -417,14 +417,14 @@
           "hyCoreCount": 11
         },
         {
-          "id": "antifungals-drugs-to-treat-fungal-infections",
-          "name": "Antifungals—Drugs to Treat Fungal Infections",
-          "sourceFile": "Micro Brick 46",
+          "id": "antifungals-drugs-to-treat-fungal-infections-2026",
+          "name": "Antifungals-Drugs to Treat Fungal Infections",
+          "sourceFile": "Micro Brick 87",
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
           "hyCount": 12,
-          "hyCoreCount": 4
+          "hyCoreCount": 10
         }
       ],
       "week": 4,
@@ -436,24 +436,24 @@
       "name": "Session 2",
       "topics": [
         {
-          "id": "fungal-skin-infections",
+          "id": "fungal-skin-infections-2026",
           "name": "Fungal Skin Infections",
-          "sourceFile": "Micro Brick 47",
+          "sourceFile": "Micro Brick 88",
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
           "hyCount": 16,
-          "hyCoreCount": 8
+          "hyCoreCount": 12
         },
         {
-          "id": "introduction-to-parasitology",
+          "id": "introduction-to-parasitology-2026",
           "name": "Introduction to Parasitology",
-          "sourceFile": "Micro Brick 48",
+          "sourceFile": "Micro Brick 89",
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 7
+          "hyCount": 15,
+          "hyCoreCount": 13
         },
         {
           "id": "protozoan-infections",
@@ -466,14 +466,14 @@
           "hyCoreCount": 6
         },
         {
-          "id": "agents-treating-helminthic-and-protozoal-infections",
+          "id": "agents-treating-helminthic-and-protozoal-infections-2026",
           "name": "Agents treating Helminthic and Protozoal infections",
-          "sourceFile": "Micro Brick 50",
+          "sourceFile": "Micro Brick 91",
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
           "hyCount": 12,
-          "hyCoreCount": 3
+          "hyCoreCount": 9
         }
       ],
       "week": 4,
@@ -485,24 +485,24 @@
       "name": "Session 3",
       "topics": [
         {
-          "id": "helminths-part-1",
+          "id": "helminths-part-1-of-2-2026",
           "name": "Helminths (Part 1 of 2)",
-          "sourceFile": "Micro Brick 51",
+          "sourceFile": "Micro Brick 92",
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
           "hyCount": 14,
-          "hyCoreCount": 9
+          "hyCoreCount": 12
         },
         {
-          "id": "helminths-part-2-of-2",
+          "id": "helminths-part-2-of-2-2026",
           "name": "Helminths (Part 2 of 2)",
-          "sourceFile": "Micro Brick 52",
+          "sourceFile": "Micro Brick 93",
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 6
+          "hyCount": 15,
+          "hyCoreCount": 13
         }
       ],
       "week": 4,
@@ -513,16 +513,6 @@
       "id": "more",
       "name": "More topics",
       "topics": [
-        {
-          "id": "respiratory-coronaviridae",
-          "name": "Respiratory: Coronaviridae (2026)",
-          "sourceFile": "Micro Brick 37",
-          "coreCount": 12,
-          "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 4
-        },
         {
           "id": "mycobacterium-tuberculosis-and-mycobacterium-avium-complex",
           "name": "Mycobacterium tuberculosis and Mycobacterium Avium Complex",
@@ -622,6 +612,16 @@
           "questionCount": 36,
           "hyCount": 12,
           "hyCoreCount": 1
+        },
+        {
+          "id": "respiratory-coronaviridae",
+          "name": "Respiratory: Coronaviridae (2026)",
+          "sourceFile": "Micro Brick 37",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 12,
+          "hyCoreCount": 4
         }
       ],
       "week": 5,
@@ -629,5 +629,5 @@
       "weekSubtitle": "Topics outside the class schedule"
     }
   ],
-  "totalQuestions": 1928
+  "totalQuestions": 1929
 }
