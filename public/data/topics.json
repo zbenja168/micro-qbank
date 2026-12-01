@@ -319,16 +319,6 @@
           "hyCoreCount": 6
         },
         {
-          "id": "respiratory-coronaviridae",
-          "name": "Respiratory: Coronaviridae (2026)",
-          "sourceFile": "Micro Brick 37",
-          "coreCount": 12,
-          "extraCount": 24,
-          "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 4
-        },
-        {
           "id": "antiretrovirals-drugs-to-treat-and-prevent-hiv-infection",
           "name": "Antiretrovirals: Drugs to Treat and Prevent HIV Infection",
           "sourceFile": "Micro Brick 38",
@@ -523,6 +513,16 @@
       "id": "more",
       "name": "More topics",
       "topics": [
+        {
+          "id": "respiratory-coronaviridae",
+          "name": "Respiratory: Coronaviridae (2026)",
+          "sourceFile": "Micro Brick 37",
+          "coreCount": 12,
+          "extraCount": 24,
+          "questionCount": 36,
+          "hyCount": 12,
+          "hyCoreCount": 4
+        },
         {
           "id": "mycobacterium-tuberculosis-and-mycobacterium-avium-complex",
           "name": "Mycobacterium tuberculosis and Mycobacterium Avium Complex",

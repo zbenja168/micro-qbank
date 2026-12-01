@@ -3,6 +3,563 @@
   "categoryName": "More topics",
   "questions": [
     {
+      "id": "mi37-001",
+      "stem": "A virology laboratory characterizes the agent isolated from nasopharyngeal specimens during a winter surge of respiratory illness. The particle is readily inactivated by lipid solvents, its genome is translated directly by host ribosomes without a prior transcription step, and electron microscopy shows a coiled internal nucleoprotein filament with club-shaped surface projections. Which of the following best describes this virus?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Enveloped virus with a double-stranded DNA genome and an icosahedral capsid"
+        },
+        {
+          "label": "B",
+          "text": "Enveloped virus with a negative-sense single-stranded RNA genome and an icosahedral capsid"
+        },
+        {
+          "label": "C",
+          "text": "Enveloped virus with a positive-sense single-stranded RNA genome and a helical capsid"
+        },
+        {
+          "label": "D",
+          "text": "Naked virus with a double-stranded RNA genome and a helical capsid"
+        },
+        {
+          "label": "E",
+          "text": "Naked virus with a single-stranded RNA genome and an icosahedral capsid"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "Coronaviruses are enveloped, positive-sense single-stranded RNA viruses with a helical nucleocapsid.",
+        "whyCorrect": "Coronaviruses are enveloped and store their genetic information as (+)ssRNA, which is why the genome can be translated directly by host ribosomes. They also have a helical nucleocapsid, and the spiked protrusions on the surface give the crown-like appearance that names the family. Susceptibility to lipid solvents reflects the lipid envelope.",
+        "whyWrongByChoice": {
+          "A": "Coronaviruses carry an RNA genome; a double-stranded DNA genome with an icosahedral capsid describes an unrelated family.",
+          "B": "A negative-sense genome could not be translated directly by ribosomes, and the coronavirus capsid is helical, not icosahedral.",
+          "D": "The genome is single stranded, not double stranded, and coronaviruses are enveloped rather than naked.",
+          "E": "Although the genome is single-stranded RNA, coronaviruses are enveloped and have a helical rather than icosahedral capsid."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "coronaviridae",
+        "virus structure"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi37-002",
+      "stem": "Electron micrographs of a coronavirus isolate show club-shaped projections radiating from the surface of each particle, giving it a crown-like silhouette. Which of the following best describes the function of these surface projections?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "They bind receptors on the host cell surface and facilitate viral entry"
+        },
+        {
+          "label": "B",
+          "text": "They cleave sialic acid from the cell surface to release progeny virions"
+        },
+        {
+          "label": "C",
+          "text": "They coil around the genome to build the internal nucleocapsid structure"
+        },
+        {
+          "label": "D",
+          "text": "They copy the viral genome into a complementary negative-sense RNA template"
+        },
+        {
+          "label": "E",
+          "text": "They form the pore through which viral RNA is extruded into the cytoplasm"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "The coronavirus spike protein binds host cells and mediates entry.",
+        "whyCorrect": "Coronaviruses are named for the spiked protrusions on their surface, which make the particle look like a crown ('corona' is Latin for crown). The spike protein that protrudes from the virus surface binds host cells and facilitates entry. For SARS-CoV-2 this binding is to the ACE2 receptor.",
+        "whyWrongByChoice": {
+          "B": "Cleaving sialic acid to release progeny virions is the job of a neuraminidase, which coronaviruses do not use for this purpose.",
+          "C": "The internal helical nucleocapsid is built from nucleocapsid protein, not from the external spike protein.",
+          "D": "Copying the genome into a complementary template is performed by the RNA-dependent RNA polymerase, an internal enzyme.",
+          "E": "The spike is an attachment and entry protein, not a channel for extruding genomic RNA into the cytoplasm."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "spike protein",
+        "viral entry"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core"
+    },
+    {
+      "id": "mi37-003",
+      "stem": "A 67-year-old man is admitted with 5 days of fever, dry cough, and progressive dyspnea after his grandson had a 'cold.' Oxygen saturation is 88% on room air, and chest imaging shows bilateral peripheral ground-glass opacities. A nasopharyngeal nucleic acid amplification test is positive for SARS-CoV-2. Which of the following host cell receptors does this virus use to enter cells?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Angiotensin-converting enzyme 2 (ACE2)"
+        },
+        {
+          "label": "B",
+          "text": "CD21 (complement receptor 2) on B lymphocytes"
+        },
+        {
+          "label": "C",
+          "text": "CD4, together with the CXCR4 and CCR5 coreceptors"
+        },
+        {
+          "label": "D",
+          "text": "Heparan sulfate proteoglycans on epithelial cells"
+        },
+        {
+          "label": "E",
+          "text": "Sialic acid residues on surface glycoproteins"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": {
+        "summary": "SARS-CoV-2 enters cells by binding ACE2 with its spike glycoprotein.",
+        "whyCorrect": "When SARS-CoV-2 reaches the distal respiratory tract it infects type II pneumocytes via the receptor for angiotensin-converting enzyme 2 (ACE2). ACE2 is also expressed in the cardiovascular system, brain, kidneys, and gastrointestinal tract, which is why patients may develop findings beyond the respiratory system.",
+        "whyWrongByChoice": {
+          "B": "CD21 (CR2) is the entry receptor used by Epstein-Barr virus on B lymphocytes.",
+          "C": "CD4 with the CXCR4 and CCR5 coreceptors is used by HIV to enter cells.",
+          "D": "Herpes simplex virus uses heparan sulfate proteoglycans for attachment.",
+          "E": "Influenza virus attaches to sialic acid residues on host surface glycoproteins."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "ACE2",
+        "viral entry"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi37-004",
+      "stem": "A 58-year-old woman with COVID-19 becomes hypoxemic on hospital day 8. Studies of patients with similar disease show that once the virus reaches the distal respiratory tract it completes its life cycle in an alveolar cell population that expresses high levels of the viral entry receptor. Which of the following cells is infected?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Alveolar macrophages"
+        },
+        {
+          "label": "B",
+          "text": "Bronchial smooth muscle cells"
+        },
+        {
+          "label": "C",
+          "text": "Goblet cells of the bronchial mucosa"
+        },
+        {
+          "label": "D",
+          "text": "Type I pneumocytes"
+        },
+        {
+          "label": "E",
+          "text": "Type II pneumocytes"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "In the distal lung SARS-CoV-2 completes its life cycle inside ACE2-bearing type II pneumocytes.",
+        "whyCorrect": "When the virus reaches the distal respiratory tract it infects type II pneumocytes via the ACE2 receptor and completes its virus life cycle there. Infection of these surfactant-producing cells contributes to surfactant dysfunction, alveolar collapse, and impaired gas exchange in severe disease.",
+        "whyWrongByChoice": {
+          "A": "Alveolar macrophages are recruited and activated during the inflammatory response but are not the cells in which the virus completes its life cycle.",
+          "B": "Bronchial smooth muscle regulates airway caliber and is not a site of viral replication in this infection.",
+          "C": "Goblet cells secrete mucus in the conducting airways and are not the distal alveolar target described.",
+          "D": "Type I pneumocytes form the thin gas-exchange surface but are not identified as the ACE2-bearing cells in which the virus replicates."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "type II pneumocytes",
+        "pathogenesis"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core",
+      "hy": true
+    },
+    {
+      "id": "mi37-005",
+      "stem": "A 30-year-old man develops nasal congestion, sore throat, and hoarseness 4 days after a household exposure to SARS-CoV-2. He notes that secretions feel difficult to clear from his nose and throat. Which of the following best explains this finding?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Antibody-mediated lysis of nasal epithelium strips the mucosal barrier"
+        },
+        {
+          "label": "B",
+          "text": "Bacterial superinfection enzymatically degrades the airway mucus layer"
+        },
+        {
+          "label": "C",
+          "text": "Destruction of ciliated epithelial cells impairs mucociliary clearance"
+        },
+        {
+          "label": "D",
+          "text": "Loss of submucosal glands eliminates production of airway mucus"
+        },
+        {
+          "label": "E",
+          "text": "Reflex vasoconstriction of nasal vessels thickens the airway secretions"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "SARS-CoV-2 destroys ciliated epithelium of the nasopharynx and upper airway, impairing mucociliary clearance.",
+        "whyCorrect": "In the upper respiratory system the virus infects and destroys ciliated epithelial cells of the nasopharynx and upper airway. The result is inflammation and impaired mucociliary clearance, which produces the familiar rhinorrhea, congestion, sinus and ear pain, sore throat, and hoarseness of early infection.",
+        "whyWrongByChoice": {
+          "A": "Antibody-mediated lysis of the nasal epithelium is not the mechanism of early upper airway injury in this infection.",
+          "B": "Bacterial superinfection is not required for the upper respiratory symptoms of acute SARS-CoV-2 infection.",
+          "D": "Mucus production is not lost; the problem is failure to move mucus, not failure to make it.",
+          "E": "Vasoconstriction of nasal vessels does not account for the impaired clearance of secretions described."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "mucociliary clearance",
+        "upper respiratory tract"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core"
+    },
+    {
+      "id": "mi37-006",
+      "stem": "A 71-year-old man hospitalized with COVID-19 pneumonia has arterial hypoxemia far more severe than predicted by the extent of consolidation on chest imaging. In addition to alveolar epithelium, SARS-CoV-2 infects and destroys a second cell type within the alveolar wall. Which of the following best describes that target and its consequence?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Airway smooth muscle cells, causing fixed narrowing of the small airways"
+        },
+        {
+          "label": "B",
+          "text": "Alveolar macrophages, causing failure to clear inhaled particulate matter"
+        },
+        {
+          "label": "C",
+          "text": "Capillary endothelial cells, causing reduced blood perfusion of the alveoli"
+        },
+        {
+          "label": "D",
+          "text": "Fibroblasts, causing immediate deposition of dense interstitial collagen"
+        },
+        {
+          "label": "E",
+          "text": "Pleural mesothelial cells, causing accumulation of exudative pleural fluid"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": {
+        "summary": "SARS-CoV-2 also infects and destroys capillary endothelial cells, reducing alveolar perfusion.",
+        "whyCorrect": "Besides infecting type II pneumocytes through ACE2, the virus can infect and destroy capillary endothelial cells, leading to reduced blood perfusion of the alveoli. Loss of the perfusing capillary bed impairs gas exchange out of proportion to the visible airspace disease and also contributes to the microvascular injury and thrombotic complications of severe COVID-19.",
+        "whyWrongByChoice": {
+          "A": "Fixed small airway narrowing produces obstructive physiology rather than the perfusion defect described.",
+          "B": "Impaired particulate clearance by macrophages does not explain hypoxemia disproportionate to radiographic consolidation.",
+          "D": "Immediate dense collagen deposition is not the described endothelial mechanism of early perfusion failure.",
+          "E": "Exudative pleural fluid accumulation is not the alveolar-wall target described in this infection."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "endothelial injury",
+        "pathogenesis"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core"
+    },
+    {
+      "id": "mi37-007",
+      "stem": "Investigators find that epithelial cells infected with SARS-CoV-2 release markedly less of a key antiviral cytokine than cells infected with control viruses, and that nasopharyngeal viral titers in infected patients are correspondingly high. Which of the following viral strategies best explains these observations?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Viral proteins block assembly of the complement membrane attack complex"
+        },
+        {
+          "label": "B",
+          "text": "Viral proteins cleave secreted immunoglobulin A at its hinge region"
+        },
+        {
+          "label": "C",
+          "text": "Viral proteins degrade major histocompatibility complex class I molecules"
+        },
+        {
+          "label": "D",
+          "text": "Viral proteins inhibit the production of interferon-beta by immune cells"
+        },
+        {
+          "label": "E",
+          "text": "Viral proteins prevent maturation of the phagolysosome in macrophages"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "SARS-CoV-2 translates proteins that blunt the innate response, notably by inhibiting interferon-beta production.",
+        "whyCorrect": "SARS-CoV-2 translates many proteins that protect it from the initial innate immune response; one example is inhibition of interferon-beta production by immune cells. Slowing the innate response allows a high amount of virus to be produced, which in turn increases transmission risk.",
+        "whyWrongByChoice": {
+          "A": "Blocking the membrane attack complex is a complement evasion strategy and does not explain reduced cytokine release.",
+          "B": "IgA protease activity is a bacterial mucosal evasion mechanism, not the described innate cytokine defect.",
+          "C": "Degradation of MHC class I would impair CD8 T-cell recognition rather than reduce release of an antiviral cytokine.",
+          "E": "Blocking phagolysosome maturation is an intracellular bacterial survival strategy unrelated to interferon production."
+        }
+      },
+      "difficulty": "hard",
+      "imageRef": null,
+      "tags": [
+        "interferon",
+        "immune evasion"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core"
+    },
+    {
+      "id": "mi37-008",
+      "stem": "A 26-year-old woman with confirmed SARS-CoV-2 infection has rhinorrhea, ear and sinus pain, sore throat, cough, and hoarseness. Macrophage activation and recruitment drive the airway inflammation responsible for these symptoms. Which of the following sets of mediators is chiefly responsible?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Histamine, bradykinin, and leukotriene C4"
+        },
+        {
+          "label": "B",
+          "text": "Interleukin-1, interleukin-6, and tumor necrosis factor-alpha"
+        },
+        {
+          "label": "C",
+          "text": "Interleukin-2, interleukin-12, and interferon-gamma"
+        },
+        {
+          "label": "D",
+          "text": "Interleukin-4, interleukin-5, and interleukin-13"
+        },
+        {
+          "label": "E",
+          "text": "Transforming growth factor-beta, interleukin-10, and interleukin-35"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "Acute airway inflammation in COVID-19 is driven by macrophage-derived IL-1, IL-6, and TNF-alpha.",
+        "whyCorrect": "SARS-CoV-2 becomes symptomatic by inducing airway inflammation that produces the familiar upper respiratory symptoms. That inflammatory response is driven by cytokines: macrophage activation and recruitment cause increased interleukin-1, interleukin-6, and tumor necrosis factor-alpha. IL-6 is also the target of immunomodulatory therapy in severe disease.",
+        "whyWrongByChoice": {
+          "A": "Histamine, bradykinin, and leukotrienes are vasoactive mediators of immediate hypersensitivity, not the macrophage cytokines described.",
+          "C": "Interleukin-2, interleukin-12, and interferon-gamma drive type 1 cell-mediated responses rather than this airway cytokine surge.",
+          "D": "Interleukins 4, 5, and 13 are type 2 cytokines associated with allergic inflammation and eosinophil recruitment.",
+          "E": "Transforming growth factor-beta, interleukin-10, and interleukin-35 are anti-inflammatory and would suppress, not drive, inflammation."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "cytokines",
+        "inflammation"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core"
+    },
+    {
+      "id": "mi37-009",
+      "stem": "Over 3 years of genomic surveillance, a respiratory virus with an RNA genome accumulates far more sequence changes than a co-circulating virus with a DNA genome. Which of the following best explains the difference?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "RNA genomes are replicated many more times within each infected cell"
+        },
+        {
+          "label": "B",
+          "text": "RNA genomes are segmented and reassort whenever two strains coinfect a cell"
+        },
+        {
+          "label": "C",
+          "text": "RNA genomes recombine with host chromosomal DNA during each replication cycle"
+        },
+        {
+          "label": "D",
+          "text": "RNA polymerases have reduced proofreading capacity compared with DNA polymerases"
+        },
+        {
+          "label": "E",
+          "text": "RNA viruses integrate a provirus that is copied by error-prone reverse transcriptase"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "RNA viruses mutate faster because their polymerases proofread poorly.",
+        "whyCorrect": "RNA viruses have a higher rate of mutation than DNA viruses because of the reduced proofreading capacity of their polymerases. This is why SARS-CoV-2 has evolved continuously, producing multiple variants that differ in transmissibility, immune escape, and treatment response.",
+        "whyWrongByChoice": {
+          "A": "A higher number of replication cycles is not the stated explanation for the elevated mutation rate of RNA viruses.",
+          "B": "Reassortment requires a segmented genome, which coronaviruses do not have.",
+          "C": "Coronaviruses do not recombine with host chromosomal DNA during replication.",
+          "E": "Coronaviruses do not integrate a provirus or use reverse transcriptase."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "mutation",
+        "RNA virus"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core"
+    },
+    {
+      "id": "mi37-010",
+      "stem": "A public health agency reports that a newly dominant SARS-CoV-2 variant displaced the previously circulating variant within weeks because it spread more efficiently between people. Sequencing shows a large number of mutations concentrated in a single viral gene. Which of the following best accounts for the increased transmissibility?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Mutations in the envelope gene that increase the stability of released virions"
+        },
+        {
+          "label": "B",
+          "text": "Mutations in the membrane gene that widen the range of tissues infected"
+        },
+        {
+          "label": "C",
+          "text": "Mutations in the nucleocapsid gene that increase genome packaging efficiency"
+        },
+        {
+          "label": "D",
+          "text": "Mutations in the polymerase gene that accelerate replication of the genome"
+        },
+        {
+          "label": "E",
+          "text": "Mutations in the spike gene that increase the infective capability of the virus"
+        }
+      ],
+      "correctAnswer": "E",
+      "explanation": {
+        "summary": "Spike protein mutations explain why Omicron outcompeted Delta in transmissibility.",
+        "whyCorrect": "The Omicron variant had a higher rate of transmissibility than the Delta variant, probably because of a high number of mutations to its spike protein that increased its infective capability. Because spike mediates receptor binding and entry, changes there directly affect how efficiently the virus infects a new host, and mutations in the spike glycoprotein are also a common cause of repeated infections.",
+        "whyWrongByChoice": {
+          "A": "Increased virion stability from envelope changes is not the explanation given for variant displacement.",
+          "B": "A broadened tissue range would alter the disease pattern rather than explain more efficient person-to-person spread.",
+          "C": "Nucleocapsid changes affecting genome packaging are not the described driver of increased spread between people.",
+          "D": "Faster genome replication by the polymerase is not the mechanism identified for the variant's transmissibility advantage."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "variants",
+        "spike protein"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core"
+    },
+    {
+      "id": "mi37-011",
+      "stem": "Which of the following best describes the origin of SARS-CoV-2 as currently understood?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It arose by reassortment between two human seasonal coronaviruses"
+        },
+        {
+          "label": "B",
+          "text": "It emerged from chronic persistent infection in immunocompromised people"
+        },
+        {
+          "label": "C",
+          "text": "It has circulated undetected in human populations since the early 1990s"
+        },
+        {
+          "label": "D",
+          "text": "It is zoonotic, probably from bats, and crossed to humans in late 2019"
+        },
+        {
+          "label": "E",
+          "text": "It was transmitted to humans from domestic poultry in Southeast Asia"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": {
+        "summary": "SARS-CoV-2 is thought to be zoonotic, probably of bat origin, with human crossover in late 2019.",
+        "whyCorrect": "As with many epidemic or pandemic viral strains, SARS-CoV-2 is thought to be zoonotic, probably originating from bats or an accidental laboratory release. The crossover to humans is believed to have occurred in late 2019 in a livestock market in Wuhan, China, although exactly how the initial human infection occurred is unclear.",
+        "whyWrongByChoice": {
+          "A": "Reassortment requires a segmented genome and is not how this coronavirus arose.",
+          "B": "Chronic infection in immunocompromised hosts is not the proposed origin of the pandemic strain.",
+          "C": "SARS-CoV-2 was newly recognized in late 2019, not circulating silently for decades.",
+          "E": "Domestic poultry are the reservoir associated with avian influenza, not with SARS-CoV-2."
+        }
+      },
+      "difficulty": "easy",
+      "imageRef": null,
+      "tags": [
+        "zoonosis",
+        "epidemiology"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core"
+    },
+    {
+      "id": "mi37-012",
+      "stem": "During the 2002-2003 outbreak of one novel coronavirus, roughly 8,096 cases resulted in 774 deaths. Since the first case of a second novel coronavirus, 2,494 cases have resulted in 858 deaths. Which of the following best characterizes the second outbreak relative to the first?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A higher case-fatality rate and a larger total number of cases"
+        },
+        {
+          "label": "B",
+          "text": "A higher case-fatality rate and a smaller total number of cases"
+        },
+        {
+          "label": "C",
+          "text": "A lower case-fatality rate and a larger total number of cases"
+        },
+        {
+          "label": "D",
+          "text": "A lower case-fatality rate and a similar total number of cases"
+        },
+        {
+          "label": "E",
+          "text": "An identical case-fatality rate and a smaller total number of cases"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": {
+        "summary": "MERS-CoV has caused far fewer cases than SARS-CoV but with a much higher case-fatality rate.",
+        "whyCorrect": "During the 2002-2003 SARS-CoV outbreak roughly 8,096 cases were reported with 774 deaths, a case-fatality rate of 9.6%. Since the first case of MERS, 2,494 cases have resulted in 858 deaths, a case-fatality rate of 34.4%. So the second outbreak involved fewer cases but a substantially higher proportion of deaths.",
+        "whyWrongByChoice": {
+          "A": "The case-fatality rate was indeed higher, but the total number of cases was smaller, not larger.",
+          "C": "The second outbreak had both a higher case-fatality rate and fewer cases, not a lower rate with more cases.",
+          "D": "The case-fatality rate was higher, not lower, and the case counts differ by more than threefold.",
+          "E": "The case-fatality rates are not identical: 34.4% versus 9.6%."
+        }
+      },
+      "difficulty": "medium",
+      "imageRef": null,
+      "tags": [
+        "MERS-CoV",
+        "SARS-CoV",
+        "epidemiology"
+      ],
+      "topicId": "respiratory-coronaviridae",
+      "topicName": "Respiratory: Coronaviridae (2026)",
+      "tier": "core",
+      "hy": true
+    },
+    {
       "id": "mi26-001",
       "stem": "A 32-year-old man comes to the clinic because of a cough that has lasted more than 3 weeks. He also reports night sweats, unintentional weight loss, fatigue, decreased appetite, and low-grade fevers that spike in the evening. His sputum has recently become streaked with blood. He travels frequently on overseas mission trips. Examination shows mild lymphadenopathy and crackles over the upper lung fields. Chest radiography shows upper lobe infiltrates with slight cavitation and mediastinal lymphadenopathy. Acid-fast staining of sputum shows pink, slightly bent, beaded rods. Which of the following is the most likely causal organism?",
       "choices": [
