@@ -140,8 +140,7 @@
       ],
       "topicId": "mycology-an-introduction-2026",
       "topicName": "Mycology: An Introduction",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi84-004",
@@ -187,8 +186,7 @@
       ],
       "topicId": "mycology-an-introduction-2026",
       "topicName": "Mycology: An Introduction",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi84-005",
@@ -328,8 +326,7 @@
       ],
       "topicId": "mycology-an-introduction-2026",
       "topicName": "Mycology: An Introduction",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi84-008",
@@ -375,8 +372,7 @@
       ],
       "topicId": "mycology-an-introduction-2026",
       "topicName": "Mycology: An Introduction",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi84-009",
@@ -422,8 +418,7 @@
       ],
       "topicId": "mycology-an-introduction-2026",
       "topicName": "Mycology: An Introduction",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi84-010",
@@ -561,8 +556,7 @@
       ],
       "topicId": "mycology-an-introduction-2026",
       "topicName": "Mycology: An Introduction",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi85-001",
@@ -795,8 +789,7 @@
       ],
       "topicId": "candida-and-aspergillus-spp-2026",
       "topicName": "Candida and Aspergillus spp.",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi85-006",
@@ -983,8 +976,7 @@
       ],
       "topicId": "candida-and-aspergillus-spp-2026",
       "topicName": "Candida and Aspergillus spp.",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi85-010",
@@ -1030,8 +1022,7 @@
       ],
       "topicId": "candida-and-aspergillus-spp-2026",
       "topicName": "Candida and Aspergillus spp.",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi85-011",
@@ -1077,8 +1068,7 @@
       ],
       "topicId": "candida-and-aspergillus-spp-2026",
       "topicName": "Candida and Aspergillus spp.",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi85-012",
@@ -1124,8 +1114,7 @@
       ],
       "topicId": "candida-and-aspergillus-spp-2026",
       "topicName": "Candida and Aspergillus spp.",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mipic-067",
@@ -1265,8 +1254,7 @@
       ],
       "topicId": "geographically-defined-mycoses",
       "topicName": "Geographically Defined Mycoses",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi45-003",
@@ -1499,8 +1487,7 @@
       ],
       "topicId": "geographically-defined-mycoses",
       "topicName": "Geographically Defined Mycoses",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi45-008",
@@ -1638,8 +1625,7 @@
       ],
       "topicId": "geographically-defined-mycoses",
       "topicName": "Geographically Defined Mycoses",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi45-011",
@@ -2107,8 +2093,7 @@
       ],
       "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
       "topicName": "Antifungals-Drugs to Treat Fungal Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi87-006",
@@ -2248,8 +2233,7 @@
       ],
       "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
       "topicName": "Antifungals-Drugs to Treat Fungal Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi87-009",
@@ -2295,8 +2279,7 @@
       ],
       "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
       "topicName": "Antifungals-Drugs to Treat Fungal Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "mi87-010",
@@ -2434,8 +2417,7 @@
       ],
       "topicId": "antifungals-drugs-to-treat-fungal-infections-2026",
       "topicName": "Antifungals-Drugs to Treat Fungal Infections",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     }
   ]
 }

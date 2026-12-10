@@ -11,8 +11,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 12
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "bacterial-reproduction-and-genetics-2026",
@@ -21,8 +21,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "normal-flora-role-in-health-and-disease-2026",
@@ -31,8 +31,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 13
+          "hyCount": 10,
+          "hyCoreCount": 8
         }
       ],
       "week": 1,
@@ -50,8 +50,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "staphylococci",
@@ -60,8 +60,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 7
+          "hyCount": 9,
+          "hyCoreCount": 6
         },
         {
           "id": "streptococci-and-enterococci",
@@ -70,8 +70,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 5
+          "hyCount": 7,
+          "hyCoreCount": 3
         }
       ],
       "week": 1,
@@ -89,8 +89,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 7
+          "hyCount": 7,
+          "hyCoreCount": 3
         },
         {
           "id": "clostridia",
@@ -99,8 +99,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 8
+          "hyCount": 9,
+          "hyCoreCount": 5
         },
         {
           "id": "listeria-monocytogenes-2026",
@@ -109,8 +109,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "spectrum-of-activity-and-indications-1-beta-lactams-and-vancomycin-2026",
@@ -119,8 +119,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "antibiotic-stewardship-2026",
@@ -129,8 +129,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 2,
@@ -148,8 +148,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 5
+          "hyCount": 6,
+          "hyCoreCount": 2
         },
         {
           "id": "enterobacteriaceae-part-2",
@@ -158,8 +158,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 9
+          "hyCount": 8,
+          "hyCoreCount": 5
         },
         {
           "id": "salmonella-shigella-and-campylobacter-spp",
@@ -168,8 +168,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "pseudomonas-species-and-other-closely-related-bacteria",
@@ -178,8 +178,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 5
         }
       ],
       "week": 2,
@@ -197,8 +197,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 10
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "bacterial-tick-borne-diseases-2026",
@@ -207,8 +207,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 12
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "spectrum-of-activity-and-indications-2-beta-lactams-and-30s-inhibitors-2026",
@@ -217,8 +217,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "spectrum-of-activity-and-indications-3-fluoroquinolones-and-sulfonamides-2026",
@@ -227,8 +227,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "spectrum-of-activity-and-indications-4-50s-inhibitors-2026",
@@ -237,8 +237,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 2,
@@ -256,8 +256,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 6
+          "hyCount": 4,
+          "hyCoreCount": 1
         },
         {
           "id": "herpesviridae-part-1-of-2-2026",
@@ -266,8 +266,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 16,
-          "hyCoreCount": 14
+          "hyCount": 9,
+          "hyCoreCount": 9
         },
         {
           "id": "herpesviridae-2-of-2-2026",
@@ -276,8 +276,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 14
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "antivirals-1-of-2-drugs-to-treat-herpesvirus-infections-2026",
@@ -286,8 +286,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 3,
@@ -305,8 +305,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "retroviridae-part-2-of-2-2026",
@@ -315,8 +315,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 12
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "antiretrovirals-drugs-to-treat-and-prevent-hiv-infection-2026",
@@ -325,8 +325,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 3,
@@ -344,8 +344,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 4
+          "hyCount": 6,
+          "hyCoreCount": 3
         },
         {
           "id": "orthomyxoviridae-pneumoviridae-and-paramyxoviridae-part-2-of-2-2026",
@@ -354,8 +354,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 10
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "caliciviridae-matonaviridae-and-reoviridae-2026",
@@ -364,8 +364,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 15,
-          "hyCoreCount": 11
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "antivirals-2-of-2-drugs-to-treat-influenza-virus-and-respiratory-syncytial-virus-infection-2026",
@@ -374,8 +374,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 3,
@@ -393,8 +393,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "candida-and-aspergillus-spp-2026",
@@ -403,8 +403,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 12
+          "hyCount": 7,
+          "hyCoreCount": 7
         },
         {
           "id": "geographically-defined-mycoses",
@@ -413,8 +413,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 11
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "antifungals-drugs-to-treat-fungal-infections-2026",
@@ -423,8 +423,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 4,
@@ -442,8 +442,8 @@
           "coreCount": 16,
           "extraCount": 24,
           "questionCount": 40,
-          "hyCount": 16,
-          "hyCoreCount": 12
+          "hyCount": 8,
+          "hyCoreCount": 7
         },
         {
           "id": "introduction-to-parasitology-2026",
@@ -452,8 +452,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 15,
-          "hyCoreCount": 13
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "protozoan-infections",
@@ -462,8 +462,8 @@
           "coreCount": 15,
           "extraCount": 24,
           "questionCount": 39,
-          "hyCount": 15,
-          "hyCoreCount": 6
+          "hyCount": 9,
+          "hyCoreCount": 4
         },
         {
           "id": "agents-treating-helminthic-and-protozoal-infections-2026",
@@ -472,8 +472,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 5
         }
       ],
       "week": 4,
@@ -491,8 +491,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 12
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "helminths-part-2-of-2-2026",
@@ -501,8 +501,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 15,
-          "hyCoreCount": 13
+          "hyCount": 7,
+          "hyCoreCount": 6
         }
       ],
       "week": 4,
